@@ -1,0 +1,69 @@
+* SPICE3 file created from pg_slice.ext - technology: scmos
+
+.option scale=1u
+
+M1000 g gb Gnd Gnd nfet w=25 l=2
++  ad=175 pd=64 as=555 ps=236
+M1001 g gb Vdd Vdd pfet w=50 l=2
++  ad=350 pd=114 as=1110 ps=416
+M1002 gb B Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1003 Vdd A gb Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1004 gb A nand2_20_0/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1005 nand2_20_0/a_n1_n11# B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1006 inv_20_0/A xnor_cell_0/tg_8_0/S xnor_cell_0/tg_8_0/IN Gnd nfet w=8 l=2
++  ad=96 pd=56 as=118 ps=62
+M1007 inv_20_0/A A xnor_cell_0/tg_8_0/IN Vdd pfet w=16 l=2
++  ad=192 pd=88 as=236 ps=98
+M1008 inv_20_0/A A B Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1009 inv_20_0/A xnor_cell_0/tg_8_0/S B Vdd pfet w=16 l=2
++  ad=0 pd=0 as=96 ps=44
+M1010 xnor_cell_0/tg_8_0/S A Gnd Gnd nfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1011 xnor_cell_0/tg_8_0/S A Vdd Vdd pfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1012 xnor_cell_0/tg_8_0/IN B Gnd Gnd nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1013 xnor_cell_0/tg_8_0/IN B Vdd Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1014 p inv_20_0/A Gnd Gnd nfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1015 p inv_20_0/A Vdd Vdd pfet w=40 l=2
++  ad=280 pd=94 as=0 ps=0
+C0 Vdd B 16.19fF
+C1 Vdd xnor_cell_0/tg_8_0/IN 2.54fF
+C2 Gnd B 1.68fF
+C3 gb Vdd 6.72fF
+C4 A Vdd 20.77fF
+C5 g Vdd 1.79fF
+C6 gb Gnd 0.90fF
+C7 Vdd xnor_cell_0/tg_8_0/S 6.40fF
+C8 A Gnd 0.30fF
+C9 g Gnd 0.72fF
+C10 xnor_cell_0/tg_8_0/S Gnd 2.22fF
+C11 gb B 0.90fF
+C12 inv_20_0/A Vdd 10.81fF
+C13 A B 1.35fF
+C14 g B 0.98fF
+C15 inv_20_0/A Gnd 0.18fF
+C16 xnor_cell_0/tg_8_0/S B 1.68fF
+C17 A xnor_cell_0/tg_8_0/IN 2.12fF
+C18 gb A 2.58fF
+C19 xnor_cell_0/tg_8_0/S xnor_cell_0/tg_8_0/IN 0.96fF
+C20 g A 0.98fF
+C21 A xnor_cell_0/tg_8_0/S 1.70fF
+C22 inv_20_0/A B 0.90fF
+C23 p Vdd 1.79fF
+C24 inv_20_0/A A 0.90fF
+C25 p 0 2.44fF
+C26 xnor_cell_0/tg_8_0/IN 0 13.02fF
+C27 Gnd 0 62.42fF
+C28 xnor_cell_0/tg_8_0/S 0 14.93fF
+C29 Vdd 0 10.20fF
+C30 inv_20_0/A 0 17.70fF
+C31 g 0 6.82fF
+C32 gb 0 15.78fF

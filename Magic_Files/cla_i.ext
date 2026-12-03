@@ -1,0 +1,134 @@
+timestamp 1796069982
+version 8.3
+tech scmos
+style lambda=1.0(scna20_orb)
+scale 1000 1 100
+resistclasses 26670 59550 23860 19690 27260 2000000 49 26 2505830
+use pg_slice pg_slice_0 1 0 -318 0 1 455
+use pg_slice pg_slice_1 1 0 -295 0 1 301
+use pg_slice pg_slice_2 1 0 -303 0 1 164
+use pg_slice pg_slice_3 1 0 -301 0 1 26
+use carry_block carry_block_0 1 0 172 0 1 437
+use sum_cell sum_cell_0 1 0 304 0 1 425
+use sum_cell sum_cell_1 1 0 523 0 1 334
+use sum_cell sum_cell_2 1 0 639 0 1 170
+use sum_cell sum_cell_3 1 0 709 0 1 38
+node "m2_n229_118#" 2 24472 -229 118 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1336 676 0 0
+node "m2_n221_255#" 2 25536 -221 255 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1392 704 0 0
+node "m2_n286_405#" 3 38760 -286 405 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2072 1044 0 0
+node "s3" 0 752 870 66 m1 0 0 0 0 0 0 0 0 0 0 0 0 16 16 0 0 0 0
+node "m1_684_66#" 5 62639 684 66 v 0 0 0 0 0 0 0 0 0 0 0 0 65 40 3173 1594 0 0
+node "m1_654_81#" 0 3948 654 81 m1 0 0 0 0 0 0 0 0 0 0 0 0 84 50 0 0 0 0
+node "s2" 0 752 800 198 m1 0 0 0 0 0 0 0 0 0 0 0 0 16 16 0 0 0 0
+node "m1_13_36#" 13 206957 13 36 m1 0 0 0 0 0 0 0 0 0 0 0 0 3478 1744 2370 988 0 0
+node "m1_562_221#" 2 36134 562 221 m1 0 0 0 0 0 0 0 0 0 0 0 0 274 148 1354 574 0 0
+node "m1_10_174#" 2 28012 10 174 m1 0 0 0 0 0 0 0 0 0 0 0 0 596 306 0 0 0 0
+node "m1_n24_108#" 8 107452 -24 108 v 0 0 0 0 0 0 0 0 0 0 0 0 1848 938 1200 622 0 0
+node "s1" 0 752 684 362 m1 0 0 0 0 0 0 0 0 0 0 0 0 16 16 0 0 0 0
+node "m1_19_311#" 1 13487 19 311 v 0 0 0 0 0 0 0 0 0 0 0 0 25 20 689 352 0 0
+node "m1_43_246#" 4 50687 43 246 v 0 0 0 0 0 0 0 0 0 0 0 0 561 288 1305 660 0 0
+node "m1_477_355#" 2 39965 477 355 m1 0 0 0 0 0 0 0 0 0 0 0 0 193 110 1717 634 0 0
+node "m1_130_292#" 4 105891 130 292 v 0 0 0 0 0 0 0 0 0 0 0 0 2253 914 30 22 0 0
+node "m1_45_413#" 4 47391 45 413 v 0 0 0 0 0 0 0 0 0 0 0 0 541 278 1181 598 0 0
+node "s0" 0 752 465 453 m1 0 0 0 0 0 0 0 0 0 0 0 0 16 16 0 0 0 0
+node "m1_251_468#" 3 39977 251 468 v 0 0 0 0 0 0 0 0 0 0 0 0 150 90 1815 768 0 0
+node "m1_n7_465#" 5 80276 -7 465 m1 0 0 0 0 0 0 0 0 0 0 0 0 1708 862 0 0 0 0
+node "m1_n268_472#" 0 188 -268 472 m1 0 0 0 0 0 0 0 0 0 0 0 0 4 8 0 0 0 0
+node "m1_147_430#" 4 53769 147 430 v 0 0 0 0 0 0 0 0 0 0 0 0 1123 576 127 78 0 0
+cap "m1_19_311#" "m1_45_413#" 720
+cap "m1_n24_108#" "m2_n229_118#" 720
+cap "m1_251_468#" "m1_n7_465#" 720
+cap "m2_n221_255#" "m1_43_246#" 720
+cap "m1_130_292#" "m1_477_355#" 1350
+cap "m1_13_36#" "m1_684_66#" 540
+cap "m1_n24_108#" "m1_10_174#" 720
+cap "m1_13_36#" "m2_n229_118#" 1440
+cap "m2_n221_255#" "m1_10_174#" 720
+cap "m1_251_468#" "m1_147_430#" 720
+cap "m1_n7_465#" "m2_n286_405#" 720
+cap "m1_45_413#" "m2_n286_405#" 720
+cap "m2_n221_255#" "m1_n24_108#" 720
+cap "m1_13_36#" "m1_562_221#" 2520
+subcap "m1_13_36#" -196429
+subcap "s3" -188
+subcap "m1_10_174#" -27260
+subcap "m1_n24_108#" -80405
+cap "carry_block_0/g2" "carry_block_0/p3" 180
+cap "m1_13_36#" "carry_block_0/p0" 720
+cap "m1_13_36#" "carry_block_0/p2" 720
+cap "m1_13_36#" "carry_block_0/g0" 720
+cap "carry_block_0/g2" "carry_block_0/p3" 540
+cap "m1_13_36#" "carry_block_0/p1" 720
+cap "m1_13_36#" "carry_block_0/g1" 720
+cap "m1_13_36#" "carry_block_0/c0" 720
+subcap "m1_654_81#" -1081
+cap "m1_562_221#" "sum_cell_3/xor_cell_0/m1_16_51#" 720
+cap "m1_562_221#" "sum_cell_3/xor_cell_0/A" 720
+subcap "m1_10_174#" -4982
+subcap "m1_43_246#" -42424
+subcap "m1_562_221#" -34066
+cap "sum_cell_2/C" "sum_cell_2/P" 720
+cap "sum_cell_2/C" "sum_cell_2/Vdd!" 720
+subcap "m1_19_311#" -4600
+subcap "m1_130_292#" -77018
+cap "carry_block_0/c0" "m1_n24_108#" 720
+cap "carry_block_0/p1" "carry_block_0/c0" 900
+cap "carry_block_0/g0" "m1_n24_108#" 720
+cap "m1_n24_108#" "carry_block_0/p0" 720
+cap "carry_block_0/p1" "carry_block_0/p0" 900
+cap "carry_block_0/p1" "m1_n24_108#" 720
+subcap "m1_477_355#" -20020
+subcap "m1_45_413#" -36532
+subcap "m1_n7_465#" -73696
+cap "pg_slice_0/p" "pg_slice_0/inv_20_0/Vdd!" 235
+subcap "m1_147_430#" -38115
+cap "carry_block_0/p0" "carry_block_0/c0" 1440
+subcap "m1_251_468#" -30210
+cap "sum_cell_0/P" "sum_cell_0/C" 720
+cap "sum_cell_1/xor_cell_0/A" "m1_251_468#" 720
+cap "sum_cell_1/Vdd!" "m1_251_468#" 720
+cap "pg_slice_0/inv_20_0/Vdd!" "m1_n7_465#" 141
+cap "sum_cell_0/Vdd!" "m1_147_430#" 720
+merge "carry_block_0/c1" "sum_cell_1/C" -32278 0 0 0 0 0 0 0 0 0 0 0 0 -101 -70 -1474 -603 0 0
+merge "sum_cell_1/C" "m1_251_468#"
+merge "carry_block_0/c4" "m1_654_81#" -188 0 0 0 0 0 0 0 0 0 0 0 0 -4 -10 0 0 0 0
+merge "sum_cell_1/P" "carry_block_0/p1" -25432 0 0 0 0 0 0 0 0 0 0 0 0 -512 -214 -56 -46 0 0
+merge "carry_block_0/p1" "pg_slice_1/p"
+merge "pg_slice_1/p" "m1_19_311#"
+merge "m1_19_311#" "m1_130_292#"
+merge "carry_block_0/g1" "pg_slice_1/g" -9652 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -556 -296 0 0
+merge "pg_slice_1/g" "m2_n221_255#"
+merge "sum_cell_0/S" "s0" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8 0 0 0 0
+merge "carry_block_0/gb2" "pg_slice_2/gb" -37406 0 0 0 0 0 0 0 0 0 0 0 0 -770 -400 -130 -88 0 0
+merge "pg_slice_2/gb" "m1_n24_108#"
+merge "sum_cell_1/S" "s1" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8 0 0 0 0
+merge "carry_block_0/g2" "pg_slice_2/g" -456 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0
+merge "pg_slice_2/g" "m2_n229_118#"
+merge "sum_cell_2/S" "s2" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8 0 0 0 0
+merge "carry_block_0/gb1" "pg_slice_1/gb" -13728 0 0 0 0 0 0 0 0 0 0 0 0 -284 -154 -20 -18 0 0
+merge "pg_slice_1/gb" "m1_43_246#"
+merge "sum_cell_2/P" "carry_block_0/p3" -78640 0 0 0 0 0 0 0 0 0 0 0 0 -1370 -706 -803 -372 0 0
+merge "carry_block_0/p3" "sum_cell_3/P"
+merge "sum_cell_3/P" "m1_684_66#"
+merge "m1_684_66#" "carry_block_0/gb3"
+merge "carry_block_0/gb3" "pg_slice_3/p"
+merge "pg_slice_3/p" "pg_slice_3/gb"
+merge "pg_slice_3/gb" "m1_13_36#"
+merge "sum_cell_3/S" "s3" -376 0 0 0 0 0 0 0 0 0 0 0 0 -8 -16 0 0 0 0
+merge "carry_block_0/p2" "pg_slice_2/p" -792 0 0 0 0 0 0 0 0 0 0 0 0 -12 -24 0 0 0 0
+merge "pg_slice_2/p" "pg_slice_2/inv_20_0/Y"
+merge "pg_slice_2/inv_20_0/Y" "m1_10_174#"
+merge "carry_block_0/c2" "sum_cell_2/C" -10484 0 0 0 0 0 0 0 0 0 0 0 0 -8 -20 -516 -178 0 0
+merge "sum_cell_2/C" "m1_477_355#"
+merge "sum_cell_0/C" "carry_block_0/c0" -45758 0 0 0 0 0 0 0 0 0 0 0 0 -938 -484 -122 -76 0 0
+merge "carry_block_0/c0" "m1_147_430#"
+merge "carry_block_0/gb0" "pg_slice_0/gb" -14020 0 0 0 0 0 0 0 0 0 0 0 0 -4 -10 -748 -390 0 0
+merge "pg_slice_0/gb" "m1_n268_472#"
+merge "m1_n268_472#" "m2_n286_405#"
+merge "sum_cell_0/P" "carry_block_0/p0" -33523 0 0 0 0 0 0 0 0 0 0 0 0 -684 -330 0 0 0 0
+merge "carry_block_0/p0" "pg_slice_0/p"
+merge "pg_slice_0/p" "m1_n7_465#"
+merge "pg_slice_0/g" "carry_block_0/g0" -17456 0 0 0 0 0 0 0 0 0 0 0 0 -352 -184 -16 -16 0 0
+merge "carry_block_0/g0" "m1_45_413#"
+merge "carry_block_0/c3" "sum_cell_3/C" -22522 0 0 0 0 0 0 0 0 0 0 0 0 -214 -126 -786 -336 0 0
+merge "sum_cell_3/C" "m1_562_221#"

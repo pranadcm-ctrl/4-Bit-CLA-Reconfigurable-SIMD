@@ -1,0 +1,19 @@
+timestamp 1796069982
+version 8.3
+tech scmos
+style lambda=1.0(scna20_orb)
+scale 1000 1 100
+resistclasses 26670 59550 23860 19690 27260 2000000 49 26 2505830
+use xor_cell xor_cell_0 1 0 -27 0 1 12
+node "Gnd!" 0 752 -15 9 m1 0 0 0 0 0 0 0 0 0 0 0 0 16 16 0 0 0 0
+node "S" 0 752 157 28 m1 0 0 0 0 0 0 0 0 0 0 0 0 16 16 0 0 0 0
+node "C" 0 752 26 29 m1 0 0 0 0 0 0 0 0 0 0 0 0 16 16 0 0 0 0
+node "P" 0 752 -14 29 m1 0 0 0 0 0 0 0 0 0 0 0 0 16 16 0 0 0 0
+node "Vdd!" 0 1128 -15 61 m1 0 0 0 0 0 0 0 0 0 0 0 0 24 20 0 0 0 0
+cap "xor_cell_0/B" "xor_cell_0/inv_12_1/Vdd!" 94
+cap "xor_cell_0/inv_12_0/Vdd!" "xor_cell_0/A" 94
+merge "xor_cell_0/Gnd!" "Gnd!" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8 0 0 0 0
+merge "xor_cell_0/inv_12_0/Vdd!" "Vdd!" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -12 0 0 0 0
+merge "xor_cell_0/A" "P" -94 0 0 0 0 0 0 0 0 0 0 0 0 0 -8 0 0 0 0
+merge "xor_cell_0/tg_10_1/OUT" "S" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8 0 0 0 0
+merge "xor_cell_0/B" "C" -94 0 0 0 0 0 0 0 0 0 0 0 0 0 -8 0 0 0 0

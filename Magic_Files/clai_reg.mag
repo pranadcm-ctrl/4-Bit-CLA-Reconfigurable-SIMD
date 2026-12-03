@@ -1,0 +1,216 @@
+magic
+tech scmos
+timestamp 1796055429
+<< metal1 >>
+rect -500 657 1243 661
+rect -500 586 -496 657
+rect -500 582 -473 586
+rect -500 506 -496 582
+rect -160 553 387 557
+rect -500 502 -473 506
+rect -500 426 -496 502
+rect -47 492 9 496
+rect -47 476 -43 492
+rect -160 473 -43 476
+rect -32 483 -3 487
+rect -500 422 -473 426
+rect -500 346 -496 422
+rect -32 396 -28 483
+rect 392 483 429 487
+rect 1075 475 1079 551
+rect 791 471 1079 475
+rect 1239 511 1243 657
+rect 1268 552 1325 556
+rect 1239 507 1265 511
+rect 1669 507 1681 511
+rect 1239 445 1243 507
+rect 1669 481 1673 507
+rect 1577 478 1673 481
+rect -160 393 -28 396
+rect 1059 384 1063 440
+rect 1006 380 1063 384
+rect 1239 391 1243 441
+rect 1268 432 1325 436
+rect 1239 387 1265 391
+rect 1669 387 1686 391
+rect -500 342 -473 346
+rect -500 266 -496 342
+rect -45 338 29 342
+rect -45 316 -41 338
+rect -160 313 -41 316
+rect -18 329 20 333
+rect -500 262 -473 266
+rect -500 186 -496 262
+rect -18 236 -14 329
+rect -160 233 -14 236
+rect 1143 220 1147 320
+rect 1125 216 1147 220
+rect 1239 271 1243 387
+rect 1669 361 1673 387
+rect 1576 358 1673 361
+rect 1268 312 1325 316
+rect 1239 267 1265 271
+rect 1669 267 1686 271
+rect -46 201 25 205
+rect -500 182 -473 186
+rect -500 106 -496 182
+rect -46 156 -42 201
+rect -160 153 -42 156
+rect -27 192 16 196
+rect -500 102 -473 106
+rect -500 26 -496 102
+rect -27 76 -23 192
+rect -160 73 -23 76
+rect -47 63 26 67
+rect -500 22 -473 26
+rect -500 -54 -496 22
+rect -47 -4 -43 63
+rect -160 -7 -43 -4
+rect -47 -8 -43 -7
+rect -14 54 14 58
+rect -500 -58 -473 -54
+rect -14 -84 -10 54
+rect 994 24 998 103
+rect 1210 88 1214 192
+rect 1196 84 1214 88
+rect 1239 151 1243 267
+rect 1669 241 1673 267
+rect 1576 238 1673 241
+rect 1268 192 1325 196
+rect 1239 147 1265 151
+rect 1669 147 1686 151
+rect 1239 31 1243 147
+rect 1669 121 1673 147
+rect 1576 118 1673 121
+rect 1268 72 1325 76
+rect 1239 27 1265 31
+rect 1669 27 1686 31
+rect 994 20 1017 24
+rect 1669 1 1673 27
+rect 1576 -2 1673 1
+rect -160 -87 -10 -84
+<< metal2 >>
+rect 388 487 392 552
+rect 1080 552 1263 556
+rect 434 483 474 487
+rect 1064 441 1285 445
+rect 1148 321 1286 325
+rect 1215 193 1263 197
+rect 1222 72 1263 76
+rect 1222 24 1226 72
+rect 1022 20 1226 24
+<< m2contact >>
+rect 387 552 392 557
+rect 1075 551 1080 556
+rect 387 482 392 487
+rect 429 482 434 487
+rect 1263 552 1268 557
+rect 1059 440 1064 445
+rect 1263 432 1268 437
+rect 1143 320 1148 325
+rect 1263 312 1268 317
+rect 1210 192 1215 197
+rect 1263 192 1268 197
+rect 1263 72 1268 77
+rect 1017 20 1022 25
+use dff  dff_6
+timestamp 1796054634
+transform 1 0 -462 0 1 85
+box -22 -17 389 75
+use dff  dff_7
+timestamp 1796054634
+transform 1 0 -462 0 1 5
+box -22 -17 389 75
+use dff  dff_8
+timestamp 1796054634
+transform 1 0 -462 0 1 -75
+box -22 -17 389 75
+use dff  dff_13
+timestamp 1796054634
+transform 1 0 1274 0 1 10
+box -22 -17 389 75
+use inv_10  inv_10_4
+timestamp 1796054634
+transform 1 0 1677 0 1 9
+box 0 0 28 52
+use dff  dff_4
+timestamp 1796054634
+transform 1 0 -462 0 1 245
+box -22 -17 389 75
+use dff  dff_5
+timestamp 1796054634
+transform 1 0 -462 0 1 165
+box -22 -17 389 75
+use dff  dff_12
+timestamp 1796054634
+transform 1 0 1274 0 1 130
+box -22 -17 389 75
+use dff  dff_11
+timestamp 1796054634
+transform 1 0 1274 0 1 250
+box -22 -17 389 75
+use inv_10  inv_10_3
+timestamp 1796054634
+transform 1 0 1677 0 1 129
+box 0 0 28 52
+use inv_10  inv_10_2
+timestamp 1796054634
+transform 1 0 1677 0 1 249
+box 0 0 28 52
+use dff  dff_1
+timestamp 1796054634
+transform 1 0 -462 0 1 485
+box -22 -17 389 75
+use dff  dff_2
+timestamp 1796054634
+transform 1 0 -462 0 1 405
+box -22 -17 389 75
+use dff  dff_3
+timestamp 1796054634
+transform 1 0 -462 0 1 325
+box -22 -17 389 75
+use dff  dff_10
+timestamp 1796054634
+transform 1 0 1274 0 1 370
+box -22 -17 389 75
+use dff  dff_9
+timestamp 1796054634
+transform 1 0 1274 0 1 490
+box -22 -17 389 75
+use inv_10  inv_10_1
+timestamp 1796054634
+transform 1 0 1677 0 1 369
+box 0 0 28 52
+use inv_10  inv_10_0
+timestamp 1796054634
+transform 1 0 1677 0 1 489
+box 0 0 28 52
+use cla_i  cla_i_0
+timestamp 1796054634
+transform 1 0 323 0 1 18
+box -328 -26 876 534
+use dff  dff_0
+timestamp 1796054634
+transform 1 0 -462 0 1 565
+box -22 -17 389 75
+<< labels >>
+rlabel metal1 -500 659 -498 661 4 CLK
+rlabel space -407 608 -405 610 1 c0_in
+rlabel space -407 528 -405 530 1 a0_in
+rlabel space -407 448 -405 450 1 b0_in
+rlabel space -407 368 -405 370 1 a1_in
+rlabel space -407 288 -405 290 1 b1_in
+rlabel space -407 208 -405 210 1 a2_in
+rlabel space -407 128 -405 130 1 b2_in
+rlabel space -407 48 -405 50 1 a3_in
+rlabel space -407 -32 -405 -30 1 b3_in
+rlabel metal1 1678 387 1680 389 0 A
+rlabel metal1 1678 267 1680 269 0 A
+rlabel metal1 1678 147 1680 149 0 A
+rlabel metal1 1678 27 1680 29 0 A
+rlabel metal1 1599 478 1601 480 1 s0_reg
+rlabel metal1 1596 358 1598 360 1 s1_reg
+rlabel metal1 1595 238 1597 240 1 s2_reg
+rlabel metal1 1596 118 1598 120 1 s3_reg
+rlabel metal1 1594 -2 1596 0 1 c4_reg
+<< end >>

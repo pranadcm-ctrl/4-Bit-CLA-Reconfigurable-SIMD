@@ -1,0 +1,44 @@
+* SPICE3 file created from sum_cell.ext - technology: scmos
+
+.option scale=1u
+
+M1000 S P C Vdd CMOSP w=20 l=2
++  ad=240 pd=104 as=120 ps=52
+M1001 S xor_cell_0/tg_10_0/S C Gnd CMOSN w=10 l=2
++  ad=120 pd=64 as=60 ps=32
+M1002 S xor_cell_0/tg_10_0/S xor_cell_0/tg_10_1/IN Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=288 ps=114
+M1003 S P xor_cell_0/tg_10_1/IN Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=144 ps=70
+M1004 xor_cell_0/tg_10_0/S P Gnd Gnd CMOSN w=12 l=2
++  ad=84 pd=38 as=168 ps=76
+M1005 xor_cell_0/tg_10_0/S P Vdd Vdd CMOSP w=24 l=2
++  ad=168 pd=62 as=336 ps=124
+M1006 xor_cell_0/tg_10_1/IN C Gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1007 xor_cell_0/tg_10_1/IN C Vdd Vdd CMOSP w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 xor_cell_0/tg_10_0/S Vdd 6.31fF
+C1 xor_cell_0/tg_10_0/S C 0.96fF
+C2 P S 0.90fF
+C3 Gnd C 1.62fF
+C4 xor_cell_0/tg_10_0/S xor_cell_0/tg_10_1/IN 0.24fF
+C5 Vdd S 2.26fF
+C6 P Vdd 13.78fF
+C7 P C 1.14fF
+C8 xor_cell_0/tg_10_0/S Gnd 2.22fF
+C9 S xor_cell_0/tg_10_1/IN 0.90fF
+C10 P xor_cell_0/tg_10_1/IN 1.94fF
+C11 Vdd C 5.03fF
+C12 Vdd xor_cell_0/tg_10_1/IN 8.11fF
+C13 xor_cell_0/tg_10_0/S S 0.72fF
+C14 P xor_cell_0/tg_10_0/S 1.70fF
+C15 C xor_cell_0/tg_10_1/IN 0.90fF
+C16 Gnd S 1.44fF
+C17 P Gnd 0.24fF
+C18 xor_cell_0/tg_10_1/IN 0 8.39fF
+C19 S 0 7.65fF
+C20 Gnd 0 37.98fF
+C21 Vdd 0 11.09fF
+C22 xor_cell_0/tg_10_0/S 0 15.31fF
+C23 P 0 25.79fF

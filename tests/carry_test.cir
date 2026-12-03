@@ -1,0 +1,48 @@
+.include "TSMC_180nm.txt"
+.option scale=0.09u
+.include "carry_block.spice"
+
+VDD Vdd 0 1.8
+
+Vp0 p0 0 1.8
+Vp1 p1 0 1.8
+Vp2 p2 0 1.8
+Vp3 p3 0 1.8
+
+Vg0 g0 0 0
+Vg1 g1 0 0
+Vg2 g2 0 0
+
+Vgb0 gb0 0 1.8
+Vgb1 gb1 0 1.8
+Vgb2 gb2 0 1.8
+Vgb3 gb3 0 1.8
+
+Vc0 c0 0 PULSE(0 1.8 5n 0.05n 0.05n 4.95n 10n)
+
+Mp_c1 c1_b c1 Vdd Vdd CMOSP W=20 L=2
+Mn_c1 c1_b c1 0   0   CMOSN W=10 L=2
+Mp_c2 c2_b c2 Vdd Vdd CMOSP W=20 L=2
+Mn_c2 c2_b c2 0   0   CMOSN W=10 L=2
+Mp_c3 c3_b c3 Vdd Vdd CMOSP W=20 L=2
+Mn_c3 c3_b c3 0   0   CMOSN W=10 L=2
+Mp_c4 c4_b c4 Vdd Vdd CMOSP W=20 L=2
+Mn_c4 c4_b c4 0   0   CMOSN W=10 L=2
+
+.tran 10p 22n
+
+.control
+run
+meas tran c1_tplh TRIG v(c0) VAL=0.9 RISE=1 TARG v(c1) VAL=0.9 RISE=1
+meas tran c2_tplh TRIG v(c0) VAL=0.9 RISE=1 TARG v(c2) VAL=0.9 RISE=1
+meas tran c3_tplh TRIG v(c0) VAL=0.9 RISE=1 TARG v(c3) VAL=0.9 RISE=1
+meas tran c4_tplh TRIG v(c0) VAL=0.9 RISE=1 TARG v(c4) VAL=0.9 RISE=1
+meas tran c4_tphl TRIG v(c0) VAL=0.9 FALL=1 TARG v(c4) VAL=0.9 FALL=1
+meas tran iavg AVG i(VDD) FROM=0n TO=22n
+let ca_tpd  = (c4_tplh + c4_tphl) / 2
+let ca_pavg = -iavg * 1.8
+let ca_pdp  = ca_pavg * ca_tpd
+print ca_tpd ca_pavg ca_pdp
+plot v(c0)+8 v(c1)+6 v(c2)+4 v(c3)+2 v(c4) title "PranadCM-2025102093-Part1-Q5-CA"
+.endc
+.end

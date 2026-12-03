@@ -1,0 +1,179 @@
+timestamp 1796055429
+version 8.3
+tech scmos
+style lambda=1.0(scna20_orb)
+scale 1000 1 100
+resistclasses 26670 59550 23860 19690 27260 2000000 49 26 2505830
+use dff dff_6 1 0 -462 0 1 85
+use dff dff_7 1 0 -462 0 1 5
+use dff dff_8 1 0 -462 0 1 -75
+use dff dff_13 1 0 1274 0 1 10
+use inv_10 inv_10_4 1 0 1677 0 1 9
+use dff dff_4 1 0 -462 0 1 245
+use dff dff_5 1 0 -462 0 1 165
+use dff dff_12 1 0 1274 0 1 130
+use dff dff_11 1 0 1274 0 1 250
+use inv_10 inv_10_3 1 0 1677 0 1 129
+use inv_10 inv_10_2 1 0 1677 0 1 249
+use dff dff_1 1 0 -462 0 1 485
+use dff dff_2 1 0 -462 0 1 405
+use dff dff_3 1 0 -462 0 1 325
+use dff dff_10 1 0 1274 0 1 370
+use dff dff_9 1 0 1274 0 1 490
+use inv_10 inv_10_1 1 0 1677 0 1 369
+use inv_10 inv_10_0 1 0 1677 0 1 489
+use cla_i cla_i_0 1 0 323 0 1 18
+use dff dff_0 1 0 -462 0 1 565
+node "c4_reg" 2 21761 1576 -2 m1 0 0 0 0 0 0 0 0 0 0 0 0 463 286 0 0 0 0
+equiv "c4_reg" "A"
+node "s3_reg" 2 21761 1576 118 m1 0 0 0 0 0 0 0 0 0 0 0 0 463 286 0 0 0 0
+equiv "s3_reg" "A"
+node "m1_994_20#" 4 54206 994 20 m1 0 0 0 0 0 0 0 0 0 0 0 0 686 358 1222 618 0 0
+node "m1_n160_n87#" 4 52358 -160 -87 m1 0 0 0 0 0 0 0 0 0 0 0 0 1114 638 0 0 0 0
+node "m1_n160_n7#" 4 43005 -160 -7 m1 0 0 0 0 0 0 0 0 0 0 0 0 915 522 0 0 0 0
+node "m1_1196_84#" 3 39346 1196 84 m1 0 0 0 0 0 0 0 0 0 0 0 0 766 398 242 128 0 0
+node "m1_n160_73#" 4 49209 -160 73 m1 0 0 0 0 0 0 0 0 0 0 0 0 1047 598 0 0 0 0
+node "m1_n160_153#" 3 38446 -160 153 m1 0 0 0 0 0 0 0 0 0 0 0 0 818 474 0 0 0 0
+node "s2_reg" 2 21761 1576 238 m1 0 0 0 0 0 0 0 0 0 0 0 0 463 286 0 0 0 0
+equiv "s2_reg" "A"
+node "m1_1263_312#" 1 11891 1263 312 v 0 0 0 0 0 0 0 0 0 0 0 0 253 134 25 20 0 0
+node "m1_1125_216#" 2 34295 1125 216 m1 0 0 0 0 0 0 0 0 0 0 0 0 513 264 577 296 0 0
+node "m1_n160_233#" 4 45214 -160 233 m1 0 0 0 0 0 0 0 0 0 0 0 0 962 560 0 0 0 0
+node "m1_n160_313#" 3 34827 -160 313 m1 0 0 0 0 0 0 0 0 0 0 0 0 741 436 0 0 0 0
+node "s1_reg" 2 21761 1576 358 m1 0 0 0 0 0 0 0 0 0 0 0 0 463 286 0 0 0 0
+equiv "s1_reg" "A"
+node "m1_1263_432#" 1 11891 1263 432 v 0 0 0 0 0 0 0 0 0 0 0 0 253 134 25 20 0 0
+node "m1_1239_27#" 6 94376 1239 27 m1 0 0 0 0 0 0 0 0 0 0 0 0 2008 1012 0 0 0 0
+node "m1_1006_380#" 3 39215 1006 380 m1 0 0 0 0 0 0 0 0 0 0 0 0 477 246 909 462 0 0
+node "s0_reg" 2 20680 1577 478 m1 0 0 0 0 0 0 0 0 0 0 0 0 440 274 0 0 0 0
+node "m1_n160_393#" 3 40420 -160 393 m1 0 0 0 0 0 0 0 0 0 0 0 0 860 502 0 0 0 0
+node "m1_n160_473#" 3 30033 -160 473 m1 0 0 0 0 0 0 0 0 0 0 0 0 639 384 0 0 0 0
+node "m1_791_471#" 7 95102 791 471 m1 0 0 0 0 0 0 0 0 0 0 0 0 1734 882 782 398 0 0
+node "m1_n160_553#" 8 121297 -160 553 m1 0 0 0 0 0 0 0 0 0 0 0 0 2411 1220 495 262 0 0
+node "CLK" 36 545012 -500 -58 m1 0 0 0 0 0 0 0 0 0 0 0 0 11596 5806 0 0 0 0
+cap "m1_1239_27#" "m1_994_20#" 720
+cap "m1_1196_84#" "m1_1239_27#" 720
+cap "m1_1239_27#" "m1_1125_216#" 720
+cap "CLK" "m1_791_471#" 720
+cap "dff_8/inv_10_0/A" "dff_8/inv_10_0/Vdd!" 94
+subcap "m1_n160_n87#" -31624
+subcap "m1_n160_n7#" -33370
+cap "dff_8/tg_10_3/S_bar" "dff_8/Q" 540
+cap "dff_7/Q" "dff_7/m1_226_16#" 540
+subcap "c4_reg" -18142
+cap "c4_reg" "dff_13/m1_226_16#" 540
+cap "dff_7/inv_10_0/A" "dff_7/inv_10_0/Vdd!" 94
+cap "dff_6/inv_10_0/Vdd!" "dff_6/inv_10_0/A" 94
+subcap "m1_n160_73#" -39574
+cap "dff_6/m1_226_16#" "dff_6/Q" 540
+cap "cla_i_0/pg_slice_3/nand2_20_0/A" "cla_i_0/pg_slice_3/B" 720
+subcap "m1_994_20#" -38038
+cap "m1_994_20#" "cla_i_0/m1_684_66#" 720
+subcap "m1_1196_84#" -18061
+subcap "m1_1239_27#" -77962
+cap "dff_13/inv_10_0/Y" "m1_994_20#" 720
+cap "dff_13/inv_10_0/Vdd!" "dff_13/inv_10_0/A" 94
+cap "inv_10_4/A" "inv_10_4/Vdd!" 94
+cap "dff_5/inv_10_0/A" "dff_5/inv_10_0/Vdd!" 94
+subcap "m1_n160_153#" -28811
+cap "dff_5/Q" "dff_5/m1_226_16#" 540
+cap "cla_i_0/pg_slice_2/nand2_20_0/A" "cla_i_0/pg_slice_2/B" 720
+cap "dff_12/inv_10_0/Y" "m1_1196_84#" 720
+cap "dff_12/inv_10_0/Vdd!" "dff_12/inv_10_0/A" 94
+subcap "s3_reg" -18142
+cap "dff_12/m1_226_16#" "inv_10_3/A" 540
+cap "inv_10_3/Vdd!" "inv_10_3/A" 94
+cap "dff_4/inv_10_0/Vdd!" "dff_4/inv_10_0/A" 94
+subcap "m1_n160_233#" -24480
+cap "dff_4/tg_10_3/S_bar" "dff_4/Q" 540
+subcap "m1_1125_216#" -13427
+cap "dff_11/inv_10_0/Vdd!" "dff_11/inv_10_0/A" 94
+subcap "s2_reg" -18142
+cap "inv_10_2/Vdd!" "inv_10_2/A" 94
+cap "inv_10_2/A" "dff_11/m1_226_16#" 540
+cap "dff_3/inv_10_0/A" "dff_3/inv_10_0/Vdd!" 94
+subcap "m1_n160_313#" -14093
+subcap "m1_n160_393#" -30785
+cap "dff_3/tg_10_3/S_bar" "dff_3/Q" 540
+cap "dff_2/Q" "dff_2/m1_226_16#" 540
+cap "cla_i_0/pg_slice_1/B" "cla_i_0/pg_slice_1/A" 720
+subcap "m1_1006_380#" -23799
+subcap "m1_1263_312#" -4700
+cap "m1_1263_312#" "dff_11/m1_2_20#" 720
+cap "dff_10/inv_10_0/Vdd!" "dff_10/inv_10_0/A" 94
+subcap "s1_reg" -18142
+cap "dff_10/m1_226_16#" "inv_10_1/A" 540
+cap "inv_10_1/A" "inv_10_1/Vdd!" 94
+cap "dff_2/inv_10_0/A" "dff_2/inv_10_0/Vdd!" 94
+cap "dff_1/inv_10_0/Vdd!" "dff_1/inv_10_0/A" 94
+subcap "m1_n160_473#" -20398
+cap "dff_1/m1_226_16#" "dff_1/Q" 540
+cap "cla_i_0/pg_slice_0/B" "m1_n160_473#" 720
+cap "m1_n160_553#" "cla_i_0/m1_n7_465#" 720
+cap "cla_i_0/m2_n286_405#" "cla_i_0/carry_block_0/c0" 720
+cap "cla_i_0/m1_n7_465#" "cla_i_0/carry_block_0/c0" 720
+subcap "m1_791_471#" -93222
+subcap "m1_1263_432#" -4700
+cap "dff_10/m1_2_20#" "m1_1263_432#" 720
+subcap "s0_reg" -17061
+cap "dff_9/m1_226_16#" "inv_10_0/A" 540
+cap "dff_0/inv_10_0/A" "dff_0/inv_10_0/Vdd!" 94
+subcap "m1_n160_553#" -109077
+cap "dff_0/m1_226_16#" "dff_0/Q" 720
+cap "dff_9/inv_10_0/Vdd!" "dff_9/inv_10_0/A" 94
+cap "dff_9/inv_10_0/Y" "m1_791_471#" 720
+cap "inv_10_0/A" "inv_10_0/Vdd!" 94
+merge "dff_11/m1_2_20#" "cla_i_0/s2" -908 0 0 0 0 0 0 0 0 0 0 0 0 -8 -12 -12 -14 0 0
+merge "cla_i_0/s2" "m1_1125_216#"
+merge "dff_10/m1_2_20#" "cla_i_0/s1" -11323 0 0 0 0 0 0 0 0 0 0 0 0 -173 -98 -177 -100 0 0
+merge "cla_i_0/s1" "m1_1006_380#"
+merge "cla_i_0/pg_slice_2/nand2_20_0/A" "dff_5/Q" -26790 0 0 0 0 0 0 0 0 0 0 0 0 -570 -331 0 0 0 0
+merge "dff_5/Q" "m1_n160_153#"
+merge "cla_i_0/pg_slice_3/B" "dff_8/Q" -7824 0 0 0 0 0 0 0 0 0 0 0 0 -160 -119 0 0 0 0
+merge "dff_8/Q" "m1_n160_n87#"
+merge "inv_10_1/A" "dff_10/Q" -2162 0 0 0 0 0 0 0 0 0 0 0 0 -44 -40 0 0 0 0
+merge "dff_10/Q" "s1_reg"
+merge "dff_0/inv_10_0/A" "dff_9/inv_10_0/A" -47188 0 0 0 0 0 0 0 0 0 0 0 0 -984 -580 0 0 0 0
+merge "dff_9/inv_10_0/A" "dff_2/inv_10_0/A"
+merge "dff_2/inv_10_0/A" "dff_1/inv_10_0/A"
+merge "dff_1/inv_10_0/A" "dff_3/inv_10_0/A"
+merge "dff_3/inv_10_0/A" "dff_4/inv_10_0/A"
+merge "dff_4/inv_10_0/A" "dff_5/inv_10_0/A"
+merge "dff_5/inv_10_0/A" "dff_7/inv_10_0/A"
+merge "dff_7/inv_10_0/A" "dff_6/inv_10_0/A"
+merge "dff_6/inv_10_0/A" "dff_8/inv_10_0/A"
+merge "dff_8/inv_10_0/A" "CLK"
+merge "dff_13/D" "cla_i_0/m1_654_81#" -56143 0 0 0 0 0 0 0 0 0 0 0 0 -726 -394 -1245 -642 0 0
+merge "cla_i_0/m1_654_81#" "m1_994_20#"
+merge "inv_10_0/A" "dff_9/Q" -1081 0 0 0 0 0 0 0 0 0 0 0 0 -21 -28 0 0 0 0
+merge "dff_9/Q" "s0_reg"
+merge "cla_i_0/pg_slice_1/A" "dff_3/Q" -21667 0 0 0 0 0 0 0 0 0 0 0 0 -461 -277 0 0 0 0
+merge "dff_3/Q" "m1_n160_313#"
+merge "dff_12/D" "cla_i_0/s3" -16808 0 0 0 0 0 0 0 0 0 0 0 0 -337 -196 -96 -64 0 0
+merge "cla_i_0/s3" "m1_1196_84#"
+merge "cla_i_0/pg_slice_1/B" "dff_4/Q" -12336 0 0 0 0 0 0 0 0 0 0 0 0 -256 -163 0 0 0 0
+merge "dff_4/Q" "m1_n160_233#"
+merge "dff_11/D" "m1_1263_312#" -5697 0 0 0 0 0 0 0 0 0 0 0 0 -120 -72 -23 -20 0 0
+merge "inv_10_3/A" "dff_12/Q" -2162 0 0 0 0 0 0 0 0 0 0 0 0 -44 -40 0 0 0 0
+merge "dff_12/Q" "s3_reg"
+merge "dff_0/Q" "cla_i_0/carry_block_0/c0" -1407 0 0 0 0 0 0 0 0 0 0 0 0 -17 -18 -16 -16 0 0
+merge "cla_i_0/carry_block_0/c0" "m1_n160_553#"
+merge "cla_i_0/pg_slice_0/nand2_20_0/A" "dff_1/Q" -21197 0 0 0 0 0 0 0 0 0 0 0 0 -451 -271 0 0 0 0
+merge "dff_1/Q" "m1_n160_473#"
+merge "cla_i_0/pg_slice_0/B" "dff_2/Q" -12148 0 0 0 0 0 0 0 0 0 0 0 0 -252 -183 0 0 0 0
+merge "dff_2/Q" "m1_n160_393#"
+merge "dff_10/inv_10_0/A" "dff_11/inv_10_0/A" -11280 0 0 0 0 0 0 0 0 0 0 0 0 -232 -156 0 0 0 0
+merge "dff_11/inv_10_0/A" "dff_12/inv_10_0/A"
+merge "dff_12/inv_10_0/A" "dff_13/inv_10_0/A"
+merge "dff_13/inv_10_0/A" "m1_1239_27#"
+merge "dff_9/D" "cla_i_0/s0" -38616 0 0 0 0 0 0 0 0 0 0 0 0 -725 -386 -300 -162 0 0
+merge "cla_i_0/s0" "m1_791_471#"
+merge "inv_10_4/A" "dff_13/Q" -11186 0 0 0 0 0 0 0 0 0 0 0 0 -236 -171 0 0 0 0
+merge "dff_13/Q" "c4_reg"
+merge "inv_10_2/A" "dff_11/Q" -2162 0 0 0 0 0 0 0 0 0 0 0 0 -44 -40 0 0 0 0
+merge "dff_11/Q" "s2_reg"
+merge "cla_i_0/pg_slice_2/B" "dff_6/Q" -27141 0 0 0 0 0 0 0 0 0 0 0 0 -571 -349 0 0 0 0
+merge "dff_6/Q" "m1_n160_73#"
+merge "dff_10/D" "m1_1263_432#" -5697 0 0 0 0 0 0 0 0 0 0 0 0 -120 -72 -23 -20 0 0
+merge "cla_i_0/pg_slice_3/nand2_20_0/A" "dff_7/Q" -15980 0 0 0 0 0 0 0 0 0 0 0 0 -340 -209 0 0 0 0
+merge "dff_7/Q" "m1_n160_n7#"

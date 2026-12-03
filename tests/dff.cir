@@ -1,0 +1,56 @@
+.include "TSMC_180nm.txt"
+.param lam=0.09u Lmin={2*lam} Wn={10*lam} Wp={20*lam}
+
+.subckt NMOS d g s b params: w={Wn} l={Lmin}
+M1 d g s b CMOSN W={w} L={l} AD={w*0.45u} AS={w*0.45u} PD={2*w+0.9u} PS={2*w+0.9u}
+.ends NMOS
+
+.subckt PMOS d g s b params: w={Wp} l={Lmin}
+M1 d g s b CMOSP W={w} L={l} AD={w*0.45u} AS={w*0.45u} PD={2*w+0.9u} PS={2*w+0.9u}
+.ends PMOS
+
+.subckt inv a y vdd params: sz=1
+Xn y a 0 0 NMOS w={sz*Wn} l={Lmin}
+Xp y a vdd vdd PMOS w={sz*Wp} l={Lmin}
+.ends inv
+
+.subckt tg in out s sb vdd params: sz=1
+Xn in s out 0 NMOS w={sz*Wn} l={Lmin}
+Xp in sb out vdd PMOS w={sz*Wp} l={Lmin}
+.ends tg
+
+.subckt dff_tg d clk q vdd
+Xclk1 clk clkb vdd inv sz=1
+Xclk2 clkb clk2 vdd inv sz=1.2
+Xtg1 d m1 clkb clk2 vdd tg sz=1
+Xinv1 m1 m2 vdd inv sz=1
+Xinv2 m2 m1_f vdd inv sz=0.4
+Xtg2 m1_f m1 clk2 clkb vdd tg sz=1
+Xtg3 m2 s1 clk2 clkb vdd tg sz=1
+Xinv3 s1 q vdd inv sz=1.2
+Xinv4 q s1_f vdd inv sz=0.4
+Xtg4 s1_f s1 clkb clk2 vdd tg sz=1
+.ends dff_tg
+
+Vdd vdd 0 1.8
+* Rising CLK edges at 5.025ns (RISE=1) and 10.025ns (RISE=2)
+Vclk clk 0 PULSE(0 1.8 5n 0.05n 0.05n 2.45n 5n)
+
+* Data rises at 4.94n (85ps before CLK RISE=1) and falls at 10.04n (15ps after CLK RISE=2)
+Vd d 0 PWL(0 0 4.94n 0 4.99n 1.8 10.04n 1.8 10.09n 0)
+
+Xdff d clk q vdd dff_tg
+Xld q q_b vdd inv sz=1
+
+.tran 2p 16n
+
+.control
+run
+meas tran tsetup TRIG v(d) VAL=0.9 RISE=1 TARG v(clk) VAL=0.9 RISE=1
+meas tran tpcq_lh TRIG v(clk) VAL=0.9 RISE=1 TARG v(q) VAL=0.9 RISE=1
+meas tran thold TRIG v(clk) VAL=0.9 RISE=2 TARG v(d) VAL=0.9 FALL=1
+meas tran tpcq_hl TRIG v(clk) VAL=0.9 RISE=3 TARG v(q) VAL=0.9 FALL=1
+print tsetup tpcq_lh thold tpcq_hl
+plot v(clk)+4 v(d)+2 v(q) title "PranadCM-2025102093-Part1-Q4"
+.endc
+.end

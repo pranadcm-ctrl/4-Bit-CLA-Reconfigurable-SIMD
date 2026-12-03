@@ -1,0 +1,450 @@
+* SPICE3 file created from carry_block.ext - technology: scmos
+
+.option scale=1u
+
+M1000 nand4_32_2/a_15_n37# p2 nand4_32_2/a_7_n37# Gnd CMOSN w=32 l=2
++  ad=192 pd=76 as=192 ps=76
+M1001 nand4_32_2/a_7_n37# p1 nand4_32_2/a_n1_n37# Gnd CMOSN w=32 l=2
++  ad=0 pd=0 as=192 ps=76
+M1002 nand4_32_0/D p3 nand4_32_2/a_15_n37# Gnd CMOSN w=32 l=2
++  ad=160 pd=74 as=0 ps=0
+M1003 nand4_32_0/D g0 Vdd Vdd CMOSP w=16 l=2
++  ad=192 pd=88 as=4996 ps=2376
+M1004 Vdd p1 nand4_32_0/D Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1005 nand4_32_0/D p2 Vdd Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1006 nand4_32_2/a_n1_n37# g0 Gnd Gnd CMOSN w=32 l=2
++  ad=0 pd=0 as=2722 ps=1320
+M1007 Vdd p3 nand4_32_0/D Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1008 nand4_32_0/B g2 Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1009 Vdd p3 nand4_32_0/B Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1010 nand4_32_0/B p3 nand2_20_10/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1011 nand2_20_10/a_n1_n11# g2 Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1012 nand2_20_12/B c0 Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1013 Vdd inv_10_2/Y nand2_20_12/B Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1014 nand2_20_12/B inv_10_2/Y nand2_20_11/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1015 nand2_20_11/a_n1_n11# c0 Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1016 c4 nand2_20_12/B Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1017 Vdd inv_12_2/Y c4 Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1018 c4 inv_12_2/Y nand2_20_12/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1019 nand2_20_12/a_n1_n11# nand2_20_12/B Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1020 c1 nand2_20_1/B Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1021 Vdd gb0 c1 Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1022 c1 gb0 nand2_20_1/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1023 nand2_20_1/a_n1_n11# nand2_20_1/B Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1024 nand2_20_1/B c0 Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1025 Vdd p0 nand2_20_1/B Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1026 nand2_20_1/B p0 nand2_20_0/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1027 nand2_20_0/a_n1_n11# c0 Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1028 nand2_20_3/B g0 Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1029 Vdd p1 nand2_20_3/B Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1030 nand2_20_3/B p1 nand2_20_2/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1031 nand2_20_2/a_n1_n11# g0 Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1032 inv_12_0/Y inv_12_0/A Gnd Gnd CMOSN w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1033 inv_12_0/Y inv_12_0/A Vdd Vdd CMOSP w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1034 inv_12_0/A nand2_20_3/B Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1035 Vdd gb1 inv_12_0/A Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1036 inv_12_0/A gb1 nand2_20_3/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1037 nand2_20_3/a_n1_n11# nand2_20_3/B Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1038 inv_12_1/Y inv_12_1/A Gnd Gnd CMOSN w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1039 inv_12_1/Y inv_12_1/A Vdd Vdd CMOSP w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1040 inv_10_0/A p0 Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1041 Vdd p1 inv_10_0/A Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1042 inv_10_0/A p1 nand2_20_4/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1043 nand2_20_4/a_n1_n11# p0 Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1044 nand2_20_6/B c0 Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1045 Vdd inv_10_0/Y nand2_20_6/B Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1046 nand2_20_6/B inv_10_0/Y nand2_20_5/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1047 nand2_20_5/a_n1_n11# c0 Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1048 inv_12_2/Y inv_12_2/A Gnd Gnd CMOSN w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1049 inv_12_2/Y inv_12_2/A Vdd Vdd CMOSP w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1050 c2 nand2_20_6/B Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1051 Vdd inv_12_0/Y c2 Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1052 c2 inv_12_0/Y nand2_20_6/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1053 nand2_20_6/a_n1_n11# nand2_20_6/B Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1054 inv_10_0/Y inv_10_0/A Gnd Gnd CMOSN w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1055 inv_10_0/Y inv_10_0/A Vdd Vdd CMOSP w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1056 inv_10_1/Y inv_10_1/A Gnd Gnd CMOSN w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1057 inv_10_1/Y inv_10_1/A Vdd Vdd CMOSP w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1058 nand3_24_1/B g1 Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1059 Vdd p2 nand3_24_1/B Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1060 nand3_24_1/B p2 nand2_20_7/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1061 nand2_20_7/a_n1_n11# g1 Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1062 inv_10_2/Y inv_10_2/A Gnd Gnd CMOSN w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1063 inv_10_2/Y inv_10_2/A Vdd Vdd CMOSP w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1064 nand2_20_9/B c0 Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1065 Vdd inv_10_1/Y nand2_20_9/B Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1066 nand2_20_9/B inv_10_1/Y nand2_20_8/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1067 nand2_20_8/a_n1_n11# c0 Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1068 c3 nand2_20_9/B Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1069 Vdd inv_12_1/Y c3 Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1070 c3 inv_12_1/Y nand2_20_9/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1071 nand2_20_9/a_n1_n11# nand2_20_9/B Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1072 nand3_24_0/a_7_n22# p1 nand3_24_0/a_n1_n22# Gnd CMOSN w=24 l=2
++  ad=144 pd=60 as=144 ps=60
+M1073 nand3_24_1/C g0 Vdd Vdd CMOSP w=16 l=2
++  ad=176 pd=86 as=0 ps=0
+M1074 Vdd p1 nand3_24_1/C Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1075 nand3_24_0/a_n1_n22# g0 Gnd Gnd CMOSN w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1076 nand3_24_1/C p2 Vdd Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1077 nand3_24_1/C p2 nand3_24_0/a_7_n22# Gnd CMOSN w=24 l=2
++  ad=120 pd=58 as=0 ps=0
+M1078 nand3_24_1/a_7_n22# nand3_24_1/B nand3_24_1/a_n1_n22# Gnd CMOSN w=24 l=2
++  ad=144 pd=60 as=144 ps=60
+M1079 inv_12_1/A nand3_24_1/C Vdd Vdd CMOSP w=16 l=2
++  ad=176 pd=86 as=0 ps=0
+M1080 Vdd nand3_24_1/B inv_12_1/A Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1081 nand3_24_1/a_n1_n22# nand3_24_1/C Gnd Gnd CMOSN w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1082 inv_12_1/A gb2 Vdd Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1083 inv_12_1/A gb2 nand3_24_1/a_7_n22# Gnd CMOSN w=24 l=2
++  ad=120 pd=58 as=0 ps=0
+M1084 nand3_24_2/a_7_n22# p1 nand3_24_2/a_n1_n22# Gnd CMOSN w=24 l=2
++  ad=144 pd=60 as=144 ps=60
+M1085 inv_10_1/A p0 Vdd Vdd CMOSP w=16 l=2
++  ad=176 pd=86 as=0 ps=0
+M1086 Vdd p1 inv_10_1/A Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1087 nand3_24_2/a_n1_n22# p0 Gnd Gnd CMOSN w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1088 inv_10_1/A p2 Vdd Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1089 inv_10_1/A p2 nand3_24_2/a_7_n22# Gnd CMOSN w=24 l=2
++  ad=120 pd=58 as=0 ps=0
+M1090 nand3_24_3/a_7_n22# p2 nand3_24_3/a_n1_n22# Gnd CMOSN w=24 l=2
++  ad=144 pd=60 as=144 ps=60
+M1091 nand4_32_0/C g1 Vdd Vdd CMOSP w=16 l=2
++  ad=176 pd=86 as=0 ps=0
+M1092 Vdd p2 nand4_32_0/C Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1093 nand3_24_3/a_n1_n22# g1 Gnd Gnd CMOSN w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1094 nand4_32_0/C p3 Vdd Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1095 nand4_32_0/C p3 nand3_24_3/a_7_n22# Gnd CMOSN w=24 l=2
++  ad=120 pd=58 as=0 ps=0
+M1096 nand4_32_0/a_15_n37# nand4_32_0/B nand4_32_0/a_7_n37# Gnd CMOSN w=32 l=2
++  ad=192 pd=76 as=192 ps=76
+M1097 nand4_32_0/a_7_n37# nand4_32_0/C nand4_32_0/a_n1_n37# Gnd CMOSN w=32 l=2
++  ad=0 pd=0 as=192 ps=76
+M1098 inv_12_2/A gb3 nand4_32_0/a_15_n37# Gnd CMOSN w=32 l=2
++  ad=160 pd=74 as=0 ps=0
+M1099 inv_12_2/A nand4_32_0/D Vdd Vdd CMOSP w=16 l=2
++  ad=192 pd=88 as=0 ps=0
+M1100 Vdd nand4_32_0/C inv_12_2/A Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1101 inv_12_2/A nand4_32_0/B Vdd Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1102 nand4_32_0/a_n1_n37# nand4_32_0/D Gnd Gnd CMOSN w=32 l=2
++  ad=0 pd=0 as=0 ps=0
+M1103 Vdd gb3 inv_12_2/A Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1104 nand4_32_1/a_15_n37# p2 nand4_32_1/a_7_n37# Gnd CMOSN w=32 l=2
++  ad=192 pd=76 as=192 ps=76
+M1105 nand4_32_1/a_7_n37# p1 nand4_32_1/a_n1_n37# Gnd CMOSN w=32 l=2
++  ad=0 pd=0 as=192 ps=76
+M1106 inv_10_2/A p3 nand4_32_1/a_15_n37# Gnd CMOSN w=32 l=2
++  ad=160 pd=74 as=0 ps=0
+M1107 inv_10_2/A p0 Vdd Vdd CMOSP w=16 l=2
++  ad=192 pd=88 as=0 ps=0
+M1108 Vdd p1 inv_10_2/A Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1109 inv_10_2/A p2 Vdd Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1110 nand4_32_1/a_n1_n37# p0 Gnd Gnd CMOSN w=32 l=2
++  ad=0 pd=0 as=0 ps=0
+M1111 Vdd p3 inv_10_2/A Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 Vdd nand2_20_1/B 5.13fF
+C1 Vdd c3 2.44fF
+C2 nand4_32_0/C Gnd 0.06fF
+C3 p1 inv_12_1/Y 0.72fF
+C4 Vdd inv_12_0/A 6.72fF
+C5 Vdd c0 10.73fF
+C6 inv_12_2/A p3 4.05fF
+C7 inv_10_0/Y Gnd 0.06fF
+C8 gb3 g1 0.72fF
+C9 nand2_20_6/B Gnd 0.06fF
+C10 Vdd gb0 4.70fF
+C11 p1 nand2_20_3/B 0.24fF
+C12 nand2_20_9/B Gnd 0.06fF
+C13 inv_12_2/Y p0 0.72fF
+C14 p2 inv_12_1/A 0.54fF
+C15 inv_10_2/Y Gnd 0.06fF
+C16 nand4_32_0/B nand4_32_0/D 0.78fF
+C17 g1 Gnd 0.84fF
+C18 Vdd inv_10_1/Y 5.50fF
+C19 inv_12_1/A nand3_24_1/B 0.24fF
+C20 Vdd p3 20.76fF
+C21 c4 inv_12_2/Y 0.24fF
+C22 gb3 p0 0.72fF
+C23 Vdd p1 16.09fF
+C24 g0 g1 1.44fF
+C25 c0 inv_12_2/Y 0.72fF
+C26 Gnd p0 2.40fF
+C27 Vdd inv_12_1/Y 4.51fF
+C28 c2 inv_12_0/Y 0.24fF
+C29 inv_12_2/A Vdd 9.36fF
+C30 Vdd nand2_20_3/B 5.13fF
+C31 inv_10_0/A Gnd 0.18fF
+C32 g0 p0 2.88fF
+C33 gb3 c0 0.72fF
+C34 inv_10_1/A Gnd 0.18fF
+C35 nand3_24_1/C p1 0.24fF
+C36 nand2_20_1/B Gnd 0.06fF
+C37 p2 nand4_32_0/B 4.47fF
+C38 inv_12_0/A Gnd 0.18fF
+C39 p1 inv_12_2/Y 0.72fF
+C40 c0 Gnd 1.86fF
+C41 p2 gb2 4.04fF
+C42 gb0 Gnd 0.06fF
+C43 gb3 p3 0.76fF
+C44 gb2 nand3_24_1/B 0.24fF
+C45 g0 c0 2.16fF
+C46 gb3 p1 0.72fF
+C47 inv_10_1/Y Gnd 0.06fF
+C48 p2 g2 0.72fF
+C49 Gnd p3 0.24fF
+C50 nand4_32_0/C nand4_32_0/B 2.33fF
+C51 p1 Gnd 4.32fF
+C52 nand3_24_1/C Vdd 6.63fF
+C53 p2 nand4_32_0/D 0.24fF
+C54 g0 p3 1.11fF
+C55 inv_12_2/A gb3 0.24fF
+C56 gb1 p0 0.72fF
+C57 nand2_20_12/B inv_10_2/Y 0.24fF
+C58 g0 p1 4.32fF
+C59 inv_12_1/Y Gnd 1.50fF
+C60 Vdd inv_12_2/Y 4.47fF
+C61 nand4_32_0/B g1 0.11fF
+C62 inv_12_2/A Gnd 0.18fF
+C63 nand2_20_3/B Gnd 0.06fF
+C64 p2 inv_10_2/A 0.24fF
+C65 gb3 Vdd 9.77fF
+C66 nand4_32_0/C nand4_32_0/D 0.78fF
+C67 gb1 inv_12_0/A 0.24fF
+C68 c0 gb1 0.72fF
+C69 g2 g1 0.72fF
+C70 p2 nand3_24_1/B 1.36fF
+C71 g0 Vdd 8.05fF
+C72 g2 p0 0.72fF
+C73 gb0 c1 0.24fF
+C74 p1 gb1 1.44fF
+C75 nand3_24_1/C Gnd 0.06fF
+C76 p2 nand4_32_0/C 1.11fF
+C77 inv_12_0/Y inv_10_0/Y 0.38fF
+C78 inv_12_0/Y nand2_20_6/B 1.77fF
+C79 inv_12_2/Y Gnd 1.50fF
+C80 nand4_32_0/B p3 1.36fF
+C81 gb1 nand2_20_3/B 0.96fF
+C82 inv_12_1/A Vdd 8.23fF
+C83 g2 c0 0.72fF
+C84 nand4_32_0/B p1 0.08fF
+C85 gb3 Gnd 0.06fF
+C86 p2 g1 1.92fF
+C87 gb3 g0 0.72fF
+C88 Vdd gb1 2.68fF
+C89 g2 p3 0.32fF
+C90 inv_12_0/Y p0 0.15fF
+C91 inv_12_2/A nand4_32_0/B 0.24fF
+C92 g2 p1 0.72fF
+C93 p2 p0 1.92fF
+C94 inv_10_0/Y nand2_20_6/B 0.24fF
+C95 g0 Gnd 1.62fF
+C96 nand4_32_0/D p3 4.44fF
+C97 inv_12_0/Y inv_10_0/A 1.53fF
+C98 c2 Vdd 2.44fF
+C99 Vdd c1 2.44fF
+C100 p1 nand4_32_0/D 0.24fF
+C101 p2 inv_10_1/A 0.24fF
+C102 Vdd nand2_20_12/B 5.13fF
+C103 nand4_32_0/B Vdd 8.39fF
+C104 inv_12_0/Y c0 0.15fF
+C105 Vdd gb2 3.40fF
+C106 p2 c0 1.44fF
+C107 inv_10_2/A p3 0.24fF
+C108 p1 inv_10_2/A 0.24fF
+C109 inv_12_1/A Gnd 0.18fF
+C110 Vdd g2 2.68fF
+C111 p2 p3 1.48fF
+C112 g1 p0 1.44fF
+C113 nand3_24_1/C gb2 0.24fF
+C114 inv_12_0/Y p1 0.08fF
+C115 Vdd nand4_32_0/D 7.76fF
+C116 nand2_20_12/B inv_12_2/Y 0.96fF
+C117 p2 p1 3.20fF
+C118 gb1 Gnd 0.78fF
+C119 p1 nand3_24_1/B 5.58fF
+C120 c0 inv_10_0/Y 0.24fF
+C121 p2 inv_12_1/Y 0.62fF
+C122 g0 gb1 0.72fF
+C123 gb3 nand4_32_0/B 0.24fF
+C124 c0 inv_10_2/Y 0.24fF
+C125 Vdd inv_10_2/A 9.36fF
+C126 c0 g1 1.44fF
+C127 nand4_32_0/C p3 2.13fF
+C128 nand2_20_12/B Gnd 0.06fF
+C129 nand4_32_0/B Gnd 0.06fF
+C130 nand4_32_0/C p1 5.58fF
+C131 nand2_20_9/B inv_10_1/Y 0.24fF
+C132 gb2 Gnd 0.06fF
+C133 nand2_20_1/B p0 0.24fF
+C134 Vdd inv_12_0/Y 12.48fF
+C135 g0 nand4_32_0/B 0.08fF
+C136 p2 Vdd 20.90fF
+C137 c0 p0 2.40fF
+C138 g1 p3 0.96fF
+C139 Vdd nand3_24_1/B 5.52fF
+C140 p1 g1 1.44fF
+C141 gb0 p0 0.08fF
+C142 gb3 nand4_32_0/D 2.03fF
+C143 inv_12_2/A nand4_32_0/C 0.24fF
+C144 g2 Gnd 0.06fF
+C145 nand2_20_9/B inv_12_1/Y 0.96fF
+C146 nand4_32_0/D Gnd 0.06fF
+C147 p0 p3 0.96fF
+C148 g0 g2 0.72fF
+C149 nand3_24_1/C p2 0.86fF
+C150 nand2_20_1/B gb0 1.77fF
+C151 p1 p0 5.76fF
+C152 nand4_32_0/C Vdd 6.63fF
+C153 nand3_24_1/C nand3_24_1/B 0.78fF
+C154 gb0 c0 0.15fF
+C155 Vdd inv_10_0/Y 6.87fF
+C156 Vdd nand2_20_6/B 5.13fF
+C157 p2 inv_12_2/Y 0.72fF
+C158 inv_12_1/A gb2 0.24fF
+C159 p1 inv_10_0/A 0.24fF
+C160 inv_12_1/Y p0 0.72fF
+C161 Vdd nand2_20_9/B 5.13fF
+C162 p1 inv_10_1/A 0.24fF
+C163 inv_10_2/A Gnd 0.18fF
+C164 Vdd inv_10_2/Y 6.07fF
+C165 c0 inv_10_1/Y 0.24fF
+C166 c0 p3 0.72fF
+C167 Vdd g1 5.36fF
+C168 p2 gb3 0.72fF
+C169 p1 c0 28.08fF
+C170 inv_12_0/Y Gnd 0.06fF
+C171 inv_12_1/Y c3 0.24fF
+C172 p2 Gnd 2.52fF
+C173 c0 inv_12_1/Y 0.72fF
+C174 Vdd p0 10.73fF
+C175 nand3_24_1/B Gnd 0.06fF
+C176 p1 p3 1.24fF
+C177 p2 g0 2.72fF
+C178 Vdd inv_10_0/A 6.72fF
+C179 gb3 nand4_32_0/C 0.24fF
+C180 Vdd c4 2.44fF
+C181 Vdd inv_10_1/A 8.23fF
+C182 inv_10_2/A 0 11.90fF
+C183 p0 0 213.03fF
+C184 gb3 0 14.42fF
+C185 Gnd 0 170.66fF
+C186 nand4_32_0/C 0 8.91fF
+C187 p3 0 100.86fF
+C188 p2 0 203.83fF
+C189 g1 0 76.19fF
+C190 inv_12_1/A 0 12.56fF
+C191 gb2 0 18.60fF
+C192 nand3_24_1/C 0 17.36fF
+C193 c3 0 3.90fF
+C194 nand2_20_9/B 0 16.68fF
+C195 inv_10_2/Y 0 11.37fF
+C196 Vdd 0 40.98fF
+C197 nand3_24_1/B 0 18.26fF
+C198 inv_10_1/Y 0 16.16fF
+C199 inv_10_1/A 0 12.56fF
+C200 inv_10_0/Y 0 17.48fF
+C201 c2 0 4.28fF
+C202 inv_12_2/Y 0 51.74fF
+C203 inv_12_2/A 0 11.90fF
+C204 nand2_20_6/B 0 15.55fF
+C205 inv_10_0/A 0 12.61fF
+C206 inv_12_1/Y 0 28.18fF
+C207 inv_12_0/A 0 11.43fF
+C208 gb1 0 12.78fF
+C209 inv_12_0/Y 0 15.18fF
+C210 nand2_20_3/B 0 15.74fF
+C211 nand2_20_1/B 0 14.80fF
+C212 c1 0 5.22fF
+C213 gb0 0 15.79fF
+C214 c4 0 4.09fF
+C215 nand2_20_12/B 0 14.80fF
+C216 c0 0 224.49fF
+C217 nand4_32_0/B 0 20.54fF
+C218 g2 0 10.12fF
+C219 nand4_32_0/D 0 17.52fF
+C220 p1 0 241.44fF
+C221 g0 0 124.24fF

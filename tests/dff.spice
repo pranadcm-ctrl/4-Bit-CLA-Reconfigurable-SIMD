@@ -1,0 +1,92 @@
+* SPICE3 file created from dff.ext - technology: scmos
+
+.option scale=1u
+
+M1000 inv_10_1/A tg_10_3/S inv_5_0/Y Vdd CMOSP w=20 l=2
++  ad=240 pd=104 as=190 ps=86
+M1001 inv_10_1/A tg_10_2/S inv_5_0/Y Gnd CMOSN w=10 l=2
++  ad=120 pd=64 as=95 ps=56
+M1002 inv_10_1/A tg_10_2/S D Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=120 ps=52
+M1003 inv_10_1/A tg_10_3/S D Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=60 ps=32
+M1004 inv_12_1/A tg_10_3/S inv_5_0/A Vdd CMOSP w=20 l=2
++  ad=240 pd=104 as=260 ps=106
+M1005 inv_12_1/A tg_10_2/S inv_5_0/A Gnd CMOSN w=10 l=2
++  ad=120 pd=64 as=130 ps=66
+M1006 inv_12_1/A tg_10_2/S inv_5_1/Y Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=190 ps=86
+M1007 inv_12_1/A tg_10_3/S inv_5_1/Y Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=95 ps=56
+M1008 inv_5_0/Y inv_5_0/A Vdd Vdd CMOSP w=10 l=2
++  ad=0 pd=0 as=756 ps=300
+M1009 inv_5_0/Y inv_5_0/A Gnd Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=378 ps=192
+M1010 inv_5_1/Y Q Vdd Vdd CMOSP w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1011 inv_5_1/Y Q Gnd Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1012 tg_10_2/S tg_10_3/S Gnd Gnd CMOSN w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1013 tg_10_2/S tg_10_3/S Vdd Vdd CMOSP w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1014 Q inv_12_1/A Gnd Gnd CMOSN w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1015 Q inv_12_1/A Vdd Vdd CMOSP w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1016 tg_10_3/S inv_10_0/A Gnd Gnd CMOSN w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1017 tg_10_3/S inv_10_0/A Vdd Vdd CMOSP w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1018 inv_5_0/A inv_10_1/A Gnd Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1019 inv_5_0/A inv_10_1/A Vdd Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 Vdd inv_12_1/A 14.51fF
+C1 D tg_10_2/S 1.04fF
+C2 inv_5_1/Y tg_10_2/S 3.70fF
+C3 inv_5_0/A Gnd 0.18fF
+C4 tg_10_2/S Gnd 2.70fF
+C5 tg_10_3/S Q 0.80fF
+C6 Gnd inv_10_1/A 0.18fF
+C7 inv_5_0/A inv_5_0/Y 1.05fF
+C8 inv_5_0/Y tg_10_2/S 4.69fF
+C9 Vdd tg_10_3/S 22.73fF
+C10 inv_5_1/Y inv_12_1/A 0.90fF
+C11 inv_5_0/A tg_10_2/S 2.10fF
+C12 inv_5_0/Y inv_10_1/A 1.70fF
+C13 inv_5_0/A inv_10_1/A 2.40fF
+C14 Vdd Q 6.07fF
+C15 inv_12_1/A Gnd 0.18fF
+C16 tg_10_2/S inv_10_1/A 1.61fF
+C17 inv_12_1/A tg_10_2/S 0.80fF
+C18 tg_10_3/S D 0.78fF
+C19 tg_10_3/S inv_5_1/Y 0.24fF
+C20 Vdd inv_10_0/A 4.19fF
+C21 tg_10_3/S Gnd 0.30fF
+C22 Q Gnd 0.18fF
+C23 Vdd D 2.32fF
+C24 tg_10_3/S inv_5_0/Y 1.14fF
+C25 Vdd inv_5_1/Y 2.54fF
+C26 tg_10_3/S inv_5_0/A 2.58fF
+C27 tg_10_3/S tg_10_2/S 1.44fF
+C28 tg_10_3/S inv_10_1/A 2.11fF
+C29 Q tg_10_2/S 1.06fF
+C30 Vdd inv_5_0/Y 2.54fF
+C31 inv_10_0/A Gnd 0.18fF
+C32 Vdd inv_5_0/A 13.58fF
+C33 Vdd tg_10_2/S 11.72fF
+C34 tg_10_3/S inv_12_1/A 1.62fF
+C35 Vdd inv_10_1/A 10.44fF
+C36 Q inv_12_1/A 0.98fF
+C37 inv_5_0/A 0 20.45fF
+C38 Gnd 0 63.69fF
+C39 tg_10_3/S 0 36.95fF
+C40 Vdd 0 16.73fF
+C41 inv_10_0/A 0 4.01fF
+C42 Q 0 10.50fF
+C43 tg_10_2/S 0 32.15fF
+C44 inv_5_1/Y 0 9.59fF
+C45 inv_5_0/Y 0 5.92fF
+C46 inv_12_1/A 0 15.19fF
+C47 inv_10_1/A 0 17.79fF

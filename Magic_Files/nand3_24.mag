@@ -1,0 +1,121 @@
+magic
+tech scmos
+timestamp 1795996723
+<< nwell >>
+rect -14 25 26 53
+<< polysilicon >>
+rect -3 47 -1 50
+rect 5 47 7 50
+rect 13 47 15 50
+rect -3 8 -1 31
+rect 5 15 7 31
+rect 13 22 15 31
+rect -3 2 -1 4
+rect 5 2 7 11
+rect 13 2 15 18
+rect -3 -25 -1 -22
+rect 5 -25 7 -22
+rect 13 -25 15 -22
+<< ndiffusion >>
+rect -8 -2 -3 2
+rect -4 -6 -3 -2
+rect -8 -9 -3 -6
+rect -4 -13 -3 -9
+rect -8 -16 -3 -13
+rect -4 -20 -3 -16
+rect -8 -22 -3 -20
+rect -1 -22 5 2
+rect 7 -22 13 2
+rect 15 -2 20 2
+rect 15 -6 16 -2
+rect 15 -9 20 -6
+rect 15 -13 16 -9
+rect 15 -16 20 -13
+rect 15 -20 16 -16
+rect 15 -22 20 -20
+<< pdiffusion >>
+rect -8 46 -3 47
+rect -4 42 -3 46
+rect -8 39 -3 42
+rect -4 35 -3 39
+rect -8 31 -3 35
+rect -1 46 5 47
+rect -1 42 0 46
+rect 4 42 5 46
+rect -1 39 5 42
+rect -1 35 0 39
+rect 4 35 5 39
+rect -1 31 5 35
+rect 7 46 13 47
+rect 7 42 8 46
+rect 12 42 13 46
+rect 7 39 13 42
+rect 7 35 8 39
+rect 12 35 13 39
+rect 7 31 13 35
+rect 15 46 20 47
+rect 15 42 16 46
+rect 15 39 20 42
+rect 15 35 16 39
+rect 15 31 20 35
+<< metal1 >>
+rect -14 49 26 53
+rect -8 46 -4 49
+rect 8 46 12 49
+rect -8 39 -4 42
+rect 0 39 4 42
+rect 8 39 12 42
+rect 16 39 20 42
+rect 0 29 4 35
+rect 16 29 20 35
+rect 0 25 21 29
+rect -12 18 11 22
+rect -12 11 3 15
+rect -12 4 -4 8
+rect 18 -2 21 25
+rect -8 -9 -4 -6
+rect -8 -16 -4 -13
+rect 20 -6 21 -2
+rect 16 -9 21 -6
+rect 20 -13 21 -9
+rect 16 -16 21 -13
+rect 20 -20 21 -16
+rect -8 -24 -4 -20
+rect -14 -28 26 -24
+<< ntransistor >>
+rect -3 -22 -1 2
+rect 5 -22 7 2
+rect 13 -22 15 2
+<< ptransistor >>
+rect -3 31 -1 47
+rect 5 31 7 47
+rect 13 31 15 47
+<< polycontact >>
+rect 11 18 15 22
+rect 3 11 7 15
+rect -4 4 0 8
+<< ndcontact >>
+rect -8 -6 -4 -2
+rect -8 -13 -4 -9
+rect -8 -20 -4 -16
+rect 16 -6 20 -2
+rect 16 -13 20 -9
+rect 16 -20 20 -16
+<< pdcontact >>
+rect -8 42 -4 46
+rect -8 35 -4 39
+rect 0 42 4 46
+rect 0 35 4 39
+rect 8 42 12 46
+rect 8 35 12 39
+rect 16 42 20 46
+rect 16 35 20 39
+<< labels >>
+rlabel metal1 -10 19 -8 21 3 A
+rlabel metal1 -10 5 -8 7 3 C
+rlabel metal1 -10 12 -8 14 3 B
+rlabel metal1 -8 -27 -6 -25 1 Gnd!
+rlabel metal1 18 10 20 12 1 out
+rlabel nwell -12 39 -10 41 1 Vdd!
+rlabel metal1 -12 51 -10 53 4 Vdd!
+<< end >>

@@ -1,0 +1,20 @@
+magic
+tech scmos
+timestamp 1795983137
+<< metal1 >>
+rect -15 61 -11 67
+rect -14 29 -10 33
+rect 26 29 30 33
+rect 157 28 161 32
+rect -15 9 -11 13
+use xor_cell  xor_cell_0
+timestamp 1795982693
+transform 1 0 -27 0 1 12
+box 16 -19 194 55
+<< labels >>
+rlabel metal1 -14 29 -10 33 3 P
+rlabel metal1 26 29 30 33 1 C
+rlabel metal1 157 28 161 32 1 S
+rlabel metal1 -15 61 -11 65 4 Vdd!
+rlabel metal1 -15 9 -11 13 3 Gnd!
+<< end >>

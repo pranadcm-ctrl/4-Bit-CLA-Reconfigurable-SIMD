@@ -1,0 +1,209 @@
+.include "TSMC_180nm.txt"
+
+.param lam=0.09u
+.param Lmin={2*lam}
+.param Wn={10*lam}
+.param Wp={20*lam}
+
+.subckt NMOS d g s b params: w={Wn} l={Lmin}
+M1 d g s b CMOSN W={w} L={l} AD={w*0.45u} AS={w*0.45u} PD={2*w+0.9u} PS={2*w+0.9u}
+.ends NMOS
+
+.subckt PMOS d g s b params: w={Wp} l={Lmin}
+M1 d g s b CMOSP W={w} L={l} AD={w*0.45u} AS={w*0.45u} PD={2*w+0.9u} PS={2*w+0.9u}
+.ends PMOS
+
+.subckt inv a y vdd params: sz=1
+Xn y a 0 0 NMOS w={sz*Wn} l={Lmin}
+Xp y a vdd vdd PMOS w={sz*Wp} l={Lmin}
+.ends inv
+
+.subckt tg in out s sb vdd params: sz=1
+Xn in s  out 0   NMOS w={sz*Wn} l={Lmin}
+Xp in sb out vdd PMOS w={sz*Wp} l={Lmin}
+.ends tg
+
+.subckt nand2 a b y vdd params: sz=1
+Xn1 y a n1 0 NMOS w={2*sz*Wn} l={Lmin}
+Xn2 n1 b 0 0 NMOS w={2*sz*Wn} l={Lmin}
+Xp1 y a vdd vdd PMOS w={sz*Wp} l={Lmin}
+Xp2 y b vdd vdd PMOS w={sz*Wp} l={Lmin}
+.ends nand2
+
+.subckt nand3 a b c y vdd params: sz=1
+Xn1 y a n1 0 NMOS w={3*sz*Wn} l={Lmin}
+Xn2 n1 b n2 0 NMOS w={3*sz*Wn} l={Lmin}
+Xn3 n2 c 0 0 NMOS w={3*sz*Wn} l={Lmin}
+Xp1 y a vdd vdd PMOS w={sz*Wp} l={Lmin}
+Xp2 y b vdd vdd PMOS w={sz*Wp} l={Lmin}
+Xp3 y c vdd vdd PMOS w={sz*Wp} l={Lmin}
+.ends nand3
+
+.subckt nand4 a b c d y vdd params: sz=1
+Xn1 y a n1 0 NMOS w={4*sz*Wn} l={Lmin}
+Xn2 n1 b n2 0 NMOS w={4*sz*Wn} l={Lmin}
+Xn3 n2 c n3 0 NMOS w={4*sz*Wn} l={Lmin}
+Xn4 n3 d 0 0 NMOS w={4*sz*Wn} l={Lmin}
+Xp1 y a vdd vdd PMOS w={sz*Wp} l={Lmin}
+Xp2 y b vdd vdd PMOS w={sz*Wp} l={Lmin}
+Xp3 y c vdd vdd PMOS w={sz*Wp} l={Lmin}
+Xp4 y d vdd vdd PMOS w={sz*Wp} l={Lmin}
+.ends nand4
+
+.subckt xor_tg a b y vdd params: isz=1.2 tsz=1
+Xia a ab vdd inv sz={isz}
+Xib b bb vdd inv sz={isz}
+Xn1 y ab b 0 NMOS w={tsz*Wn} l={Lmin}
+Xp1 y a b vdd PMOS w={tsz*Wp} l={Lmin}
+Xn2 y a bb 0 NMOS w={tsz*Wn} l={Lmin}
+Xp2 y ab bb vdd PMOS w={tsz*Wp} l={Lmin}
+.ends xor_tg
+
+.subckt xnor_tg a b y vdd params: isz=1 tsz=0.8
+Xia a ab vdd inv sz={isz}
+Xib b bb vdd inv sz={isz}
+Xn1 y ab bb 0 NMOS w={tsz*Wn} l={Lmin}
+Xp1 y a bb vdd PMOS w={tsz*Wp} l={Lmin}
+Xn2 y a b 0 NMOS w={tsz*Wn} l={Lmin}
+Xp2 y ab b vdd PMOS w={tsz*Wp} l={Lmin}
+.ends xnor_tg
+
+* 1. PG Block
+.subckt PG a b p g gb vdd
+Xg a b gb vdd nand2 sz=1
+Xgi gb g vdd inv sz=2.5
+Xx a b xn vdd xnor_tg isz=1 tsz=0.8
+Xpi xn p vdd inv sz=2
+.ends PG
+
+* 2. SUM Block
+.subckt SUM p c s vdd
+Xx p c s vdd xor_tg isz=1.2 tsz=1
+.ends SUM
+
+* 3. CA Block
+.subckt CA p0 p1 p2 p3 g0 g1 g2 g3 gb0 gb1 gb2 gb3 c0 c1 c2 c3 c4 vdd
+X10 p0 c0 t10 vdd nand2 sz=1
+X1 gb0 t10 c1 vdd nand2 sz=1
+X2a p1 g0 u2a vdd nand2 sz=0.8
+X2b gb1 u2a gg2 vdd nand2 sz=0.8
+X2c gg2 ggb2 vdd inv sz=1.2
+X2d p1 p0 u2d vdd nand2 sz=0.8
+X2e u2d PG2 vdd inv sz=1
+X2f PG2 c0 t2 vdd nand2 sz=1
+X2 ggb2 t2 c2 vdd nand2 sz=1
+X3a p2 g1 u3a vdd nand2 sz=0.8
+X3b p2 p1 g0 u3b vdd nand3 sz=0.8
+X3c gb2 u3a u3b gg3 vdd nand3 sz=0.8
+X3d gg3 ggb3 vdd inv sz=1.2
+X3e p2 p1 p0 u3e vdd nand3 sz=0.8
+X3f u3e PG3 vdd inv sz=1
+X3g PG3 c0 t3 vdd nand2 sz=1
+X3 ggb3 t3 c3 vdd nand2 sz=1
+X4a p3 g2 u4a vdd nand2 sz=0.8
+X4b p3 p2 g1 u4b vdd nand3 sz=0.8
+X4c p3 p2 p1 g0 u4c vdd nand4 sz=0.8
+X4d gb3 u4a u4b u4c gg4 vdd nand4 sz=0.8
+X4e gg4 ggb4 vdd inv sz=1.2
+X4f p3 p2 p1 p0 u4f vdd nand4 sz=0.8
+X4g u4f PG4 vdd inv sz=1
+X4h PG4 c0 t4 vdd nand2 sz=1
+X4 ggb4 t4 c4 vdd nand2 sz=1
+.ends CA
+
+* 4. DFF Block
+.subckt dff_tg d clk q vdd
+Xclk1 clk  clkb vdd inv sz=1
+Xclk2 clkb clk2 vdd inv sz=1.2
+Xtg1  d    m1   clkb clk2 vdd tg  sz=1
+Xinv1 m1   m2   vdd           inv sz=1
+Xinv2 m2   m1_f vdd           inv sz=0.4
+Xtg2  m1_f m1   clk2 clkb vdd tg  sz=1
+Xtg3  m2   s1   clk2 clkb vdd tg  sz=1
+Xinv3 s1   q    vdd           inv sz=1.2
+Xinv4 q    s1_f vdd           inv sz=0.4
+Xtg4  s1_f s1   clkb clk2 vdd tg  sz=1
+.ends dff_tg
+
+* Vdd
+Vdd_pg  vdd_pg  0 1.8
+Vdd_sum vdd_sum 0 1.8
+Vdd_ca  vdd_ca  0 1.8
+Vdd_dff vdd_dff 0 1.8
+Vdd_ld  vdd_ld  0 1.8
+
+Va   a   0 PULSE(0 1.8 5n  0.05n 0.05n 4.95n 10n)
+Vb   b   0 PULSE(0 1.8 10n 0.05n 0.05n 9.95n 20n)
+Vclk clk 0 PULSE(0 1.8 2.5n 0.05n 0.05n 2.45n 5n)
+Vhi  hi  0 1.8
+Vlo  lo  0 0
+
+
+Xdut_pg a b p g gb vdd_pg PG
+Xld_p   p  p_b  vdd_ld inv sz=1
+Xld_g   g  g_b  vdd_ld inv sz=1
+Xld_gb  gb gb_b vdd_ld inv sz=1
+
+Xdut_sum a b s vdd_sum SUM
+Xld_s    s s_b vdd_ld inv sz=1
+
+Xdut_ca hi hi hi hi lo lo lo lo hi hi hi hi a c1 c2 c3 c4 vdd_ca CA
+Xld_c1  c1 c1_b vdd_ld inv sz=1
+Xld_c2  c2 c2_b vdd_ld inv sz=1
+Xld_c3  c3 c3_b vdd_ld inv sz=1
+Xld_c4  c4 c4_b vdd_ld inv sz=1
+
+Xdut_dff a clk q vdd_dff dff_tg
+Xld_q    q q_b vdd_ld inv sz=1
+
+.tran 10p 22n
+
+.control
+run
+
+
+meas tran p_tplh  TRIG v(a) VAL=0.9 RISE=1 TARG v(p)  VAL=0.9 RISE=1
+meas tran p_tphl  TRIG v(a) VAL=0.9 RISE=2 TARG v(p)  VAL=0.9 FALL=1
+meas tran g_tplh  TRIG v(a) VAL=0.9 RISE=2 TARG v(g)  VAL=0.9 RISE=1
+meas tran g_tphl  TRIG v(a) VAL=0.9 FALL=2 TARG v(g)  VAL=0.9 FALL=1
+meas tran gb_tphl TRIG v(a) VAL=0.9 RISE=2 TARG v(gb) VAL=0.9 FALL=1
+meas tran gb_tplh TRIG v(a) VAL=0.9 FALL=2 TARG v(gb) VAL=0.9 RISE=1
+let pg_tpd = (p_tplh + p_tphl) / 2
+meas tran pg_iavg AVG i(Vdd_pg) FROM=0n TO=22n
+let pg_pavg = -pg_iavg * 1.8
+let pg_pdp  = pg_pavg * pg_tpd
+print pg_tpd pg_pavg pg_pdp
+plot v(a)+8 v(b)+6 v(p)+4 v(g)+2 v(gb) title "PranadCM-2025102093-Part1-Q3"
+
+meas tran sum_tplh TRIG v(a) VAL=0.9 RISE=1 TARG v(s) VAL=0.9 RISE=1
+meas tran sum_tphl TRIG v(a) VAL=0.9 RISE=2 TARG v(s) VAL=0.9 FALL=1
+let sum_tpd = (sum_tplh + sum_tphl) / 2
+meas tran sum_iavg AVG i(Vdd_sum) FROM=0n TO=22n
+let sum_pavg = -sum_iavg * 1.8
+let sum_pdp  = sum_pavg * sum_tpd
+print sum_tpd sum_pavg sum_pdp
+plot v(a)+4 v(b)+2 v(s) title "PranadCM-2025102093-Part1-Q3"
+
+meas tran c1_tplh TRIG v(a) VAL=0.9 RISE=1 TARG v(c1) VAL=0.9 RISE=1
+meas tran c2_tplh TRIG v(a) VAL=0.9 RISE=1 TARG v(c2) VAL=0.9 RISE=1
+meas tran c3_tplh TRIG v(a) VAL=0.9 RISE=1 TARG v(c3) VAL=0.9 RISE=1
+meas tran c4_tplh TRIG v(a) VAL=0.9 RISE=1 TARG v(c4) VAL=0.9 RISE=1
+meas tran c4_tphl TRIG v(a) VAL=0.9 FALL=1 TARG v(c4) VAL=0.9 FALL=1
+let ca_tpd = (c4_tplh + c4_tphl) / 2
+meas tran ca_iavg AVG i(Vdd_ca) FROM=0n TO=22n
+let ca_pavg = -ca_iavg * 1.8
+let ca_pdp  = ca_pavg * ca_tpd
+print ca_tpd ca_pavg ca_pdp
+plot v(a)+8 v(c1)+6 v(c2)+4 v(c3)+2 v(c4) title "PranadCM-2025102093-Part1-Q3"
+
+meas tran dff_tpcq_lh TRIG v(clk) VAL=0.9 RISE=2 TARG v(q) VAL=0.9 RISE=1
+meas tran dff_tpcq_hl TRIG v(clk) VAL=0.9 RISE=3 TARG v(q) VAL=0.9 FALL=1
+let dff_tpcq = (dff_tpcq_lh + dff_tpcq_hl) / 2
+meas tran dff_iavg AVG i(Vdd_dff) FROM=0n TO=22n
+let dff_pavg = -dff_iavg * 1.8
+let dff_pdp  = dff_pavg * dff_tpcq
+print dff_tpcq dff_pavg dff_pdp
+plot v(clk)+4 v(a)+2 v(q) title "PranadCM-2025102093-Part1-Q3"
+
+.endc
+.end

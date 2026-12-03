@@ -1,0 +1,158 @@
+.include "TSMC_180nm.txt"
+
+.param lam=0.09u
+.param Lmin={2*lam}
+.param Wn={10*lam}
+.param Wp={20*lam}
+
+* NMOS 
+.subckt NMOS d g s b params: w={Wn} l={Lmin}
+M1 d g s b CMOSN W={w} L={l} AD={w*0.45u} AS={w*0.45u} PD={2*w+0.9u} PS={2*w+0.9u}
+.ends NMOS
+
+* PMOS
+.subckt PMOS d g s b params: w={Wp} l={Lmin}
+M1 d g s b CMOSP W={w} L={l} AD={w*0.45u} AS={w*0.45u} PD={2*w+0.9u} PS={2*w+0.9u}
+.ends PMOS
+
+* UNIT INVERTER (10/20)
+.subckt inv a y vdd params: sz=1
+Xn y a 0 0 NMOS w={sz*Wn} l={Lmin}
+Xp y a vdd vdd PMOS w={sz*Wp} l={Lmin}
+.ends inv
+
+* 2 input NAND
+.subckt nand2 a b y vdd params: sz=1
+Xn1 y a n1 0 NMOS w={2*sz*Wn} l={Lmin}
+Xn2 n1 b 0 0 NMOS w={2*sz*Wn} l={Lmin}
+Xp1 y a vdd vdd PMOS w={sz*Wp} l={Lmin}
+Xp2 y b vdd vdd PMOS w={sz*Wp} l={Lmin}
+.ends nand2
+
+* 3 input NAND
+.subckt nand3 a b c y vdd params: sz=1
+Xn1 y a n1 0 NMOS w={3*sz*Wn} l={Lmin}
+Xn2 n1 b n2 0 NMOS w={3*sz*Wn} l={Lmin}
+Xn3 n2 c 0 0 NMOS w={3*sz*Wn} l={Lmin}
+Xp1 y a vdd vdd PMOS w={sz*Wp} l={Lmin}
+Xp2 y b vdd vdd PMOS w={sz*Wp} l={Lmin}
+Xp3 y c vdd vdd PMOS w={sz*Wp} l={Lmin}
+.ends nand3
+
+* 4 INPUT NAND
+.subckt nand4 a b c d y vdd params: sz=1
+Xn1 y a n1 0 NMOS w={4*sz*Wn} l={Lmin}
+Xn2 n1 b n2 0 NMOS w={4*sz*Wn} l={Lmin}
+Xn3 n2 c n3 0 NMOS w={4*sz*Wn} l={Lmin}
+Xn4 n3 d 0 0 NMOS w={4*sz*Wn} l={Lmin}
+Xp1 y a vdd vdd PMOS w={sz*Wp} l={Lmin}
+Xp2 y b vdd vdd PMOS w={sz*Wp} l={Lmin}
+Xp3 y c vdd vdd PMOS w={sz*Wp} l={Lmin}
+Xp4 y d vdd vdd PMOS w={sz*Wp} l={Lmin}
+.ends nand4
+
+* TG XOR
+.subckt xor_tg a b y vdd params: isz=1.2 tsz=1
+Xia a ab vdd inv sz={isz}
+Xib b bb vdd inv sz={isz}
+Xn1 y ab b 0 NMOS w={tsz*Wn} l={Lmin}
+Xp1 y a b vdd PMOS w={tsz*Wp} l={Lmin}
+Xn2 y a bb 0 NMOS w={tsz*Wn} l={Lmin}
+Xp2 y ab bb vdd PMOS w={tsz*Wp} l={Lmin}
+.ends xor_tg
+
+* XNOR TG
+.subckt xnor_tg a b y vdd params: isz=1 tsz=0.8
+Xia a ab vdd inv sz={isz}
+Xib b bb vdd inv sz={isz}
+Xn1 y ab bb 0 NMOS w={tsz*Wn} l={Lmin}
+Xp1 y a bb vdd PMOS w={tsz*Wp} l={Lmin}
+Xn2 y a b 0 NMOS w={tsz*Wn} l={Lmin}
+Xp2 y ab b vdd PMOS w={tsz*Wp} l={Lmin}
+.ends xnor_tg
+
+* PG option pg_o1 (raw TG XOR, no inverter after P)
+.subckt pg_o1 a b p g gb vdd
+Xg a b gb vdd nand2 sz=1
+Xgi gb g vdd inv sz=2.5
+Xx a b p vdd xor_tg isz=1.2 tsz=1
+.ends pg_o1
+
+* CA option cla_o1
+.subckt cla_o1 p0 p1 p2 p3 g0 g1 g2 g3 gb0 gb1 gb2 gb3 c0 c1 c2 c3 c4 vdd
+X10 p0 c0 t10 vdd nand2 sz=1
+X1 gb0 t10 c1 vdd nand2 sz=1
+X2a p1 g0 u2a vdd nand2 sz=0.8
+X2b gb1 u2a gg2 vdd nand2 sz=0.8
+X2c gg2 ggb2 vdd inv sz=1.2
+X2d p1 p0 u2d vdd nand2 sz=0.8
+X2e u2d pg2 vdd inv sz=1
+X2f pg2 c0 t2 vdd nand2 sz=1
+X2 ggb2 t2 c2 vdd nand2 sz=1
+X3a p2 g1 u3a vdd nand2 sz=0.8
+X3b p2 p1 g0 u3b vdd nand3 sz=0.8
+X3c gb2 u3a u3b gg3 vdd nand3 sz=0.8
+X3d gg3 ggb3 vdd inv sz=1.2
+X3e p2 p1 p0 u3e vdd nand3 sz=0.8
+X3f u3e pg3 vdd inv sz=1
+X3g pg3 c0 t3 vdd nand2 sz=1
+X3 ggb3 t3 c3 vdd nand2 sz=1
+X4a p3 g2 u4a vdd nand2 sz=0.8
+X4b p3 p2 g1 u4b vdd nand3 sz=0.8
+X4c p3 p2 p1 g0 u4c vdd nand4 sz=0.8
+X4d gb3 u4a u4b u4c gg4 vdd nand4 sz=0.8
+X4e gg4 ggb4 vdd inv sz=1.2
+X4f p3 p2 p1 p0 u4f vdd nand4 sz=0.8
+X4g u4f pg4 vdd inv sz=1
+X4h pg4 c0 t4 vdd nand2 sz=1
+X4 ggb4 t4 c4 vdd nand2 sz=1
+.ends cla_o1
+
+* SUM option sum_o2 (raw TG XOR)
+.subckt sum_o2 p c s vdd
+Xx p c s vdd xor_tg isz=1.2 tsz=1
+.ends sum_o2
+
+Vdd vdd 0 1.8
+
+Vin_a0 a0 0 PWL(0 0 33n 0 33.1n 1.8 36n 1.8 36.1n 0)
+Vin_a1 a1 0 1.8
+Vin_a2 a2 0 1.8
+Vin_a3 a3 0 1.8
+Vin_b0 b0 0 0
+Vin_b1 b1 0 0
+Vin_b2 b2 0 0
+Vin_b3 b3 0 0
+Vin_c0 c0 0 1.8
+
+Xpg0 a0 b0 p0 g0 gb0 vdd pg_o1
+Xpg1 a1 b1 p1 g1 gb1 vdd pg_o1
+Xpg2 a2 b2 p2 g2 gb2 vdd pg_o1
+Xpg3 a3 b3 p3 g3 gb3 vdd pg_o1
+Xcla p0 p1 p2 p3 g0 g1 g2 g3 gb0 gb1 gb2 gb3 c0 c1 c2 c3 c4 vdd cla_o1
+Xsum0 p0 c0 s0 vdd sum_o2
+Xsum1 p1 c1 s1 vdd sum_o2
+Xsum2 p2 c2 s2 vdd sum_o2
+Xsum3 p3 c3 s3 vdd sum_o2
+
+Cload0 s0 0 1f
+Cload1 s1 0 1f
+Cload2 s2 0 1f
+Cload3 s3 0 1f
+Cload4 c4 0 1f
+
+.tran 10p 40n
+
+.control
+run
+
+meas tran tphl_adder TRIG v(a0) VAL=0.9 RISE=1 TARG v(s3) VAL=0.9 FALL=1 FROM=20n TO=35n
+meas tran tplh_adder TRIG v(a0) VAL=0.9 FALL=1 TARG v(s3) VAL=0.9 RISE=1 FROM=30n TO=40n
+
+meas tran imax_core MAX i(Vdd) FROM=20n TO=35n
+meas tran iavg_core AVG i(Vdd) FROM=20n TO=35n
+let power_core = abs(iavg_core) * 1.8
+
+plot v(a0) v(p0)+2 v(s3)+4 v(c4)+6 title "PranadCM-2025102093"
+.endc
+.end

@@ -1,0 +1,42 @@
+* Question 9
+
+.include TSMC_180nm.txt
+.param SUPPLY=1.8
+.param LAMBDA=0.09u
+.global gnd vdd
+
+* Parameters for (a)
+.param WN=9u
+.param WP={2.5*WN}
+.param CLOAD=500f
+
+* Sources
+VVDD vdd gnd DC {SUPPLY}
+
+* Input
+Vin a gnd pulse(0 1.8 0ns 100ps 100ps 9.9ns 20ns)
+
+M1 b a vdd vdd CMOSP W={WP} L=0.18u
++ AS={5*WP*LAMBDA} AD={5*WP*LAMBDA} PS={10*LAMBDA+2*WP} PD={10*LAMBDA+2*WP}
+M2 b a gnd gnd CMOSN W={WN} L=0.18u
++ AS={5*WN*LAMBDA} AD={5*WN*LAMBDA} PS={10*LAMBDA+2*WN} PD={10*LAMBDA+2*WN}
+M3 c b vdd vdd CMOSP W={WP} L=0.18u
++ AS={5*WP*LAMBDA} AD={5*WP*LAMBDA} PS={10*LAMBDA+2*WP} PD={10*LAMBDA+2*WP}
+M4 c b gnd gnd CMOSN W={WN} L=0.18u
++ AS={5*WN*LAMBDA} AD={5*WN*LAMBDA} PS={10*LAMBDA+2*WN} PD={10*LAMBDA+2*WN}
+
+CL c gnd {CLOAD}
+.tran 10ps 40ns
+
+.control
+run
+
+meas tran t_rise TRIG v(a) VAL=0.9 RISE=1 TARG v(c) VAL=0.9 RISE=1
+meas tran t_fall TRIG v(a) VAL=0.9 FALL=1 TARG v(c) VAL=0.9 FALL=1
+
+let t_pd = (t_rise + t_fall) / 2
+print t_rise t_fall t_pd
+
+plot v(a) v(b) v(c)
+.endc
+.end

@@ -1,0 +1,33 @@
+.include "TSMC_180nm.txt"
+.option scale=0.09u
+.include "pg_slice.spice"
+
+VDD Vdd 0 1.8
+Va A 0 PULSE(0 1.8 5n  0.05n 0.05n 4.95n 10n)
+Vb B 0 PULSE(0 1.8 10n 0.05n 0.05n 9.95n 20n)
+
+Mp_ld p_b  p  Vdd Vdd CMOSP W=20 L=2
+Mn_ld p_b  p  0   0   CMOSN W=10 L=2
+Mg_ld g_b  g  Vdd Vdd CMOSP W=20 L=2
+Mng_l g_b  g  0   0   CMOSN W=10 L=2
+Mgb_l gb_b gb Vdd Vdd CMOSP W=20 L=2
+Mngbl gb_b gb 0   0   CMOSN W=10 L=2
+
+.tran 10p 22n
+
+.control
+run
+meas tran p_tplh  TRIG v(A) VAL=0.9 RISE=1 TARG v(p)  VAL=0.9 RISE=1
+meas tran p_tphl  TRIG v(A) VAL=0.9 RISE=2 TARG v(p)  VAL=0.9 FALL=1
+meas tran g_tplh  TRIG v(A) VAL=0.9 RISE=2 TARG v(g)  VAL=0.9 RISE=1
+meas tran g_tphl  TRIG v(A) VAL=0.9 FALL=2 TARG v(g)  VAL=0.9 FALL=1
+meas tran gb_tphl TRIG v(A) VAL=0.9 RISE=2 TARG v(gb) VAL=0.9 FALL=1
+meas tran gb_tplh TRIG v(A) VAL=0.9 FALL=2 TARG v(gb) VAL=0.9 RISE=1
+meas tran iavg AVG i(VDD) FROM=0n TO=22n
+let pg_tpd  = (p_tplh + p_tphl) / 2
+let pg_pavg = -iavg * 1.8
+let pg_pdp  = pg_pavg * pg_tpd
+print pg_tpd pg_pavg pg_pdp
+plot v(A)+8 v(B)+6 v(p)+4 v(g)+2 v(gb) title "PranadCM-2025102093-Part1-Q5-PG"
+.endc
+.end

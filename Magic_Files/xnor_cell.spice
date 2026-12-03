@@ -1,0 +1,40 @@
+* SPICE3 file created from xnor_cell.ext - technology: scmos
+
+.option scale=1u
+
+M1000 tg_8_1/OUT tg_8_0/S tg_8_0/IN Gnd CMOSN w=8 l=2
++  ad=96 pd=56 as=118 ps=62
+M1001 tg_8_1/OUT A tg_8_0/IN Vdd CMOSP w=16 l=2
++  ad=192 pd=88 as=236 ps=98
+M1002 tg_8_1/OUT A B Gnd CMOSN w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1003 tg_8_1/OUT tg_8_0/S B Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=96 ps=44
+M1004 tg_8_0/S A Gnd Gnd CMOSN w=10 l=2
++  ad=70 pd=34 as=140 ps=68
+M1005 tg_8_0/S A Vdd Vdd CMOSP w=20 l=2
++  ad=140 pd=54 as=280 ps=108
+M1006 tg_8_0/IN B Gnd Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1007 tg_8_0/IN B Vdd Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 B tg_8_1/OUT 0.90fF
+C1 A Vdd 14.28fF
+C2 B Gnd 1.62fF
+C3 Vdd tg_8_0/IN 2.54fF
+C4 Vdd tg_8_1/OUT 5.40fF
+C5 A tg_8_0/IN 2.12fF
+C6 A tg_8_1/OUT 0.90fF
+C7 B tg_8_0/S 1.68fF
+C8 A Gnd 0.24fF
+C9 tg_8_0/S Vdd 6.40fF
+C10 tg_8_0/S A 1.70fF
+C11 tg_8_0/S tg_8_0/IN 0.96fF
+C12 tg_8_0/S Gnd 2.22fF
+C13 B Vdd 4.94fF
+C14 B A 0.24fF
+C15 tg_8_0/IN 0 13.02fF
+C16 tg_8_1/OUT 0 9.19fF
+C17 Gnd 0 37.22fF
+C18 Vdd 0 9.96fF
+C19 tg_8_0/S 0 14.93fF

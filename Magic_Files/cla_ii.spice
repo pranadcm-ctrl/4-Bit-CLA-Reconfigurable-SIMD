@@ -1,0 +1,1653 @@
+* SPICE3 file created from cla_ii.ext - technology: scmos
+
+.option scale=1u
+
+M1000 inv_10_1/A mode tg_10_1/IN Vdd pfet w=20 l=2
++  ad=240 pd=104 as=240 ps=104
+M1001 inv_10_1/A tg_10_1/S tg_10_1/IN Gnd nfet w=10 l=2
++  ad=120 pd=64 as=160 ps=82
+M1002 inv_10_1/A tg_10_1/S Gnd Vdd pfet w=20 l=2
++  ad=0 pd=0 as=120 ps=52
+M1003 inv_10_1/A mode Gnd Gnd nfet w=10 l=2
++  ad=0 pd=0 as=11568 ps=5290
+M1004 cla_i_0/carry_block_0/nand4_32_2/a_15_n37# cla_i_0/pg_slice_2/p cla_i_0/carry_block_0/nand4_32_2/a_7_n37# Gnd nfet w=32 l=2
++  ad=192 pd=76 as=192 ps=76
+M1005 cla_i_0/carry_block_0/nand4_32_2/a_7_n37# cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/nand4_32_2/a_n1_n37# Gnd nfet w=32 l=2
++  ad=0 pd=0 as=192 ps=76
+M1006 cla_i_0/carry_block_0/nand4_32_0/D cla_i_0/sum_cell_3/P cla_i_0/carry_block_0/nand4_32_2/a_15_n37# Gnd nfet w=32 l=2
++  ad=160 pd=74 as=0 ps=0
+M1007 cla_i_0/carry_block_0/nand4_32_0/D cla_i_0/pg_slice_0/g Vdd Vdd pfet w=16 l=2
++  ad=192 pd=88 as=22120 ps=9274
+M1008 Vdd cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/nand4_32_0/D Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1009 cla_i_0/carry_block_0/nand4_32_0/D cla_i_0/pg_slice_2/p Vdd Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1010 cla_i_0/carry_block_0/nand4_32_2/a_n1_n37# cla_i_0/pg_slice_0/g Gnd Gnd nfet w=32 l=2
++  ad=0 pd=0 as=0 ps=0
+M1011 Vdd cla_i_0/sum_cell_3/P cla_i_0/carry_block_0/nand4_32_0/D Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1012 cla_i_0/carry_block_0/nand4_32_0/B cla_i_0/pg_slice_2/g Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1013 Vdd cla_i_0/sum_cell_3/P cla_i_0/carry_block_0/nand4_32_0/B Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1014 cla_i_0/carry_block_0/nand4_32_0/B cla_i_0/sum_cell_3/P cla_i_0/carry_block_0/nand2_20_10/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1015 cla_i_0/carry_block_0/nand2_20_10/a_n1_n11# cla_i_0/pg_slice_2/g Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1016 cla_i_0/carry_block_0/nand2_20_12/B cla_i_0/sum_cell_0/C Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1017 Vdd cla_i_0/carry_block_0/inv_10_2/Y cla_i_0/carry_block_0/nand2_20_12/B Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1018 cla_i_0/carry_block_0/nand2_20_12/B cla_i_0/carry_block_0/inv_10_2/Y cla_i_0/carry_block_0/nand2_20_11/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1019 cla_i_0/carry_block_0/nand2_20_11/a_n1_n11# cla_i_0/sum_cell_0/C Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1020 tg_10_1/IN cla_i_0/carry_block_0/nand2_20_12/B Vdd Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1021 Vdd cla_i_0/carry_block_0/inv_12_2/Y tg_10_1/IN Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1022 tg_10_1/IN cla_i_0/carry_block_0/inv_12_2/Y cla_i_0/carry_block_0/nand2_20_12/a_n1_n11# Gnd nfet w=20 l=2
++  ad=0 pd=0 as=120 ps=52
+M1023 cla_i_0/carry_block_0/nand2_20_12/a_n1_n11# cla_i_0/carry_block_0/nand2_20_12/B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1024 cla_i_0/sum_cell_1/C cla_i_0/carry_block_0/nand2_20_1/B Vdd Vdd pfet w=20 l=2
++  ad=240 pd=104 as=0 ps=0
+M1025 Vdd cla_i_0/pg_slice_0/gb cla_i_0/sum_cell_1/C Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1026 cla_i_0/sum_cell_1/C cla_i_0/pg_slice_0/gb cla_i_0/carry_block_0/nand2_20_1/a_n1_n11# Gnd nfet w=20 l=2
++  ad=160 pd=82 as=120 ps=52
+M1027 cla_i_0/carry_block_0/nand2_20_1/a_n1_n11# cla_i_0/carry_block_0/nand2_20_1/B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1028 cla_i_0/carry_block_0/nand2_20_1/B cla_i_0/sum_cell_0/C Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1029 Vdd cla_i_0/sum_cell_0/P cla_i_0/carry_block_0/nand2_20_1/B Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1030 cla_i_0/carry_block_0/nand2_20_1/B cla_i_0/sum_cell_0/P cla_i_0/carry_block_0/nand2_20_0/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1031 cla_i_0/carry_block_0/nand2_20_0/a_n1_n11# cla_i_0/sum_cell_0/C Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1032 cla_i_0/carry_block_0/nand2_20_3/B cla_i_0/pg_slice_0/g Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1033 Vdd cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/nand2_20_3/B Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1034 cla_i_0/carry_block_0/nand2_20_3/B cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/nand2_20_2/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1035 cla_i_0/carry_block_0/nand2_20_2/a_n1_n11# cla_i_0/pg_slice_0/g Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1036 cla_i_0/carry_block_0/inv_12_0/Y cla_i_0/carry_block_0/inv_12_0/A Gnd Gnd nfet w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1037 cla_i_0/carry_block_0/inv_12_0/Y cla_i_0/carry_block_0/inv_12_0/A Vdd Vdd pfet w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1038 cla_i_0/carry_block_0/inv_12_0/A cla_i_0/carry_block_0/nand2_20_3/B Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1039 Vdd cla_i_0/pg_slice_1/gb cla_i_0/carry_block_0/inv_12_0/A Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1040 cla_i_0/carry_block_0/inv_12_0/A cla_i_0/pg_slice_1/gb cla_i_0/carry_block_0/nand2_20_3/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1041 cla_i_0/carry_block_0/nand2_20_3/a_n1_n11# cla_i_0/carry_block_0/nand2_20_3/B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1042 cla_i_0/carry_block_0/inv_10_0/A cla_i_0/sum_cell_0/P Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1043 Vdd cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/inv_10_0/A Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1044 cla_i_0/carry_block_0/inv_10_0/A cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/nand2_20_4/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1045 cla_i_0/carry_block_0/nand2_20_4/a_n1_n11# cla_i_0/sum_cell_0/P Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1046 cla_i_0/carry_block_0/inv_12_1/Y cla_i_0/carry_block_0/inv_12_1/A Gnd Gnd nfet w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1047 cla_i_0/carry_block_0/inv_12_1/Y cla_i_0/carry_block_0/inv_12_1/A Vdd Vdd pfet w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1048 cla_i_0/carry_block_0/nand2_20_6/B cla_i_0/sum_cell_0/C Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1049 Vdd cla_i_0/carry_block_0/inv_10_0/Y cla_i_0/carry_block_0/nand2_20_6/B Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1050 cla_i_0/carry_block_0/nand2_20_6/B cla_i_0/carry_block_0/inv_10_0/Y cla_i_0/carry_block_0/nand2_20_5/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1051 cla_i_0/carry_block_0/nand2_20_5/a_n1_n11# cla_i_0/sum_cell_0/C Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1052 cla_i_0/carry_block_0/inv_12_2/Y cla_i_0/carry_block_0/inv_12_2/A Gnd Gnd nfet w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1053 cla_i_0/carry_block_0/inv_12_2/Y cla_i_0/carry_block_0/inv_12_2/A Vdd Vdd pfet w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1054 cla_i_0/sum_cell_2/C cla_i_0/carry_block_0/nand2_20_6/B Vdd Vdd pfet w=20 l=2
++  ad=240 pd=104 as=0 ps=0
+M1055 Vdd cla_i_0/carry_block_0/inv_12_0/Y cla_i_0/sum_cell_2/C Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1056 cla_i_0/sum_cell_2/C cla_i_0/carry_block_0/inv_12_0/Y cla_i_0/carry_block_0/nand2_20_6/a_n1_n11# Gnd nfet w=20 l=2
++  ad=160 pd=82 as=120 ps=52
+M1057 cla_i_0/carry_block_0/nand2_20_6/a_n1_n11# cla_i_0/carry_block_0/nand2_20_6/B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1058 cla_i_0/carry_block_0/inv_10_0/Y cla_i_0/carry_block_0/inv_10_0/A Gnd Gnd nfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1059 cla_i_0/carry_block_0/inv_10_0/Y cla_i_0/carry_block_0/inv_10_0/A Vdd Vdd pfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1060 cla_i_0/carry_block_0/inv_10_1/Y cla_i_0/carry_block_0/inv_10_1/A Gnd Gnd nfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1061 cla_i_0/carry_block_0/inv_10_1/Y cla_i_0/carry_block_0/inv_10_1/A Vdd Vdd pfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1062 cla_i_0/carry_block_0/nand3_24_1/B cla_i_0/pg_slice_1/g Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1063 Vdd cla_i_0/pg_slice_2/p cla_i_0/carry_block_0/nand3_24_1/B Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1064 cla_i_0/carry_block_0/nand3_24_1/B cla_i_0/pg_slice_2/p cla_i_0/carry_block_0/nand2_20_7/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1065 cla_i_0/carry_block_0/nand2_20_7/a_n1_n11# cla_i_0/pg_slice_1/g Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1066 cla_i_0/carry_block_0/inv_10_2/Y cla_i_0/carry_block_0/inv_10_2/A Gnd Gnd nfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1067 cla_i_0/carry_block_0/inv_10_2/Y cla_i_0/carry_block_0/inv_10_2/A Vdd Vdd pfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1068 cla_i_0/carry_block_0/nand2_20_9/B cla_i_0/sum_cell_0/C Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1069 Vdd cla_i_0/carry_block_0/inv_10_1/Y cla_i_0/carry_block_0/nand2_20_9/B Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1070 cla_i_0/carry_block_0/nand2_20_9/B cla_i_0/carry_block_0/inv_10_1/Y cla_i_0/carry_block_0/nand2_20_8/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1071 cla_i_0/carry_block_0/nand2_20_8/a_n1_n11# cla_i_0/sum_cell_0/C Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1072 cla_i_0/sum_cell_3/C cla_i_0/carry_block_0/nand2_20_9/B Vdd Vdd pfet w=20 l=2
++  ad=240 pd=104 as=0 ps=0
+M1073 Vdd cla_i_0/carry_block_0/inv_12_1/Y cla_i_0/sum_cell_3/C Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1074 cla_i_0/sum_cell_3/C cla_i_0/carry_block_0/inv_12_1/Y cla_i_0/carry_block_0/nand2_20_9/a_n1_n11# Gnd nfet w=20 l=2
++  ad=160 pd=82 as=120 ps=52
+M1075 cla_i_0/carry_block_0/nand2_20_9/a_n1_n11# cla_i_0/carry_block_0/nand2_20_9/B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1076 cla_i_0/carry_block_0/nand3_24_0/a_7_n22# cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/nand3_24_0/a_n1_n22# Gnd nfet w=24 l=2
++  ad=144 pd=60 as=144 ps=60
+M1077 cla_i_0/carry_block_0/nand3_24_1/C cla_i_0/pg_slice_0/g Vdd Vdd pfet w=16 l=2
++  ad=176 pd=86 as=0 ps=0
+M1078 Vdd cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/nand3_24_1/C Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1079 cla_i_0/carry_block_0/nand3_24_0/a_n1_n22# cla_i_0/pg_slice_0/g Gnd Gnd nfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1080 cla_i_0/carry_block_0/nand3_24_1/C cla_i_0/pg_slice_2/p Vdd Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1081 cla_i_0/carry_block_0/nand3_24_1/C cla_i_0/pg_slice_2/p cla_i_0/carry_block_0/nand3_24_0/a_7_n22# Gnd nfet w=24 l=2
++  ad=120 pd=58 as=0 ps=0
+M1082 cla_i_0/carry_block_0/nand3_24_1/a_7_n22# cla_i_0/carry_block_0/nand3_24_1/B cla_i_0/carry_block_0/nand3_24_1/a_n1_n22# Gnd nfet w=24 l=2
++  ad=144 pd=60 as=144 ps=60
+M1083 cla_i_0/carry_block_0/inv_12_1/A cla_i_0/carry_block_0/nand3_24_1/C Vdd Vdd pfet w=16 l=2
++  ad=176 pd=86 as=0 ps=0
+M1084 Vdd cla_i_0/carry_block_0/nand3_24_1/B cla_i_0/carry_block_0/inv_12_1/A Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1085 cla_i_0/carry_block_0/nand3_24_1/a_n1_n22# cla_i_0/carry_block_0/nand3_24_1/C Gnd Gnd nfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1086 cla_i_0/carry_block_0/inv_12_1/A cla_i_0/pg_slice_2/gb Vdd Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1087 cla_i_0/carry_block_0/inv_12_1/A cla_i_0/pg_slice_2/gb cla_i_0/carry_block_0/nand3_24_1/a_7_n22# Gnd nfet w=24 l=2
++  ad=120 pd=58 as=0 ps=0
+M1088 cla_i_0/carry_block_0/nand3_24_2/a_7_n22# cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/nand3_24_2/a_n1_n22# Gnd nfet w=24 l=2
++  ad=144 pd=60 as=144 ps=60
+M1089 cla_i_0/carry_block_0/inv_10_1/A cla_i_0/sum_cell_0/P Vdd Vdd pfet w=16 l=2
++  ad=176 pd=86 as=0 ps=0
+M1090 Vdd cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/inv_10_1/A Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1091 cla_i_0/carry_block_0/nand3_24_2/a_n1_n22# cla_i_0/sum_cell_0/P Gnd Gnd nfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1092 cla_i_0/carry_block_0/inv_10_1/A cla_i_0/pg_slice_2/p Vdd Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1093 cla_i_0/carry_block_0/inv_10_1/A cla_i_0/pg_slice_2/p cla_i_0/carry_block_0/nand3_24_2/a_7_n22# Gnd nfet w=24 l=2
++  ad=120 pd=58 as=0 ps=0
+M1094 cla_i_0/carry_block_0/nand3_24_3/a_7_n22# cla_i_0/pg_slice_2/p cla_i_0/carry_block_0/nand3_24_3/a_n1_n22# Gnd nfet w=24 l=2
++  ad=144 pd=60 as=144 ps=60
+M1095 cla_i_0/carry_block_0/nand4_32_0/C cla_i_0/pg_slice_1/g Vdd Vdd pfet w=16 l=2
++  ad=176 pd=86 as=0 ps=0
+M1096 Vdd cla_i_0/pg_slice_2/p cla_i_0/carry_block_0/nand4_32_0/C Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1097 cla_i_0/carry_block_0/nand3_24_3/a_n1_n22# cla_i_0/pg_slice_1/g Gnd Gnd nfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1098 cla_i_0/carry_block_0/nand4_32_0/C cla_i_0/sum_cell_3/P Vdd Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1099 cla_i_0/carry_block_0/nand4_32_0/C cla_i_0/sum_cell_3/P cla_i_0/carry_block_0/nand3_24_3/a_7_n22# Gnd nfet w=24 l=2
++  ad=120 pd=58 as=0 ps=0
+M1100 cla_i_0/carry_block_0/nand4_32_0/a_15_n37# cla_i_0/carry_block_0/nand4_32_0/B cla_i_0/carry_block_0/nand4_32_0/a_7_n37# Gnd nfet w=32 l=2
++  ad=192 pd=76 as=192 ps=76
+M1101 cla_i_0/carry_block_0/nand4_32_0/a_7_n37# cla_i_0/carry_block_0/nand4_32_0/C cla_i_0/carry_block_0/nand4_32_0/a_n1_n37# Gnd nfet w=32 l=2
++  ad=0 pd=0 as=192 ps=76
+M1102 cla_i_0/carry_block_0/inv_12_2/A cla_i_0/sum_cell_3/P cla_i_0/carry_block_0/nand4_32_0/a_15_n37# Gnd nfet w=32 l=2
++  ad=160 pd=74 as=0 ps=0
+M1103 cla_i_0/carry_block_0/inv_12_2/A cla_i_0/carry_block_0/nand4_32_0/D Vdd Vdd pfet w=16 l=2
++  ad=192 pd=88 as=0 ps=0
+M1104 Vdd cla_i_0/carry_block_0/nand4_32_0/C cla_i_0/carry_block_0/inv_12_2/A Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1105 cla_i_0/carry_block_0/inv_12_2/A cla_i_0/carry_block_0/nand4_32_0/B Vdd Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1106 cla_i_0/carry_block_0/nand4_32_0/a_n1_n37# cla_i_0/carry_block_0/nand4_32_0/D Gnd Gnd nfet w=32 l=2
++  ad=0 pd=0 as=0 ps=0
+M1107 Vdd cla_i_0/sum_cell_3/P cla_i_0/carry_block_0/inv_12_2/A Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1108 cla_i_0/carry_block_0/nand4_32_1/a_15_n37# cla_i_0/pg_slice_2/p cla_i_0/carry_block_0/nand4_32_1/a_7_n37# Gnd nfet w=32 l=2
++  ad=192 pd=76 as=192 ps=76
+M1109 cla_i_0/carry_block_0/nand4_32_1/a_7_n37# cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/nand4_32_1/a_n1_n37# Gnd nfet w=32 l=2
++  ad=0 pd=0 as=192 ps=76
+M1110 cla_i_0/carry_block_0/inv_10_2/A cla_i_0/sum_cell_3/P cla_i_0/carry_block_0/nand4_32_1/a_15_n37# Gnd nfet w=32 l=2
++  ad=160 pd=74 as=0 ps=0
+M1111 cla_i_0/carry_block_0/inv_10_2/A cla_i_0/sum_cell_0/P Vdd Vdd pfet w=16 l=2
++  ad=192 pd=88 as=0 ps=0
+M1112 Vdd cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/inv_10_2/A Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1113 cla_i_0/carry_block_0/inv_10_2/A cla_i_0/pg_slice_2/p Vdd Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1114 cla_i_0/carry_block_0/nand4_32_1/a_n1_n37# cla_i_0/sum_cell_0/P Gnd Gnd nfet w=32 l=2
++  ad=0 pd=0 as=0 ps=0
+M1115 Vdd cla_i_0/sum_cell_3/P cla_i_0/carry_block_0/inv_10_2/A Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1116 cla_i_0/s1 cla_i_0/sum_cell_1/P cla_i_0/sum_cell_1/C Vdd pfet w=20 l=2
++  ad=240 pd=104 as=0 ps=0
+M1117 cla_i_0/s1 cla_i_0/sum_cell_1/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_1/C Gnd nfet w=10 l=2
++  ad=120 pd=64 as=0 ps=0
+M1118 cla_i_0/s1 cla_i_0/sum_cell_1/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_1/xor_cell_0/tg_10_1/IN Vdd pfet w=20 l=2
++  ad=0 pd=0 as=288 ps=114
+M1119 cla_i_0/s1 cla_i_0/sum_cell_1/P cla_i_0/sum_cell_1/xor_cell_0/tg_10_1/IN Gnd nfet w=10 l=2
++  ad=0 pd=0 as=144 ps=70
+M1120 cla_i_0/sum_cell_1/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_1/P Gnd Gnd nfet w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1121 cla_i_0/sum_cell_1/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_1/P Vdd Vdd pfet w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1122 cla_i_0/sum_cell_1/xor_cell_0/tg_10_1/IN cla_i_0/sum_cell_1/C Gnd Gnd nfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1123 cla_i_0/sum_cell_1/xor_cell_0/tg_10_1/IN cla_i_0/sum_cell_1/C Vdd Vdd pfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1124 cla_i_0/s0 cla_i_0/sum_cell_0/P cla_i_0/sum_cell_0/C Vdd pfet w=20 l=2
++  ad=240 pd=104 as=120 ps=52
+M1125 cla_i_0/s0 cla_i_0/sum_cell_0/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_0/C Gnd nfet w=10 l=2
++  ad=120 pd=64 as=60 ps=32
+M1126 cla_i_0/s0 cla_i_0/sum_cell_0/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_0/xor_cell_0/tg_10_1/IN Vdd pfet w=20 l=2
++  ad=0 pd=0 as=288 ps=114
+M1127 cla_i_0/s0 cla_i_0/sum_cell_0/P cla_i_0/sum_cell_0/xor_cell_0/tg_10_1/IN Gnd nfet w=10 l=2
++  ad=0 pd=0 as=144 ps=70
+M1128 cla_i_0/sum_cell_0/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_0/P Gnd Gnd nfet w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1129 cla_i_0/sum_cell_0/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_0/P Vdd Vdd pfet w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1130 cla_i_0/sum_cell_0/xor_cell_0/tg_10_1/IN cla_i_0/sum_cell_0/C Gnd Gnd nfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1131 cla_i_0/sum_cell_0/xor_cell_0/tg_10_1/IN cla_i_0/sum_cell_0/C Vdd Vdd pfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1132 cla_i_0/pg_slice_0/g cla_i_0/pg_slice_0/gb Gnd Gnd nfet w=25 l=2
++  ad=175 pd=64 as=0 ps=0
+M1133 cla_i_0/pg_slice_0/g cla_i_0/pg_slice_0/gb Vdd Vdd pfet w=50 l=2
++  ad=350 pd=114 as=0 ps=0
+M1134 cla_i_0/pg_slice_0/gb cla_i_0/pg_slice_0/B Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1135 Vdd cla_i_0/pg_slice_0/A cla_i_0/pg_slice_0/gb Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1136 cla_i_0/pg_slice_0/gb cla_i_0/pg_slice_0/A cla_i_0/pg_slice_0/nand2_20_0/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1137 cla_i_0/pg_slice_0/nand2_20_0/a_n1_n11# cla_i_0/pg_slice_0/B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1138 cla_i_0/pg_slice_0/inv_20_0/A cla_i_0/pg_slice_0/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_0/xnor_cell_0/tg_8_0/IN Gnd nfet w=8 l=2
++  ad=96 pd=56 as=118 ps=62
+M1139 cla_i_0/pg_slice_0/inv_20_0/A cla_i_0/pg_slice_0/A cla_i_0/pg_slice_0/xnor_cell_0/tg_8_0/IN Vdd pfet w=16 l=2
++  ad=192 pd=88 as=236 ps=98
+M1140 cla_i_0/pg_slice_0/inv_20_0/A cla_i_0/pg_slice_0/A cla_i_0/pg_slice_0/B Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1141 cla_i_0/pg_slice_0/inv_20_0/A cla_i_0/pg_slice_0/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_0/B Vdd pfet w=16 l=2
++  ad=0 pd=0 as=96 ps=44
+M1142 cla_i_0/pg_slice_0/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_0/A Gnd Gnd nfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1143 cla_i_0/pg_slice_0/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_0/A Vdd Vdd pfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1144 cla_i_0/pg_slice_0/xnor_cell_0/tg_8_0/IN cla_i_0/pg_slice_0/B Gnd Gnd nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1145 cla_i_0/pg_slice_0/xnor_cell_0/tg_8_0/IN cla_i_0/pg_slice_0/B Vdd Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1146 cla_i_0/sum_cell_0/P cla_i_0/pg_slice_0/inv_20_0/A Gnd Gnd nfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1147 cla_i_0/sum_cell_0/P cla_i_0/pg_slice_0/inv_20_0/A Vdd Vdd pfet w=40 l=2
++  ad=280 pd=94 as=0 ps=0
+M1148 cla_i_0/s2 cla_i_0/sum_cell_3/P cla_i_0/sum_cell_2/C Vdd pfet w=20 l=2
++  ad=240 pd=104 as=0 ps=0
+M1149 cla_i_0/s2 cla_i_0/sum_cell_2/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_2/C Gnd nfet w=10 l=2
++  ad=120 pd=64 as=0 ps=0
+M1150 cla_i_0/s2 cla_i_0/sum_cell_2/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_2/xor_cell_0/tg_10_1/IN Vdd pfet w=20 l=2
++  ad=0 pd=0 as=288 ps=114
+M1151 cla_i_0/s2 cla_i_0/sum_cell_3/P cla_i_0/sum_cell_2/xor_cell_0/tg_10_1/IN Gnd nfet w=10 l=2
++  ad=0 pd=0 as=144 ps=70
+M1152 cla_i_0/sum_cell_2/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_3/P Gnd Gnd nfet w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1153 cla_i_0/sum_cell_2/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_3/P Vdd Vdd pfet w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1154 cla_i_0/sum_cell_2/xor_cell_0/tg_10_1/IN cla_i_0/sum_cell_2/C Gnd Gnd nfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1155 cla_i_0/sum_cell_2/xor_cell_0/tg_10_1/IN cla_i_0/sum_cell_2/C Vdd Vdd pfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1156 cla_i_0/pg_slice_1/g cla_i_0/pg_slice_1/gb Gnd Gnd nfet w=25 l=2
++  ad=175 pd=64 as=0 ps=0
+M1157 cla_i_0/pg_slice_1/g cla_i_0/pg_slice_1/gb Vdd Vdd pfet w=50 l=2
++  ad=350 pd=114 as=0 ps=0
+M1158 cla_i_0/pg_slice_1/gb cla_i_0/pg_slice_1/B Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1159 Vdd cla_i_0/pg_slice_1/A cla_i_0/pg_slice_1/gb Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1160 cla_i_0/pg_slice_1/gb cla_i_0/pg_slice_1/A cla_i_0/pg_slice_1/nand2_20_0/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1161 cla_i_0/pg_slice_1/nand2_20_0/a_n1_n11# cla_i_0/pg_slice_1/B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1162 cla_i_0/pg_slice_1/inv_20_0/A cla_i_0/pg_slice_1/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_1/xnor_cell_0/tg_8_0/IN Gnd nfet w=8 l=2
++  ad=96 pd=56 as=118 ps=62
+M1163 cla_i_0/pg_slice_1/inv_20_0/A cla_i_0/pg_slice_1/A cla_i_0/pg_slice_1/xnor_cell_0/tg_8_0/IN Vdd pfet w=16 l=2
++  ad=192 pd=88 as=236 ps=98
+M1164 cla_i_0/pg_slice_1/inv_20_0/A cla_i_0/pg_slice_1/A cla_i_0/pg_slice_1/B Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1165 cla_i_0/pg_slice_1/inv_20_0/A cla_i_0/pg_slice_1/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_1/B Vdd pfet w=16 l=2
++  ad=0 pd=0 as=96 ps=44
+M1166 cla_i_0/pg_slice_1/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_1/A Gnd Gnd nfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1167 cla_i_0/pg_slice_1/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_1/A Vdd Vdd pfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1168 cla_i_0/pg_slice_1/xnor_cell_0/tg_8_0/IN cla_i_0/pg_slice_1/B Gnd Gnd nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1169 cla_i_0/pg_slice_1/xnor_cell_0/tg_8_0/IN cla_i_0/pg_slice_1/B Vdd Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1170 cla_i_0/sum_cell_1/P cla_i_0/pg_slice_1/inv_20_0/A Gnd Gnd nfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1171 cla_i_0/sum_cell_1/P cla_i_0/pg_slice_1/inv_20_0/A Vdd Vdd pfet w=40 l=2
++  ad=280 pd=94 as=0 ps=0
+M1172 cla_i_0/s3 cla_i_0/sum_cell_3/P cla_i_0/sum_cell_3/C Vdd pfet w=20 l=2
++  ad=240 pd=104 as=0 ps=0
+M1173 cla_i_0/s3 cla_i_0/sum_cell_3/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_3/C Gnd nfet w=10 l=2
++  ad=120 pd=64 as=0 ps=0
+M1174 cla_i_0/s3 cla_i_0/sum_cell_3/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_3/xor_cell_0/tg_10_1/IN Vdd pfet w=20 l=2
++  ad=0 pd=0 as=288 ps=114
+M1175 cla_i_0/s3 cla_i_0/sum_cell_3/P cla_i_0/sum_cell_3/xor_cell_0/tg_10_1/IN Gnd nfet w=10 l=2
++  ad=0 pd=0 as=144 ps=70
+M1176 cla_i_0/sum_cell_3/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_3/P Gnd Gnd nfet w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1177 cla_i_0/sum_cell_3/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_3/P Vdd Vdd pfet w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1178 cla_i_0/sum_cell_3/xor_cell_0/tg_10_1/IN cla_i_0/sum_cell_3/C Gnd Gnd nfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1179 cla_i_0/sum_cell_3/xor_cell_0/tg_10_1/IN cla_i_0/sum_cell_3/C Vdd Vdd pfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1180 cla_i_0/pg_slice_2/g cla_i_0/pg_slice_2/gb Gnd Gnd nfet w=25 l=2
++  ad=175 pd=64 as=0 ps=0
+M1181 cla_i_0/pg_slice_2/g cla_i_0/pg_slice_2/gb Vdd Vdd pfet w=50 l=2
++  ad=350 pd=114 as=0 ps=0
+M1182 cla_i_0/pg_slice_2/gb cla_i_0/pg_slice_2/B Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1183 Vdd cla_i_0/pg_slice_2/A cla_i_0/pg_slice_2/gb Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1184 cla_i_0/pg_slice_2/gb cla_i_0/pg_slice_2/A cla_i_0/pg_slice_2/nand2_20_0/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1185 cla_i_0/pg_slice_2/nand2_20_0/a_n1_n11# cla_i_0/pg_slice_2/B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1186 cla_i_0/pg_slice_2/inv_20_0/A cla_i_0/pg_slice_2/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_2/xnor_cell_0/tg_8_0/IN Gnd nfet w=8 l=2
++  ad=96 pd=56 as=118 ps=62
+M1187 cla_i_0/pg_slice_2/inv_20_0/A cla_i_0/pg_slice_2/A cla_i_0/pg_slice_2/xnor_cell_0/tg_8_0/IN Vdd pfet w=16 l=2
++  ad=192 pd=88 as=236 ps=98
+M1188 cla_i_0/pg_slice_2/inv_20_0/A cla_i_0/pg_slice_2/A cla_i_0/pg_slice_2/B Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1189 cla_i_0/pg_slice_2/inv_20_0/A cla_i_0/pg_slice_2/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_2/B Vdd pfet w=16 l=2
++  ad=0 pd=0 as=96 ps=44
+M1190 cla_i_0/pg_slice_2/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_2/A Gnd Gnd nfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1191 cla_i_0/pg_slice_2/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_2/A Vdd Vdd pfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1192 cla_i_0/pg_slice_2/xnor_cell_0/tg_8_0/IN cla_i_0/pg_slice_2/B Gnd Gnd nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1193 cla_i_0/pg_slice_2/xnor_cell_0/tg_8_0/IN cla_i_0/pg_slice_2/B Vdd Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1194 cla_i_0/pg_slice_2/p cla_i_0/pg_slice_2/inv_20_0/A Gnd Gnd nfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1195 cla_i_0/pg_slice_2/p cla_i_0/pg_slice_2/inv_20_0/A Vdd Vdd pfet w=40 l=2
++  ad=280 pd=94 as=0 ps=0
+M1196 cla_i_0/pg_slice_3/g cla_i_0/sum_cell_3/P Gnd Gnd nfet w=25 l=2
++  ad=175 pd=64 as=0 ps=0
+M1197 cla_i_0/pg_slice_3/g cla_i_0/sum_cell_3/P Vdd Vdd pfet w=50 l=2
++  ad=350 pd=114 as=0 ps=0
+M1198 cla_i_0/sum_cell_3/P cla_i_0/pg_slice_3/B Vdd Vdd pfet w=20 l=2
++  ad=400 pd=146 as=0 ps=0
+M1199 Vdd cla_i_0/pg_slice_3/A cla_i_0/sum_cell_3/P Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1200 cla_i_0/sum_cell_3/P cla_i_0/pg_slice_3/A cla_i_0/pg_slice_3/nand2_20_0/a_n1_n11# Gnd nfet w=20 l=2
++  ad=240 pd=104 as=120 ps=52
+M1201 cla_i_0/pg_slice_3/nand2_20_0/a_n1_n11# cla_i_0/pg_slice_3/B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1202 cla_i_0/pg_slice_3/inv_20_0/A cla_i_0/pg_slice_3/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_3/xnor_cell_0/tg_8_0/IN Gnd nfet w=8 l=2
++  ad=96 pd=56 as=118 ps=62
+M1203 cla_i_0/pg_slice_3/inv_20_0/A cla_i_0/pg_slice_3/A cla_i_0/pg_slice_3/xnor_cell_0/tg_8_0/IN Vdd pfet w=16 l=2
++  ad=192 pd=88 as=236 ps=98
+M1204 cla_i_0/pg_slice_3/inv_20_0/A cla_i_0/pg_slice_3/A cla_i_0/pg_slice_3/B Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1205 cla_i_0/pg_slice_3/inv_20_0/A cla_i_0/pg_slice_3/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_3/B Vdd pfet w=16 l=2
++  ad=0 pd=0 as=96 ps=44
+M1206 cla_i_0/pg_slice_3/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_3/A Gnd Gnd nfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1207 cla_i_0/pg_slice_3/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_3/A Vdd Vdd pfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1208 cla_i_0/pg_slice_3/xnor_cell_0/tg_8_0/IN cla_i_0/pg_slice_3/B Gnd Gnd nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1209 cla_i_0/pg_slice_3/xnor_cell_0/tg_8_0/IN cla_i_0/pg_slice_3/B Vdd Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1210 cla_i_0/sum_cell_3/P cla_i_0/pg_slice_3/inv_20_0/A Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1211 cla_i_0/sum_cell_3/P cla_i_0/pg_slice_3/inv_20_0/A Vdd Vdd pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1212 cla_i_1/carry_block_0/nand4_32_2/a_15_n37# cla_i_1/pg_slice_2/p cla_i_1/carry_block_0/nand4_32_2/a_7_n37# Gnd nfet w=32 l=2
++  ad=192 pd=76 as=192 ps=76
+M1213 cla_i_1/carry_block_0/nand4_32_2/a_7_n37# cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/nand4_32_2/a_n1_n37# Gnd nfet w=32 l=2
++  ad=0 pd=0 as=192 ps=76
+M1214 cla_i_1/carry_block_0/nand4_32_0/D cla_i_1/sum_cell_3/P cla_i_1/carry_block_0/nand4_32_2/a_15_n37# Gnd nfet w=32 l=2
++  ad=160 pd=74 as=0 ps=0
+M1215 cla_i_1/carry_block_0/nand4_32_0/D cla_i_1/pg_slice_0/g Vdd Vdd pfet w=16 l=2
++  ad=192 pd=88 as=0 ps=0
+M1216 Vdd cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/nand4_32_0/D Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1217 cla_i_1/carry_block_0/nand4_32_0/D cla_i_1/pg_slice_2/p Vdd Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1218 cla_i_1/carry_block_0/nand4_32_2/a_n1_n37# cla_i_1/pg_slice_0/g Gnd Gnd nfet w=32 l=2
++  ad=0 pd=0 as=0 ps=0
+M1219 Vdd cla_i_1/sum_cell_3/P cla_i_1/carry_block_0/nand4_32_0/D Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1220 cla_i_1/carry_block_0/nand4_32_0/B cla_i_1/pg_slice_2/g Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1221 Vdd cla_i_1/sum_cell_3/P cla_i_1/carry_block_0/nand4_32_0/B Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1222 cla_i_1/carry_block_0/nand4_32_0/B cla_i_1/sum_cell_3/P cla_i_1/carry_block_0/nand2_20_10/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1223 cla_i_1/carry_block_0/nand2_20_10/a_n1_n11# cla_i_1/pg_slice_2/g Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1224 cla_i_1/carry_block_0/nand2_20_12/B inv_20_0/Y Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1225 Vdd cla_i_1/carry_block_0/inv_10_2/Y cla_i_1/carry_block_0/nand2_20_12/B Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1226 cla_i_1/carry_block_0/nand2_20_12/B cla_i_1/carry_block_0/inv_10_2/Y cla_i_1/carry_block_0/nand2_20_11/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1227 cla_i_1/carry_block_0/nand2_20_11/a_n1_n11# inv_20_0/Y Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1228 cla_i_1/carry_block_0/c4 cla_i_1/carry_block_0/nand2_20_12/B Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1229 Vdd cla_i_1/carry_block_0/inv_12_2/Y cla_i_1/carry_block_0/c4 Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1230 cla_i_1/carry_block_0/c4 cla_i_1/carry_block_0/inv_12_2/Y cla_i_1/carry_block_0/nand2_20_12/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1231 cla_i_1/carry_block_0/nand2_20_12/a_n1_n11# cla_i_1/carry_block_0/nand2_20_12/B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1232 cla_i_1/sum_cell_1/C cla_i_1/carry_block_0/nand2_20_1/B Vdd Vdd pfet w=20 l=2
++  ad=240 pd=104 as=0 ps=0
+M1233 Vdd cla_i_1/pg_slice_0/gb cla_i_1/sum_cell_1/C Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1234 cla_i_1/sum_cell_1/C cla_i_1/pg_slice_0/gb cla_i_1/carry_block_0/nand2_20_1/a_n1_n11# Gnd nfet w=20 l=2
++  ad=160 pd=82 as=120 ps=52
+M1235 cla_i_1/carry_block_0/nand2_20_1/a_n1_n11# cla_i_1/carry_block_0/nand2_20_1/B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1236 cla_i_1/carry_block_0/nand2_20_1/B inv_20_0/Y Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1237 Vdd cla_i_1/sum_cell_0/P cla_i_1/carry_block_0/nand2_20_1/B Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1238 cla_i_1/carry_block_0/nand2_20_1/B cla_i_1/sum_cell_0/P cla_i_1/carry_block_0/nand2_20_0/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1239 cla_i_1/carry_block_0/nand2_20_0/a_n1_n11# inv_20_0/Y Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1240 cla_i_1/carry_block_0/nand2_20_3/B cla_i_1/pg_slice_0/g Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1241 Vdd cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/nand2_20_3/B Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1242 cla_i_1/carry_block_0/nand2_20_3/B cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/nand2_20_2/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1243 cla_i_1/carry_block_0/nand2_20_2/a_n1_n11# cla_i_1/pg_slice_0/g Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1244 cla_i_1/carry_block_0/inv_12_0/Y cla_i_1/carry_block_0/inv_12_0/A Gnd Gnd nfet w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1245 cla_i_1/carry_block_0/inv_12_0/Y cla_i_1/carry_block_0/inv_12_0/A Vdd Vdd pfet w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1246 cla_i_1/carry_block_0/inv_12_0/A cla_i_1/carry_block_0/nand2_20_3/B Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1247 Vdd cla_i_1/pg_slice_1/gb cla_i_1/carry_block_0/inv_12_0/A Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1248 cla_i_1/carry_block_0/inv_12_0/A cla_i_1/pg_slice_1/gb cla_i_1/carry_block_0/nand2_20_3/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1249 cla_i_1/carry_block_0/nand2_20_3/a_n1_n11# cla_i_1/carry_block_0/nand2_20_3/B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1250 cla_i_1/carry_block_0/inv_10_0/A cla_i_1/sum_cell_0/P Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1251 Vdd cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/inv_10_0/A Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1252 cla_i_1/carry_block_0/inv_10_0/A cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/nand2_20_4/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1253 cla_i_1/carry_block_0/nand2_20_4/a_n1_n11# cla_i_1/sum_cell_0/P Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1254 cla_i_1/carry_block_0/inv_12_1/Y cla_i_1/carry_block_0/inv_12_1/A Gnd Gnd nfet w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1255 cla_i_1/carry_block_0/inv_12_1/Y cla_i_1/carry_block_0/inv_12_1/A Vdd Vdd pfet w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1256 cla_i_1/carry_block_0/nand2_20_6/B inv_20_0/Y Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1257 Vdd cla_i_1/carry_block_0/inv_10_0/Y cla_i_1/carry_block_0/nand2_20_6/B Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1258 cla_i_1/carry_block_0/nand2_20_6/B cla_i_1/carry_block_0/inv_10_0/Y cla_i_1/carry_block_0/nand2_20_5/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1259 cla_i_1/carry_block_0/nand2_20_5/a_n1_n11# inv_20_0/Y Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1260 cla_i_1/carry_block_0/inv_12_2/Y cla_i_1/carry_block_0/inv_12_2/A Gnd Gnd nfet w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1261 cla_i_1/carry_block_0/inv_12_2/Y cla_i_1/carry_block_0/inv_12_2/A Vdd Vdd pfet w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1262 cla_i_1/sum_cell_2/C cla_i_1/carry_block_0/nand2_20_6/B Vdd Vdd pfet w=20 l=2
++  ad=240 pd=104 as=0 ps=0
+M1263 Vdd cla_i_1/carry_block_0/inv_12_0/Y cla_i_1/sum_cell_2/C Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1264 cla_i_1/sum_cell_2/C cla_i_1/carry_block_0/inv_12_0/Y cla_i_1/carry_block_0/nand2_20_6/a_n1_n11# Gnd nfet w=20 l=2
++  ad=160 pd=82 as=120 ps=52
+M1265 cla_i_1/carry_block_0/nand2_20_6/a_n1_n11# cla_i_1/carry_block_0/nand2_20_6/B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1266 cla_i_1/carry_block_0/inv_10_0/Y cla_i_1/carry_block_0/inv_10_0/A Gnd Gnd nfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1267 cla_i_1/carry_block_0/inv_10_0/Y cla_i_1/carry_block_0/inv_10_0/A Vdd Vdd pfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1268 cla_i_1/carry_block_0/inv_10_1/Y cla_i_1/carry_block_0/inv_10_1/A Gnd Gnd nfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1269 cla_i_1/carry_block_0/inv_10_1/Y cla_i_1/carry_block_0/inv_10_1/A Vdd Vdd pfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1270 cla_i_1/carry_block_0/nand3_24_1/B cla_i_1/pg_slice_1/g Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1271 Vdd cla_i_1/pg_slice_2/p cla_i_1/carry_block_0/nand3_24_1/B Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1272 cla_i_1/carry_block_0/nand3_24_1/B cla_i_1/pg_slice_2/p cla_i_1/carry_block_0/nand2_20_7/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1273 cla_i_1/carry_block_0/nand2_20_7/a_n1_n11# cla_i_1/pg_slice_1/g Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1274 cla_i_1/carry_block_0/inv_10_2/Y cla_i_1/carry_block_0/inv_10_2/A Gnd Gnd nfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1275 cla_i_1/carry_block_0/inv_10_2/Y cla_i_1/carry_block_0/inv_10_2/A Vdd Vdd pfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1276 cla_i_1/carry_block_0/nand2_20_9/B inv_20_0/Y Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1277 Vdd cla_i_1/carry_block_0/inv_10_1/Y cla_i_1/carry_block_0/nand2_20_9/B Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1278 cla_i_1/carry_block_0/nand2_20_9/B cla_i_1/carry_block_0/inv_10_1/Y cla_i_1/carry_block_0/nand2_20_8/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1279 cla_i_1/carry_block_0/nand2_20_8/a_n1_n11# inv_20_0/Y Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1280 cla_i_1/sum_cell_3/C cla_i_1/carry_block_0/nand2_20_9/B Vdd Vdd pfet w=20 l=2
++  ad=240 pd=104 as=0 ps=0
+M1281 Vdd cla_i_1/carry_block_0/inv_12_1/Y cla_i_1/sum_cell_3/C Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1282 cla_i_1/sum_cell_3/C cla_i_1/carry_block_0/inv_12_1/Y cla_i_1/carry_block_0/nand2_20_9/a_n1_n11# Gnd nfet w=20 l=2
++  ad=160 pd=82 as=120 ps=52
+M1283 cla_i_1/carry_block_0/nand2_20_9/a_n1_n11# cla_i_1/carry_block_0/nand2_20_9/B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1284 cla_i_1/carry_block_0/nand3_24_0/a_7_n22# cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/nand3_24_0/a_n1_n22# Gnd nfet w=24 l=2
++  ad=144 pd=60 as=144 ps=60
+M1285 cla_i_1/carry_block_0/nand3_24_1/C cla_i_1/pg_slice_0/g Vdd Vdd pfet w=16 l=2
++  ad=176 pd=86 as=0 ps=0
+M1286 Vdd cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/nand3_24_1/C Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1287 cla_i_1/carry_block_0/nand3_24_0/a_n1_n22# cla_i_1/pg_slice_0/g Gnd Gnd nfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1288 cla_i_1/carry_block_0/nand3_24_1/C cla_i_1/pg_slice_2/p Vdd Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1289 cla_i_1/carry_block_0/nand3_24_1/C cla_i_1/pg_slice_2/p cla_i_1/carry_block_0/nand3_24_0/a_7_n22# Gnd nfet w=24 l=2
++  ad=120 pd=58 as=0 ps=0
+M1290 cla_i_1/carry_block_0/nand3_24_1/a_7_n22# cla_i_1/carry_block_0/nand3_24_1/B cla_i_1/carry_block_0/nand3_24_1/a_n1_n22# Gnd nfet w=24 l=2
++  ad=144 pd=60 as=144 ps=60
+M1291 cla_i_1/carry_block_0/inv_12_1/A cla_i_1/carry_block_0/nand3_24_1/C Vdd Vdd pfet w=16 l=2
++  ad=176 pd=86 as=0 ps=0
+M1292 Vdd cla_i_1/carry_block_0/nand3_24_1/B cla_i_1/carry_block_0/inv_12_1/A Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1293 cla_i_1/carry_block_0/nand3_24_1/a_n1_n22# cla_i_1/carry_block_0/nand3_24_1/C Gnd Gnd nfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1294 cla_i_1/carry_block_0/inv_12_1/A cla_i_1/pg_slice_2/gb Vdd Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1295 cla_i_1/carry_block_0/inv_12_1/A cla_i_1/pg_slice_2/gb cla_i_1/carry_block_0/nand3_24_1/a_7_n22# Gnd nfet w=24 l=2
++  ad=120 pd=58 as=0 ps=0
+M1296 cla_i_1/carry_block_0/nand3_24_2/a_7_n22# cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/nand3_24_2/a_n1_n22# Gnd nfet w=24 l=2
++  ad=144 pd=60 as=144 ps=60
+M1297 cla_i_1/carry_block_0/inv_10_1/A cla_i_1/sum_cell_0/P Vdd Vdd pfet w=16 l=2
++  ad=176 pd=86 as=0 ps=0
+M1298 Vdd cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/inv_10_1/A Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1299 cla_i_1/carry_block_0/nand3_24_2/a_n1_n22# cla_i_1/sum_cell_0/P Gnd Gnd nfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1300 cla_i_1/carry_block_0/inv_10_1/A cla_i_1/pg_slice_2/p Vdd Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1301 cla_i_1/carry_block_0/inv_10_1/A cla_i_1/pg_slice_2/p cla_i_1/carry_block_0/nand3_24_2/a_7_n22# Gnd nfet w=24 l=2
++  ad=120 pd=58 as=0 ps=0
+M1302 cla_i_1/carry_block_0/nand3_24_3/a_7_n22# cla_i_1/pg_slice_2/p cla_i_1/carry_block_0/nand3_24_3/a_n1_n22# Gnd nfet w=24 l=2
++  ad=144 pd=60 as=144 ps=60
+M1303 cla_i_1/carry_block_0/nand4_32_0/C cla_i_1/pg_slice_1/g Vdd Vdd pfet w=16 l=2
++  ad=176 pd=86 as=0 ps=0
+M1304 Vdd cla_i_1/pg_slice_2/p cla_i_1/carry_block_0/nand4_32_0/C Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1305 cla_i_1/carry_block_0/nand3_24_3/a_n1_n22# cla_i_1/pg_slice_1/g Gnd Gnd nfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1306 cla_i_1/carry_block_0/nand4_32_0/C cla_i_1/sum_cell_3/P Vdd Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1307 cla_i_1/carry_block_0/nand4_32_0/C cla_i_1/sum_cell_3/P cla_i_1/carry_block_0/nand3_24_3/a_7_n22# Gnd nfet w=24 l=2
++  ad=120 pd=58 as=0 ps=0
+M1308 cla_i_1/carry_block_0/nand4_32_0/a_15_n37# cla_i_1/carry_block_0/nand4_32_0/B cla_i_1/carry_block_0/nand4_32_0/a_7_n37# Gnd nfet w=32 l=2
++  ad=192 pd=76 as=192 ps=76
+M1309 cla_i_1/carry_block_0/nand4_32_0/a_7_n37# cla_i_1/carry_block_0/nand4_32_0/C cla_i_1/carry_block_0/nand4_32_0/a_n1_n37# Gnd nfet w=32 l=2
++  ad=0 pd=0 as=192 ps=76
+M1310 cla_i_1/carry_block_0/inv_12_2/A cla_i_1/sum_cell_3/P cla_i_1/carry_block_0/nand4_32_0/a_15_n37# Gnd nfet w=32 l=2
++  ad=160 pd=74 as=0 ps=0
+M1311 cla_i_1/carry_block_0/inv_12_2/A cla_i_1/carry_block_0/nand4_32_0/D Vdd Vdd pfet w=16 l=2
++  ad=192 pd=88 as=0 ps=0
+M1312 Vdd cla_i_1/carry_block_0/nand4_32_0/C cla_i_1/carry_block_0/inv_12_2/A Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1313 cla_i_1/carry_block_0/inv_12_2/A cla_i_1/carry_block_0/nand4_32_0/B Vdd Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1314 cla_i_1/carry_block_0/nand4_32_0/a_n1_n37# cla_i_1/carry_block_0/nand4_32_0/D Gnd Gnd nfet w=32 l=2
++  ad=0 pd=0 as=0 ps=0
+M1315 Vdd cla_i_1/sum_cell_3/P cla_i_1/carry_block_0/inv_12_2/A Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1316 cla_i_1/carry_block_0/nand4_32_1/a_15_n37# cla_i_1/pg_slice_2/p cla_i_1/carry_block_0/nand4_32_1/a_7_n37# Gnd nfet w=32 l=2
++  ad=192 pd=76 as=192 ps=76
+M1317 cla_i_1/carry_block_0/nand4_32_1/a_7_n37# cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/nand4_32_1/a_n1_n37# Gnd nfet w=32 l=2
++  ad=0 pd=0 as=192 ps=76
+M1318 cla_i_1/carry_block_0/inv_10_2/A cla_i_1/sum_cell_3/P cla_i_1/carry_block_0/nand4_32_1/a_15_n37# Gnd nfet w=32 l=2
++  ad=160 pd=74 as=0 ps=0
+M1319 cla_i_1/carry_block_0/inv_10_2/A cla_i_1/sum_cell_0/P Vdd Vdd pfet w=16 l=2
++  ad=192 pd=88 as=0 ps=0
+M1320 Vdd cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/inv_10_2/A Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1321 cla_i_1/carry_block_0/inv_10_2/A cla_i_1/pg_slice_2/p Vdd Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1322 cla_i_1/carry_block_0/nand4_32_1/a_n1_n37# cla_i_1/sum_cell_0/P Gnd Gnd nfet w=32 l=2
++  ad=0 pd=0 as=0 ps=0
+M1323 Vdd cla_i_1/sum_cell_3/P cla_i_1/carry_block_0/inv_10_2/A Vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1324 cla_i_1/s1 cla_i_1/sum_cell_1/P cla_i_1/sum_cell_1/C Vdd pfet w=20 l=2
++  ad=240 pd=104 as=0 ps=0
+M1325 cla_i_1/s1 cla_i_1/sum_cell_1/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_1/C Gnd nfet w=10 l=2
++  ad=120 pd=64 as=0 ps=0
+M1326 cla_i_1/s1 cla_i_1/sum_cell_1/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_1/xor_cell_0/tg_10_1/IN Vdd pfet w=20 l=2
++  ad=0 pd=0 as=288 ps=114
+M1327 cla_i_1/s1 cla_i_1/sum_cell_1/P cla_i_1/sum_cell_1/xor_cell_0/tg_10_1/IN Gnd nfet w=10 l=2
++  ad=0 pd=0 as=144 ps=70
+M1328 cla_i_1/sum_cell_1/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_1/P Gnd Gnd nfet w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1329 cla_i_1/sum_cell_1/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_1/P Vdd Vdd pfet w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1330 cla_i_1/sum_cell_1/xor_cell_0/tg_10_1/IN cla_i_1/sum_cell_1/C Gnd Gnd nfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1331 cla_i_1/sum_cell_1/xor_cell_0/tg_10_1/IN cla_i_1/sum_cell_1/C Vdd Vdd pfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1332 cla_i_1/s0 cla_i_1/sum_cell_0/P inv_20_0/Y Vdd pfet w=20 l=2
++  ad=240 pd=104 as=400 ps=146
+M1333 cla_i_1/s0 cla_i_1/sum_cell_0/xor_cell_0/tg_10_0/S inv_20_0/Y Gnd nfet w=10 l=2
++  ad=120 pd=64 as=200 ps=86
+M1334 cla_i_1/s0 cla_i_1/sum_cell_0/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_0/xor_cell_0/tg_10_1/IN Vdd pfet w=20 l=2
++  ad=0 pd=0 as=288 ps=114
+M1335 cla_i_1/s0 cla_i_1/sum_cell_0/P cla_i_1/sum_cell_0/xor_cell_0/tg_10_1/IN Gnd nfet w=10 l=2
++  ad=0 pd=0 as=144 ps=70
+M1336 cla_i_1/sum_cell_0/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_0/P Gnd Gnd nfet w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1337 cla_i_1/sum_cell_0/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_0/P Vdd Vdd pfet w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1338 cla_i_1/sum_cell_0/xor_cell_0/tg_10_1/IN inv_20_0/Y Gnd Gnd nfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1339 cla_i_1/sum_cell_0/xor_cell_0/tg_10_1/IN inv_20_0/Y Vdd Vdd pfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1340 cla_i_1/pg_slice_0/g cla_i_1/pg_slice_0/gb Gnd Gnd nfet w=25 l=2
++  ad=175 pd=64 as=0 ps=0
+M1341 cla_i_1/pg_slice_0/g cla_i_1/pg_slice_0/gb Vdd Vdd pfet w=50 l=2
++  ad=350 pd=114 as=0 ps=0
+M1342 cla_i_1/pg_slice_0/gb cla_i_1/pg_slice_0/B Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1343 Vdd cla_i_1/pg_slice_0/A cla_i_1/pg_slice_0/gb Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1344 cla_i_1/pg_slice_0/gb cla_i_1/pg_slice_0/A cla_i_1/pg_slice_0/nand2_20_0/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1345 cla_i_1/pg_slice_0/nand2_20_0/a_n1_n11# cla_i_1/pg_slice_0/B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1346 cla_i_1/pg_slice_0/inv_20_0/A cla_i_1/pg_slice_0/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_0/xnor_cell_0/tg_8_0/IN Gnd nfet w=8 l=2
++  ad=96 pd=56 as=118 ps=62
+M1347 cla_i_1/pg_slice_0/inv_20_0/A cla_i_1/pg_slice_0/A cla_i_1/pg_slice_0/xnor_cell_0/tg_8_0/IN Vdd pfet w=16 l=2
++  ad=192 pd=88 as=236 ps=98
+M1348 cla_i_1/pg_slice_0/inv_20_0/A cla_i_1/pg_slice_0/A cla_i_1/pg_slice_0/B Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1349 cla_i_1/pg_slice_0/inv_20_0/A cla_i_1/pg_slice_0/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_0/B Vdd pfet w=16 l=2
++  ad=0 pd=0 as=96 ps=44
+M1350 cla_i_1/pg_slice_0/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_0/A Gnd Gnd nfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1351 cla_i_1/pg_slice_0/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_0/A Vdd Vdd pfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1352 cla_i_1/pg_slice_0/xnor_cell_0/tg_8_0/IN cla_i_1/pg_slice_0/B Gnd Gnd nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1353 cla_i_1/pg_slice_0/xnor_cell_0/tg_8_0/IN cla_i_1/pg_slice_0/B Vdd Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1354 cla_i_1/sum_cell_0/P cla_i_1/pg_slice_0/inv_20_0/A Gnd Gnd nfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1355 cla_i_1/sum_cell_0/P cla_i_1/pg_slice_0/inv_20_0/A Vdd Vdd pfet w=40 l=2
++  ad=280 pd=94 as=0 ps=0
+M1356 cla_i_1/s2 cla_i_1/sum_cell_3/P cla_i_1/sum_cell_2/C Vdd pfet w=20 l=2
++  ad=240 pd=104 as=0 ps=0
+M1357 cla_i_1/s2 cla_i_1/sum_cell_2/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_2/C Gnd nfet w=10 l=2
++  ad=120 pd=64 as=0 ps=0
+M1358 cla_i_1/s2 cla_i_1/sum_cell_2/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_2/xor_cell_0/tg_10_1/IN Vdd pfet w=20 l=2
++  ad=0 pd=0 as=288 ps=114
+M1359 cla_i_1/s2 cla_i_1/sum_cell_3/P cla_i_1/sum_cell_2/xor_cell_0/tg_10_1/IN Gnd nfet w=10 l=2
++  ad=0 pd=0 as=144 ps=70
+M1360 cla_i_1/sum_cell_2/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_3/P Gnd Gnd nfet w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1361 cla_i_1/sum_cell_2/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_3/P Vdd Vdd pfet w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1362 cla_i_1/sum_cell_2/xor_cell_0/tg_10_1/IN cla_i_1/sum_cell_2/C Gnd Gnd nfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1363 cla_i_1/sum_cell_2/xor_cell_0/tg_10_1/IN cla_i_1/sum_cell_2/C Vdd Vdd pfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1364 cla_i_1/pg_slice_1/g cla_i_1/pg_slice_1/gb Gnd Gnd nfet w=25 l=2
++  ad=175 pd=64 as=0 ps=0
+M1365 cla_i_1/pg_slice_1/g cla_i_1/pg_slice_1/gb Vdd Vdd pfet w=50 l=2
++  ad=350 pd=114 as=0 ps=0
+M1366 cla_i_1/pg_slice_1/gb cla_i_1/pg_slice_1/B Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1367 Vdd cla_i_1/pg_slice_1/A cla_i_1/pg_slice_1/gb Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1368 cla_i_1/pg_slice_1/gb cla_i_1/pg_slice_1/A cla_i_1/pg_slice_1/nand2_20_0/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1369 cla_i_1/pg_slice_1/nand2_20_0/a_n1_n11# cla_i_1/pg_slice_1/B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1370 cla_i_1/pg_slice_1/inv_20_0/A cla_i_1/pg_slice_1/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_1/xnor_cell_0/tg_8_0/IN Gnd nfet w=8 l=2
++  ad=96 pd=56 as=118 ps=62
+M1371 cla_i_1/pg_slice_1/inv_20_0/A cla_i_1/pg_slice_1/A cla_i_1/pg_slice_1/xnor_cell_0/tg_8_0/IN Vdd pfet w=16 l=2
++  ad=192 pd=88 as=236 ps=98
+M1372 cla_i_1/pg_slice_1/inv_20_0/A cla_i_1/pg_slice_1/A cla_i_1/pg_slice_1/B Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1373 cla_i_1/pg_slice_1/inv_20_0/A cla_i_1/pg_slice_1/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_1/B Vdd pfet w=16 l=2
++  ad=0 pd=0 as=96 ps=44
+M1374 cla_i_1/pg_slice_1/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_1/A Gnd Gnd nfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1375 cla_i_1/pg_slice_1/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_1/A Vdd Vdd pfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1376 cla_i_1/pg_slice_1/xnor_cell_0/tg_8_0/IN cla_i_1/pg_slice_1/B Gnd Gnd nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1377 cla_i_1/pg_slice_1/xnor_cell_0/tg_8_0/IN cla_i_1/pg_slice_1/B Vdd Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1378 cla_i_1/sum_cell_1/P cla_i_1/pg_slice_1/inv_20_0/A Gnd Gnd nfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1379 cla_i_1/sum_cell_1/P cla_i_1/pg_slice_1/inv_20_0/A Vdd Vdd pfet w=40 l=2
++  ad=280 pd=94 as=0 ps=0
+M1380 cla_i_1/s3 cla_i_1/sum_cell_3/P cla_i_1/sum_cell_3/C Vdd pfet w=20 l=2
++  ad=240 pd=104 as=0 ps=0
+M1381 cla_i_1/s3 cla_i_1/sum_cell_3/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_3/C Gnd nfet w=10 l=2
++  ad=120 pd=64 as=0 ps=0
+M1382 cla_i_1/s3 cla_i_1/sum_cell_3/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_3/xor_cell_0/tg_10_1/IN Vdd pfet w=20 l=2
++  ad=0 pd=0 as=288 ps=114
+M1383 cla_i_1/s3 cla_i_1/sum_cell_3/P cla_i_1/sum_cell_3/xor_cell_0/tg_10_1/IN Gnd nfet w=10 l=2
++  ad=0 pd=0 as=144 ps=70
+M1384 cla_i_1/sum_cell_3/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_3/P Gnd Gnd nfet w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1385 cla_i_1/sum_cell_3/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_3/P Vdd Vdd pfet w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1386 cla_i_1/sum_cell_3/xor_cell_0/tg_10_1/IN cla_i_1/sum_cell_3/C Gnd Gnd nfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1387 cla_i_1/sum_cell_3/xor_cell_0/tg_10_1/IN cla_i_1/sum_cell_3/C Vdd Vdd pfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1388 cla_i_1/pg_slice_2/g cla_i_1/pg_slice_2/gb Gnd Gnd nfet w=25 l=2
++  ad=175 pd=64 as=0 ps=0
+M1389 cla_i_1/pg_slice_2/g cla_i_1/pg_slice_2/gb Vdd Vdd pfet w=50 l=2
++  ad=350 pd=114 as=0 ps=0
+M1390 cla_i_1/pg_slice_2/gb cla_i_1/pg_slice_2/B Vdd Vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1391 Vdd cla_i_1/pg_slice_2/A cla_i_1/pg_slice_2/gb Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1392 cla_i_1/pg_slice_2/gb cla_i_1/pg_slice_2/A cla_i_1/pg_slice_2/nand2_20_0/a_n1_n11# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1393 cla_i_1/pg_slice_2/nand2_20_0/a_n1_n11# cla_i_1/pg_slice_2/B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1394 cla_i_1/pg_slice_2/inv_20_0/A cla_i_1/pg_slice_2/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_2/xnor_cell_0/tg_8_0/IN Gnd nfet w=8 l=2
++  ad=96 pd=56 as=118 ps=62
+M1395 cla_i_1/pg_slice_2/inv_20_0/A cla_i_1/pg_slice_2/A cla_i_1/pg_slice_2/xnor_cell_0/tg_8_0/IN Vdd pfet w=16 l=2
++  ad=192 pd=88 as=236 ps=98
+M1396 cla_i_1/pg_slice_2/inv_20_0/A cla_i_1/pg_slice_2/A cla_i_1/pg_slice_2/B Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1397 cla_i_1/pg_slice_2/inv_20_0/A cla_i_1/pg_slice_2/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_2/B Vdd pfet w=16 l=2
++  ad=0 pd=0 as=96 ps=44
+M1398 cla_i_1/pg_slice_2/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_2/A Gnd Gnd nfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1399 cla_i_1/pg_slice_2/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_2/A Vdd Vdd pfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1400 cla_i_1/pg_slice_2/xnor_cell_0/tg_8_0/IN cla_i_1/pg_slice_2/B Gnd Gnd nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1401 cla_i_1/pg_slice_2/xnor_cell_0/tg_8_0/IN cla_i_1/pg_slice_2/B Vdd Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1402 cla_i_1/pg_slice_2/p cla_i_1/pg_slice_2/inv_20_0/A Gnd Gnd nfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1403 cla_i_1/pg_slice_2/p cla_i_1/pg_slice_2/inv_20_0/A Vdd Vdd pfet w=40 l=2
++  ad=280 pd=94 as=0 ps=0
+M1404 cla_i_1/pg_slice_3/g cla_i_1/sum_cell_3/P Gnd Gnd nfet w=25 l=2
++  ad=175 pd=64 as=0 ps=0
+M1405 cla_i_1/pg_slice_3/g cla_i_1/sum_cell_3/P Vdd Vdd pfet w=50 l=2
++  ad=350 pd=114 as=0 ps=0
+M1406 cla_i_1/sum_cell_3/P cla_i_1/pg_slice_3/B Vdd Vdd pfet w=20 l=2
++  ad=400 pd=146 as=0 ps=0
+M1407 Vdd cla_i_1/pg_slice_3/A cla_i_1/sum_cell_3/P Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1408 cla_i_1/sum_cell_3/P cla_i_1/pg_slice_3/A cla_i_1/pg_slice_3/nand2_20_0/a_n1_n11# Gnd nfet w=20 l=2
++  ad=240 pd=104 as=120 ps=52
+M1409 cla_i_1/pg_slice_3/nand2_20_0/a_n1_n11# cla_i_1/pg_slice_3/B Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1410 cla_i_1/pg_slice_3/inv_20_0/A cla_i_1/pg_slice_3/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_3/xnor_cell_0/tg_8_0/IN Gnd nfet w=8 l=2
++  ad=96 pd=56 as=118 ps=62
+M1411 cla_i_1/pg_slice_3/inv_20_0/A cla_i_1/pg_slice_3/A cla_i_1/pg_slice_3/xnor_cell_0/tg_8_0/IN Vdd pfet w=16 l=2
++  ad=192 pd=88 as=236 ps=98
+M1412 cla_i_1/pg_slice_3/inv_20_0/A cla_i_1/pg_slice_3/A cla_i_1/pg_slice_3/B Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1413 cla_i_1/pg_slice_3/inv_20_0/A cla_i_1/pg_slice_3/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_3/B Vdd pfet w=16 l=2
++  ad=0 pd=0 as=96 ps=44
+M1414 cla_i_1/pg_slice_3/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_3/A Gnd Gnd nfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1415 cla_i_1/pg_slice_3/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_3/A Vdd Vdd pfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1416 cla_i_1/pg_slice_3/xnor_cell_0/tg_8_0/IN cla_i_1/pg_slice_3/B Gnd Gnd nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1417 cla_i_1/pg_slice_3/xnor_cell_0/tg_8_0/IN cla_i_1/pg_slice_3/B Vdd Vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1418 cla_i_1/sum_cell_3/P cla_i_1/pg_slice_3/inv_20_0/A Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1419 cla_i_1/sum_cell_3/P cla_i_1/pg_slice_3/inv_20_0/A Vdd Vdd pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1420 tg_10_1/S mode Gnd Gnd nfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1421 tg_10_1/S mode Vdd Vdd pfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1422 inv_20_0/A inv_10_1/A Gnd Gnd nfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1423 inv_20_0/A inv_10_1/A Vdd Vdd pfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1424 inv_20_0/Y inv_20_0/A Gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1425 inv_20_0/Y inv_20_0/A Vdd Vdd pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 cla_i_0/pg_slice_3/A cla_i_0/sum_cell_3/P 2.58fF
+C1 cla_i_0/carry_block_0/nand4_32_0/C cla_i_0/sum_cell_3/P 2.37fF
+C2 cla_i_1/sum_cell_2/C cla_i_1/sum_cell_3/P 1.86fF
+C3 cla_i_0/pg_slice_1/A cla_i_0/pg_slice_1/g 0.98fF
+C4 cla_i_1/pg_slice_2/gb Gnd 0.96fF
+C5 Vdd cla_i_1/pg_slice_1/gb 9.41fF
+C6 cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/inv_12_1/Y 0.72fF
+C7 Gnd cla_i_1/s3 1.44fF
+C8 Gnd cla_i_1/carry_block_0/nand2_20_12/B 0.06fF
+C9 cla_i_1/carry_block_0/inv_12_1/Y cla_i_1/sum_cell_1/P 0.72fF
+C10 cla_i_0/carry_block_0/inv_12_0/A cla_i_0/pg_slice_1/gb 0.24fF
+C11 cla_i_0/pg_slice_1/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_1/B 1.68fF
+C12 cla_i_0/pg_slice_3/g cla_i_0/pg_slice_3/B 0.98fF
+C13 Gnd cla_i_1/s1 1.44fF
+C14 cla_i_1/sum_cell_1/P cla_i_1/pg_slice_2/p 3.20fF
+C15 cla_i_1/carry_block_0/inv_12_0/Y cla_i_1/sum_cell_2/C 0.24fF
+C16 Gnd cla_i_1/sum_cell_2/C 1.62fF
+C17 inv_20_0/Y cla_i_1/pg_slice_1/g 1.44fF
+C18 cla_i_1/carry_block_0/inv_12_1/Y cla_i_1/pg_slice_2/p 0.62fF
+C19 Gnd cla_i_1/carry_block_0/inv_12_2/Y 1.50fF
+C20 inv_20_0/Y cla_i_1/sum_cell_1/C 0.72fF
+C21 cla_i_1/pg_slice_1/g cla_i_1/sum_cell_0/P 1.44fF
+C22 cla_i_1/sum_cell_1/C cla_i_1/sum_cell_0/P 0.72fF
+C23 cla_i_0/sum_cell_0/P cla_i_0/pg_slice_1/gb 0.72fF
+C24 cla_i_0/pg_slice_1/A cla_i_0/pg_slice_1/xnor_cell_0/tg_8_0/IN 2.12fF
+C25 cla_i_0/s2 Vdd 2.26fF
+C26 cla_i_0/carry_block_0/inv_10_0/Y Vdd 6.87fF
+C27 cla_i_1/pg_slice_0/gb inv_20_0/Y 0.15fF
+C28 cla_i_1/pg_slice_3/B cla_i_1/sum_cell_3/P 0.90fF
+C29 cla_i_1/sum_cell_3/C cla_i_1/sum_cell_3/xor_cell_0/tg_10_1/IN 0.90fF
+C30 cla_i_0/sum_cell_2/xor_cell_0/tg_10_0/S cla_i_0/s2 0.72fF
+C31 cla_i_0/sum_cell_3/xor_cell_0/tg_10_0/S cla_i_0/s3 0.72fF
+C32 cla_i_1/pg_slice_0/gb cla_i_1/sum_cell_0/P 0.80fF
+C33 cla_i_1/pg_slice_2/B cla_i_1/pg_slice_2/A 1.35fF
+C34 cla_i_1/carry_block_0/nand2_20_3/B cla_i_1/sum_cell_1/P 0.24fF
+C35 cla_i_0/s0 Gnd 1.44fF
+C36 cla_i_0/sum_cell_3/C Vdd 8.20fF
+C37 Gnd cla_i_1/pg_slice_3/B 1.68fF
+C38 Gnd cla_i_1/pg_slice_1/inv_20_0/A 0.18fF
+C39 Gnd cla_i_1/sum_cell_0/xor_cell_0/tg_10_0/S 2.22fF
+C40 cla_i_0/pg_slice_1/gb Vdd 9.41fF
+C41 cla_i_0/carry_block_0/inv_12_0/Y cla_i_0/sum_cell_2/C 0.24fF
+C42 cla_i_1/sum_cell_1/P cla_i_1/sum_cell_1/xor_cell_0/tg_10_0/S 1.70fF
+C43 Gnd cla_i_0/s3 1.44fF
+C44 cla_i_0/sum_cell_3/C cla_i_0/sum_cell_3/xor_cell_0/tg_10_1/IN 0.90fF
+C45 Gnd cla_i_0/s1 1.44fF
+C46 Gnd cla_i_0/sum_cell_2/C 1.62fF
+C47 cla_i_0/pg_slice_3/inv_20_0/A Vdd 10.81fF
+C48 cla_i_1/carry_block_0/inv_10_0/A cla_i_1/carry_block_0/inv_12_0/Y 1.53fF
+C49 cla_i_1/sum_cell_3/C Vdd 8.20fF
+C50 cla_i_1/carry_block_0/inv_10_0/A Gnd 0.18fF
+C51 cla_i_0/pg_slice_2/xnor_cell_0/tg_8_0/IN cla_i_0/pg_slice_2/A 2.12fF
+C52 cla_i_1/pg_slice_1/A cla_i_1/pg_slice_1/g 0.98fF
+C53 cla_i_0/pg_slice_0/xnor_cell_0/tg_8_0/IN cla_i_0/pg_slice_0/A 2.12fF
+C54 cla_i_1/pg_slice_3/g cla_i_1/pg_slice_3/A 0.98fF
+C55 cla_i_0/pg_slice_2/gb cla_i_0/pg_slice_2/p 4.76fF
+C56 cla_i_0/sum_cell_0/C cla_i_0/pg_slice_1/g 1.44fF
+C57 cla_i_0/carry_block_0/nand2_20_3/B Gnd 0.06fF
+C58 cla_i_0/sum_cell_0/C cla_i_0/sum_cell_1/C 0.72fF
+C59 cla_i_0/pg_slice_0/g cla_i_0/pg_slice_1/g 1.44fF
+C60 inv_20_0/Y cla_i_1/sum_cell_0/P 6.42fF
+C61 cla_i_0/sum_cell_3/P cla_i_0/s3 0.90fF
+C62 cla_i_1/pg_slice_3/g Vdd 1.79fF
+C63 cla_i_1/sum_cell_1/P cla_i_1/pg_slice_2/g 0.72fF
+C64 cla_i_0/sum_cell_2/xor_cell_0/tg_10_1/IN cla_i_0/sum_cell_3/P 1.94fF
+C65 Gnd cla_i_0/pg_slice_3/B 1.68fF
+C66 cla_i_0/pg_slice_1/A Vdd 20.77fF
+C67 cla_i_0/pg_slice_1/inv_20_0/A Gnd 0.18fF
+C68 cla_i_0/sum_cell_0/xor_cell_0/tg_10_0/S Gnd 2.22fF
+C69 cla_i_0/carry_block_0/nand2_20_12/B cla_i_0/carry_block_0/inv_12_2/Y 0.96fF
+C70 cla_i_1/pg_slice_1/A cla_i_1/pg_slice_1/xnor_cell_0/tg_8_0/IN 2.12fF
+C71 cla_i_1/pg_slice_2/p cla_i_1/pg_slice_2/g 0.72fF
+C72 cla_i_1/pg_slice_1/g Vdd 7.15fF
+C73 cla_i_0/sum_cell_2/C cla_i_0/sum_cell_3/P 1.86fF
+C74 cla_i_1/sum_cell_1/C Vdd 8.20fF
+C75 Vdd cla_i_1/pg_slice_2/A 20.77fF
+C76 cla_i_1/pg_slice_2/xnor_cell_0/tg_8_0/IN cla_i_1/pg_slice_2/A 2.12fF
+C77 cla_i_0/pg_slice_3/inv_20_0/A cla_i_0/pg_slice_3/A 0.90fF
+C78 cla_i_1/s0 cla_i_1/sum_cell_0/P 0.90fF
+C79 cla_i_1/pg_slice_0/gb Vdd 11.42fF
+C80 cla_i_0/carry_block_0/nand2_20_12/B Vdd 5.13fF
+C81 cla_i_1/pg_slice_1/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_1/B 1.68fF
+C82 cla_i_0/carry_block_0/inv_12_1/Y Gnd 1.50fF
+C83 cla_i_0/pg_slice_0/gb cla_i_0/carry_block_0/nand2_20_1/B 1.77fF
+C84 cla_i_0/sum_cell_1/P cla_i_0/pg_slice_2/gb 0.72fF
+C85 cla_i_0/pg_slice_0/g cla_i_0/sum_cell_0/C 2.16fF
+C86 cla_i_1/carry_block_0/nand4_32_0/B cla_i_1/carry_block_0/nand4_32_0/C 2.33fF
+C87 Gnd cla_i_1/carry_block_0/inv_10_2/Y 0.06fF
+C88 cla_i_1/carry_block_0/c4 Vdd 2.44fF
+C89 cla_i_0/pg_slice_1/g cla_i_0/sum_cell_0/P 1.44fF
+C90 cla_i_0/sum_cell_1/C cla_i_0/sum_cell_0/P 0.72fF
+C91 cla_i_1/carry_block_0/nand4_32_0/B Vdd 8.39fF
+C92 Vdd cla_i_1/pg_slice_1/xnor_cell_0/tg_8_0/IN 2.54fF
+C93 cla_i_0/pg_slice_3/B cla_i_0/sum_cell_3/P 0.90fF
+C94 cla_i_1/pg_slice_0/g cla_i_1/sum_cell_1/P 5.04fF
+C95 cla_i_1/carry_block_0/nand3_24_1/B cla_i_1/carry_block_0/nand3_24_1/C 0.78fF
+C96 cla_i_1/carry_block_0/nand3_24_1/B cla_i_1/carry_block_0/inv_12_1/A 0.24fF
+C97 cla_i_0/pg_slice_2/B cla_i_0/pg_slice_2/A 1.35fF
+C98 cla_i_0/carry_block_0/inv_10_0/A Vdd 6.72fF
+C99 cla_i_1/pg_slice_0/g cla_i_1/pg_slice_2/p 2.72fF
+C100 cla_i_1/carry_block_0/nand3_24_1/B Vdd 5.52fF
+C101 cla_i_1/pg_slice_3/inv_20_0/A cla_i_1/pg_slice_3/A 0.90fF
+C102 cla_i_0/pg_slice_1/g Vdd 7.15fF
+C103 cla_i_0/sum_cell_0/C cla_i_0/sum_cell_0/P 5.70fF
+C104 cla_i_0/pg_slice_0/g cla_i_0/sum_cell_0/P 2.88fF
+C105 cla_i_0/sum_cell_1/C Vdd 8.20fF
+C106 cla_i_0/carry_block_0/nand2_20_1/B Gnd 0.06fF
+C107 cla_i_0/sum_cell_1/P cla_i_0/pg_slice_2/p 3.20fF
+C108 cla_i_0/pg_slice_2/A Vdd 20.77fF
+C109 cla_i_1/pg_slice_3/inv_20_0/A Vdd 10.81fF
+C110 cla_i_0/pg_slice_2/gb cla_i_0/pg_slice_2/g 0.72fF
+C111 inv_20_0/Y Vdd 18.27fF
+C112 cla_i_0/pg_slice_2/xnor_cell_0/tg_8_0/IN Vdd 2.54fF
+C113 cla_i_0/sum_cell_2/xor_cell_0/tg_10_1/IN cla_i_0/s2 0.90fF
+C114 cla_i_0/sum_cell_0/C cla_i_0/sum_cell_0/xor_cell_0/tg_10_1/IN 0.90fF
+C115 cla_i_0/sum_cell_0/C cla_i_0/carry_block_0/inv_12_2/Y 0.72fF
+C116 cla_i_0/carry_block_0/inv_10_2/Y Gnd 0.06fF
+C117 cla_i_1/sum_cell_0/P Vdd 26.66fF
+C118 cla_i_1/sum_cell_1/C cla_i_1/sum_cell_1/xor_cell_0/tg_10_1/IN 0.90fF
+C119 tg_10_1/S Vdd 6.40fF
+C120 cla_i_0/pg_slice_1/xnor_cell_0/tg_8_0/IN Vdd 2.54fF
+C121 cla_i_1/pg_slice_2/B Vdd 16.19fF
+C122 cla_i_0/sum_cell_0/C Vdd 16.48fF
+C123 cla_i_0/pg_slice_2/xnor_cell_0/tg_8_0/S Gnd 2.22fF
+C124 cla_i_0/pg_slice_1/xnor_cell_0/tg_8_0/S Gnd 2.22fF
+C125 cla_i_0/carry_block_0/inv_12_1/Y cla_i_0/carry_block_0/nand2_20_9/B 0.96fF
+C126 cla_i_0/pg_slice_0/g Vdd 9.83fF
+C127 Gnd cla_i_1/pg_slice_1/B 1.68fF
+C128 cla_i_1/pg_slice_2/gb cla_i_1/pg_slice_1/g 0.72fF
+C129 cla_i_1/pg_slice_2/gb cla_i_1/pg_slice_2/A 2.58fF
+C130 cla_i_1/sum_cell_1/P cla_i_1/sum_cell_3/P 2.68fF
+C131 cla_i_1/s0 Vdd 2.26fF
+C132 cla_i_0/sum_cell_1/P cla_i_0/sum_cell_1/xor_cell_0/tg_10_0/S 1.70fF
+C133 cla_i_0/carry_block_0/nand3_24_1/B Vdd 5.52fF
+C134 cla_i_1/pg_slice_2/p cla_i_1/sum_cell_3/P 2.92fF
+C135 cla_i_0/pg_slice_2/p cla_i_0/pg_slice_2/g 0.72fF
+C136 cla_i_1/carry_block_0/inv_12_0/Y cla_i_1/sum_cell_1/P 0.08fF
+C137 Gnd cla_i_1/sum_cell_1/P 4.56fF
+C138 cla_i_0/sum_cell_0/xor_cell_0/tg_10_1/IN cla_i_0/sum_cell_0/P 1.94fF
+C139 cla_i_0/carry_block_0/inv_12_2/Y cla_i_0/sum_cell_0/P 0.72fF
+C140 cla_i_0/carry_block_0/inv_12_0/A Vdd 6.72fF
+C141 cla_i_1/carry_block_0/inv_12_1/Y Gnd 1.50fF
+C142 cla_i_1/sum_cell_3/xor_cell_0/tg_10_1/IN Vdd 8.11fF
+C143 Gnd cla_i_1/pg_slice_2/p 2.52fF
+C144 cla_i_0/carry_block_0/nand2_20_3/B cla_i_0/pg_slice_1/gb 0.96fF
+C145 Vdd cla_i_1/pg_slice_0/xnor_cell_0/tg_8_0/S 6.40fF
+C146 cla_i_1/pg_slice_3/g cla_i_1/pg_slice_3/B 0.98fF
+C147 cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/inv_10_2/A 0.24fF
+C148 cla_i_0/sum_cell_0/P Vdd 26.66fF
+C149 cla_i_1/pg_slice_1/A Vdd 20.77fF
+C150 cla_i_1/pg_slice_0/g cla_i_1/pg_slice_2/g 0.72fF
+C151 cla_i_1/carry_block_0/c4 cla_i_1/carry_block_0/inv_12_2/Y 0.24fF
+C152 cla_i_1/carry_block_0/nand2_20_6/B Vdd 5.13fF
+C153 cla_i_0/pg_slice_2/gb Gnd 0.96fF
+C154 cla_i_1/pg_slice_2/gb cla_i_1/carry_block_0/nand3_24_1/B 0.24fF
+C155 cla_i_1/carry_block_0/inv_12_1/Y cla_i_1/carry_block_0/nand2_20_9/B 0.96fF
+C156 cla_i_1/pg_slice_2/p cla_i_1/carry_block_0/inv_10_2/A 0.24fF
+C157 cla_i_0/pg_slice_2/B Vdd 16.19fF
+C158 cla_i_1/pg_slice_3/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_3/A 1.70fF
+C159 cla_i_0/sum_cell_1/P cla_i_0/pg_slice_2/g 0.72fF
+C160 Gnd cla_i_0/pg_slice_1/B 1.68fF
+C161 cla_i_0/sum_cell_0/xor_cell_0/tg_10_1/IN Vdd 8.11fF
+C162 cla_i_0/carry_block_0/nand3_24_1/B cla_i_0/carry_block_0/inv_12_1/A 0.24fF
+C163 cla_i_0/carry_block_0/inv_12_2/Y Vdd 4.47fF
+C164 cla_i_1/carry_block_0/nand2_20_3/B Gnd 0.06fF
+C165 cla_i_0/carry_block_0/nand3_24_1/B cla_i_0/carry_block_0/nand3_24_1/C 0.78fF
+C166 cla_i_0/sum_cell_3/C cla_i_0/carry_block_0/inv_12_1/Y 0.24fF
+C167 cla_i_1/pg_slice_3/A Vdd 20.77fF
+C168 cla_i_1/carry_block_0/nand4_32_0/C Vdd 6.63fF
+C169 cla_i_1/carry_block_0/inv_10_1/A Vdd 8.23fF
+C170 cla_i_1/carry_block_0/inv_12_1/A Vdd 8.23fF
+C171 cla_i_1/pg_slice_0/inv_20_0/A Vdd 10.81fF
+C172 cla_i_1/carry_block_0/nand3_24_1/C Vdd 6.63fF
+C173 cla_i_1/pg_slice_3/xnor_cell_0/tg_8_0/S Vdd 6.40fF
+C174 cla_i_0/pg_slice_3/inv_20_0/A cla_i_0/pg_slice_3/B 0.90fF
+C175 mode tg_10_1/IN 0.24fF
+C176 cla_i_1/pg_slice_2/xnor_cell_0/tg_8_0/IN Vdd 2.54fF
+C177 cla_i_1/s2 cla_i_1/sum_cell_2/xor_cell_0/tg_10_0/S 0.72fF
+C178 cla_i_1/s2 cla_i_1/sum_cell_2/xor_cell_0/tg_10_1/IN 0.90fF
+C179 cla_i_1/pg_slice_2/gb inv_20_0/Y 0.72fF
+C180 cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/nand4_32_0/D 0.24fF
+C181 cla_i_0/sum_cell_2/xor_cell_0/tg_10_0/S Vdd 6.31fF
+C182 Gnd cla_i_1/sum_cell_1/xor_cell_0/tg_10_0/S 2.22fF
+C183 cla_i_1/pg_slice_2/gb cla_i_1/sum_cell_0/P 0.72fF
+C184 cla_i_1/carry_block_0/nand4_32_0/D cla_i_1/pg_slice_2/p 0.24fF
+C185 cla_i_0/sum_cell_3/xor_cell_0/tg_10_1/IN Vdd 8.11fF
+C186 cla_i_1/sum_cell_2/xor_cell_0/tg_10_1/IN cla_i_1/sum_cell_2/xor_cell_0/tg_10_0/S 0.24fF
+C187 cla_i_1/pg_slice_2/gb cla_i_1/pg_slice_2/B 0.90fF
+C188 cla_i_1/sum_cell_0/xor_cell_0/tg_10_1/IN inv_20_0/Y 0.90fF
+C189 Gnd cla_i_0/pg_slice_2/p 2.52fF
+C190 cla_i_1/pg_slice_1/B cla_i_1/pg_slice_1/gb 0.90fF
+C191 cla_i_1/sum_cell_0/xor_cell_0/tg_10_1/IN cla_i_1/sum_cell_0/P 1.94fF
+C192 inv_20_0/Y cla_i_1/carry_block_0/inv_12_2/Y 0.72fF
+C193 cla_i_0/pg_slice_0/xnor_cell_0/tg_8_0/S Vdd 6.40fF
+C194 cla_i_1/carry_block_0/inv_12_2/Y cla_i_1/sum_cell_0/P 0.72fF
+C195 cla_i_0/sum_cell_1/C cla_i_0/sum_cell_1/xor_cell_0/tg_10_1/IN 0.90fF
+C196 cla_i_1/pg_slice_2/g cla_i_1/sum_cell_3/P 2.48fF
+C197 cla_i_0/pg_slice_1/A cla_i_0/pg_slice_1/inv_20_0/A 0.90fF
+C198 cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/inv_12_0/Y 0.08fF
+C199 cla_i_1/pg_slice_0/g cla_i_1/pg_slice_0/A 0.98fF
+C200 cla_i_1/sum_cell_1/P cla_i_1/pg_slice_1/gb 1.44fF
+C201 cla_i_1/sum_cell_0/xor_cell_0/tg_10_1/IN cla_i_1/s0 0.90fF
+C202 cla_i_1/pg_slice_3/inv_20_0/A cla_i_1/pg_slice_3/B 0.90fF
+C203 cla_i_0/pg_slice_3/A Vdd 20.77fF
+C204 cla_i_0/carry_block_0/nand4_32_0/C Vdd 6.63fF
+C205 cla_i_0/carry_block_0/inv_10_1/A Vdd 8.23fF
+C206 cla_i_0/carry_block_0/nand3_24_1/C Vdd 6.63fF
+C207 cla_i_0/carry_block_0/inv_12_1/A Vdd 8.23fF
+C208 Gnd cla_i_1/pg_slice_2/g 0.78fF
+C209 cla_i_0/pg_slice_3/xnor_cell_0/tg_8_0/S Vdd 6.40fF
+C210 cla_i_0/pg_slice_0/inv_20_0/A Vdd 10.81fF
+C211 cla_i_0/carry_block_0/nand4_32_0/B cla_i_0/pg_slice_2/p 4.47fF
+C212 cla_i_0/carry_block_0/nand4_32_0/D cla_i_0/pg_slice_2/p 0.24fF
+C213 inv_10_1/A Gnd 0.18fF
+C214 cla_i_1/pg_slice_0/B cla_i_1/pg_slice_0/g 0.98fF
+C215 cla_i_0/sum_cell_1/P Gnd 4.56fF
+C216 cla_i_1/sum_cell_3/xor_cell_0/tg_10_1/IN cla_i_1/s3 0.90fF
+C217 inv_20_0/Y cla_i_1/sum_cell_0/xor_cell_0/tg_10_0/S 0.96fF
+C218 cla_i_0/pg_slice_2/p cla_i_0/sum_cell_3/P 2.92fF
+C219 cla_i_1/sum_cell_0/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_0/P 1.70fF
+C220 Gnd cla_i_0/sum_cell_1/xor_cell_0/tg_10_0/S 2.22fF
+C221 cla_i_1/s2 cla_i_1/sum_cell_3/P 0.90fF
+C222 cla_i_1/carry_block_0/inv_12_0/A Gnd 0.18fF
+C223 cla_i_1/carry_block_0/nand2_20_1/B Gnd 0.06fF
+C224 cla_i_0/pg_slice_0/gb cla_i_0/pg_slice_0/B 0.90fF
+C225 cla_i_1/pg_slice_0/B cla_i_1/pg_slice_0/A 1.35fF
+C226 cla_i_1/sum_cell_3/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_3/P 1.70fF
+C227 cla_i_1/sum_cell_2/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_3/P 1.70fF
+C228 cla_i_1/sum_cell_2/xor_cell_0/tg_10_1/IN cla_i_1/sum_cell_3/P 1.94fF
+C229 cla_i_1/pg_slice_0/xnor_cell_0/tg_8_0/IN cla_i_1/pg_slice_0/A 2.12fF
+C230 Vdd cla_i_1/sum_cell_1/xor_cell_0/tg_10_1/IN 8.11fF
+C231 cla_i_1/pg_slice_0/g cla_i_1/sum_cell_3/P 2.55fF
+C232 cla_i_1/s2 Gnd 1.44fF
+C233 cla_i_0/pg_slice_3/g Gnd 0.72fF
+C234 cla_i_1/carry_block_0/nand2_20_3/B cla_i_1/pg_slice_1/gb 0.96fF
+C235 cla_i_1/s0 cla_i_1/sum_cell_0/xor_cell_0/tg_10_0/S 0.72fF
+C236 cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/nand4_32_0/B 0.08fF
+C237 cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/nand4_32_0/D 0.24fF
+C238 cla_i_1/pg_slice_2/gb cla_i_1/carry_block_0/inv_12_1/A 0.24fF
+C239 cla_i_1/pg_slice_2/gb cla_i_1/carry_block_0/nand3_24_1/C 0.24fF
+C240 Gnd cla_i_1/carry_block_0/inv_10_1/Y 0.06fF
+C241 cla_i_0/sum_cell_1/P cla_i_0/sum_cell_3/P 2.68fF
+C242 cla_i_0/pg_slice_2/p cla_i_0/carry_block_0/inv_10_2/A 0.24fF
+C243 Gnd cla_i_1/sum_cell_3/xor_cell_0/tg_10_0/S 2.22fF
+C244 Gnd cla_i_1/pg_slice_1/xnor_cell_0/tg_8_0/S 2.22fF
+C245 Gnd cla_i_1/sum_cell_2/xor_cell_0/tg_10_0/S 2.22fF
+C246 cla_i_1/pg_slice_2/gb Vdd 10.13fF
+C247 cla_i_0/pg_slice_3/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_3/A 1.70fF
+C248 Gnd cla_i_1/pg_slice_0/g 2.34fF
+C249 inv_20_0/A Gnd 0.18fF
+C250 Vdd cla_i_1/s3 2.26fF
+C251 cla_i_1/carry_block_0/inv_12_2/A cla_i_1/sum_cell_3/P 4.29fF
+C252 cla_i_1/carry_block_0/nand2_20_12/B Vdd 5.13fF
+C253 Gnd cla_i_0/pg_slice_2/g 0.78fF
+C254 cla_i_1/carry_block_0/inv_10_1/Y cla_i_1/carry_block_0/nand2_20_9/B 0.24fF
+C255 Vdd cla_i_1/s1 2.26fF
+C256 cla_i_0/pg_slice_0/B cla_i_0/pg_slice_0/A 1.35fF
+C257 cla_i_1/sum_cell_0/xor_cell_0/tg_10_1/IN Vdd 8.11fF
+C258 cla_i_0/s0 cla_i_0/sum_cell_0/P 0.90fF
+C259 cla_i_1/sum_cell_2/C Vdd 8.20fF
+C260 cla_i_1/pg_slice_2/xnor_cell_0/tg_8_0/S Gnd 2.22fF
+C261 cla_i_0/pg_slice_0/B Gnd 1.68fF
+C262 Gnd cla_i_1/pg_slice_0/A 0.30fF
+C263 cla_i_1/carry_block_0/inv_12_2/Y Vdd 4.47fF
+C264 Gnd cla_i_1/carry_block_0/inv_12_2/A 0.18fF
+C265 cla_i_1/pg_slice_1/A cla_i_1/pg_slice_1/inv_20_0/A 0.90fF
+C266 mode Gnd 0.48fF
+C267 cla_i_0/pg_slice_0/gb cla_i_0/pg_slice_0/A 2.58fF
+C268 cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/inv_10_2/A 0.24fF
+C269 cla_i_1/sum_cell_3/C cla_i_1/carry_block_0/inv_12_1/Y 0.24fF
+C270 cla_i_0/pg_slice_1/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_1/A 1.70fF
+C271 cla_i_1/pg_slice_0/B Gnd 1.68fF
+C272 cla_i_0/s0 cla_i_0/sum_cell_0/xor_cell_0/tg_10_1/IN 0.90fF
+C273 cla_i_0/pg_slice_0/gb Gnd 0.96fF
+C274 cla_i_0/carry_block_0/nand2_20_12/B cla_i_0/carry_block_0/inv_10_2/Y 0.24fF
+C275 cla_i_0/sum_cell_0/C cla_i_0/sum_cell_0/xor_cell_0/tg_10_0/S 0.96fF
+C276 cla_i_1/pg_slice_3/A cla_i_1/pg_slice_3/B 1.35fF
+C277 inv_20_0/Y cla_i_1/carry_block_0/inv_10_2/Y 0.24fF
+C278 cla_i_1/pg_slice_1/g cla_i_1/pg_slice_1/B 0.98fF
+C279 cla_i_0/pg_slice_1/B cla_i_0/pg_slice_1/gb 0.90fF
+C280 cla_i_0/sum_cell_1/xor_cell_0/tg_10_1/IN Vdd 8.11fF
+C281 cla_i_1/pg_slice_3/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_3/B 1.68fF
+C282 cla_i_0/s0 Vdd 2.26fF
+C283 cla_i_0/sum_cell_0/C cla_i_0/carry_block_0/inv_12_1/Y 0.72fF
+C284 cla_i_0/carry_block_0/inv_10_1/Y Gnd 0.06fF
+C285 cla_i_1/pg_slice_3/B Vdd 16.19fF
+C286 cla_i_0/pg_slice_2/g cla_i_0/sum_cell_3/P 2.48fF
+C287 cla_i_1/pg_slice_1/inv_20_0/A Vdd 10.81fF
+C288 cla_i_1/sum_cell_0/xor_cell_0/tg_10_0/S Vdd 6.31fF
+C289 Gnd cla_i_0/sum_cell_3/xor_cell_0/tg_10_0/S 2.22fF
+C290 cla_i_0/s3 Vdd 2.26fF
+C291 cla_i_1/sum_cell_1/P cla_i_1/pg_slice_1/g 1.44fF
+C292 Gnd cla_i_1/sum_cell_3/P 1.68fF
+C293 cla_i_1/sum_cell_1/P cla_i_1/sum_cell_1/C 1.86fF
+C294 cla_i_0/sum_cell_2/xor_cell_0/tg_10_1/IN Vdd 8.11fF
+C295 cla_i_0/carry_block_0/inv_12_0/Y Gnd 0.06fF
+C296 cla_i_1/carry_block_0/inv_12_0/A cla_i_1/pg_slice_1/gb 0.24fF
+C297 cla_i_0/sum_cell_2/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_2/xor_cell_0/tg_10_1/IN 0.24fF
+C298 cla_i_0/sum_cell_3/xor_cell_0/tg_10_1/IN cla_i_0/s3 0.90fF
+C299 cla_i_0/s1 Vdd 2.26fF
+C300 cla_i_1/pg_slice_1/g cla_i_1/pg_slice_2/p 2.64fF
+C301 cla_i_0/sum_cell_2/C Vdd 8.20fF
+C302 cla_i_0/sum_cell_2/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_2/C 0.96fF
+C303 Gnd cla_i_0/pg_slice_0/A 0.30fF
+C304 Gnd cla_i_0/carry_block_0/inv_12_2/A 0.18fF
+C305 cla_i_1/carry_block_0/inv_10_0/A Vdd 6.72fF
+C306 cla_i_0/sum_cell_0/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_0/P 1.70fF
+C307 Gnd cla_i_1/carry_block_0/inv_12_0/Y 0.06fF
+C308 cla_i_0/carry_block_0/inv_12_0/Y cla_i_0/carry_block_0/nand2_20_6/B 1.77fF
+C309 cla_i_1/carry_block_0/inv_10_2/A cla_i_1/sum_cell_3/P 0.24fF
+C310 cla_i_1/carry_block_0/nand4_32_0/B cla_i_1/sum_cell_1/P 0.08fF
+C311 cla_i_0/pg_slice_1/A cla_i_0/pg_slice_1/B 1.35fF
+C312 cla_i_1/sum_cell_1/xor_cell_0/tg_10_1/IN cla_i_1/s1 0.90fF
+C313 cla_i_0/carry_block_0/inv_12_1/Y cla_i_0/sum_cell_0/P 0.72fF
+C314 cla_i_0/carry_block_0/nand2_20_3/B Vdd 5.13fF
+C315 cla_i_0/pg_slice_0/xnor_cell_0/tg_8_0/IN Vdd 2.54fF
+C316 tg_10_1/IN cla_i_0/sum_cell_3/C 0.54fF
+C317 cla_i_1/pg_slice_0/g cla_i_1/pg_slice_1/gb 0.72fF
+C318 cla_i_0/sum_cell_3/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_3/P 1.70fF
+C319 cla_i_0/carry_block_0/nand2_20_6/B Gnd 0.06fF
+C320 Gnd cla_i_1/pg_slice_2/inv_20_0/A 0.18fF
+C321 cla_i_0/sum_cell_0/xor_cell_0/tg_10_1/IN cla_i_0/sum_cell_0/xor_cell_0/tg_10_0/S 0.24fF
+C322 Gnd cla_i_1/carry_block_0/inv_10_2/A 0.18fF
+C323 cla_i_0/pg_slice_2/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_2/A 1.70fF
+C324 cla_i_1/carry_block_0/nand4_32_0/B cla_i_1/pg_slice_2/p 4.47fF
+C325 Gnd cla_i_1/carry_block_0/nand2_20_9/B 0.06fF
+C326 cla_i_0/pg_slice_3/B Vdd 16.19fF
+C327 cla_i_0/sum_cell_1/P cla_i_0/pg_slice_1/gb 1.44fF
+C328 cla_i_0/carry_block_0/nand4_32_0/B cla_i_0/carry_block_0/inv_12_2/A 0.24fF
+C329 cla_i_0/pg_slice_1/inv_20_0/A Vdd 10.81fF
+C330 cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/nand3_24_1/B 5.58fF
+C331 cla_i_0/pg_slice_2/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_2/xnor_cell_0/tg_8_0/IN 0.96fF
+C332 cla_i_0/sum_cell_0/xor_cell_0/tg_10_0/S Vdd 6.31fF
+C333 cla_i_0/carry_block_0/nand4_32_0/B Gnd 0.06fF
+C334 cla_i_0/carry_block_0/nand4_32_0/D Gnd 0.06fF
+C335 cla_i_0/sum_cell_0/C cla_i_0/carry_block_0/inv_10_2/Y 0.24fF
+C336 cla_i_1/carry_block_0/nand4_32_0/D cla_i_1/sum_cell_3/P 6.47fF
+C337 cla_i_1/sum_cell_1/C cla_i_1/sum_cell_1/xor_cell_0/tg_10_0/S 0.96fF
+C338 cla_i_0/pg_slice_0/xnor_cell_0/tg_8_0/IN cla_i_0/pg_slice_0/xnor_cell_0/tg_8_0/S 0.96fF
+C339 cla_i_0/carry_block_0/inv_12_2/A cla_i_0/sum_cell_3/P 4.29fF
+C340 Gnd cla_i_0/sum_cell_3/P 1.68fF
+C341 cla_i_1/carry_block_0/nand3_24_1/B cla_i_1/pg_slice_2/p 1.36fF
+C342 cla_i_1/carry_block_0/nand2_20_12/B cla_i_1/carry_block_0/inv_12_2/Y 0.96fF
+C343 cla_i_0/pg_slice_1/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_1/xnor_cell_0/tg_8_0/IN 0.96fF
+C344 cla_i_0/carry_block_0/inv_12_1/Y Vdd 4.51fF
+C345 cla_i_0/carry_block_0/inv_10_1/Y cla_i_0/carry_block_0/nand2_20_9/B 0.24fF
+C346 cla_i_1/carry_block_0/inv_10_2/Y Vdd 6.07fF
+C347 Gnd cla_i_1/carry_block_0/nand4_32_0/D 0.06fF
+C348 cla_i_1/sum_cell_1/P inv_20_0/Y 28.98fF
+C349 cla_i_1/sum_cell_1/P cla_i_1/sum_cell_0/P 6.66fF
+C350 cla_i_0/carry_block_0/nand2_20_1/B cla_i_0/sum_cell_0/P 0.24fF
+C351 cla_i_1/carry_block_0/inv_12_1/Y inv_20_0/Y 0.72fF
+C352 cla_i_0/pg_slice_2/gb cla_i_0/pg_slice_1/g 0.72fF
+C353 cla_i_0/carry_block_0/nand4_32_0/D cla_i_0/carry_block_0/nand4_32_0/B 0.78fF
+C354 cla_i_1/carry_block_0/inv_12_1/Y cla_i_1/sum_cell_0/P 0.72fF
+C355 cla_i_0/pg_slice_2/gb cla_i_0/pg_slice_2/A 2.58fF
+C356 inv_20_0/Y cla_i_1/pg_slice_2/p 1.44fF
+C357 cla_i_1/carry_block_0/inv_12_0/Y cla_i_1/carry_block_0/inv_10_0/Y 0.38fF
+C358 Gnd cla_i_1/carry_block_0/inv_10_0/Y 0.06fF
+C359 cla_i_1/pg_slice_2/p cla_i_1/sum_cell_0/P 1.92fF
+C360 cla_i_0/carry_block_0/nand4_32_0/B cla_i_0/sum_cell_3/P 1.60fF
+C361 cla_i_0/pg_slice_3/A cla_i_0/pg_slice_3/B 1.35fF
+C362 cla_i_0/carry_block_0/nand4_32_0/D cla_i_0/sum_cell_3/P 6.47fF
+C363 Gnd cla_i_0/pg_slice_2/inv_20_0/A 0.18fF
+C364 cla_i_0/pg_slice_1/g cla_i_0/pg_slice_1/B 0.98fF
+C365 cla_i_0/pg_slice_3/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_3/B 1.68fF
+C366 Gnd cla_i_0/carry_block_0/inv_10_2/A 0.18fF
+C367 cla_i_0/carry_block_0/nand2_20_9/B Gnd 0.06fF
+C368 cla_i_1/pg_slice_1/g cla_i_1/pg_slice_2/g 0.72fF
+C369 cla_i_1/sum_cell_0/xor_cell_0/tg_10_1/IN cla_i_1/sum_cell_0/xor_cell_0/tg_10_0/S 0.24fF
+C370 cla_i_1/pg_slice_2/g cla_i_1/pg_slice_2/A 0.98fF
+C371 cla_i_1/sum_cell_3/C cla_i_1/sum_cell_3/xor_cell_0/tg_10_0/S 0.96fF
+C372 cla_i_0/carry_block_0/nand2_20_1/B Vdd 5.13fF
+C373 cla_i_1/pg_slice_1/A cla_i_1/pg_slice_1/B 1.35fF
+C374 Gnd cla_i_1/pg_slice_1/gb 1.68fF
+C375 cla_i_0/sum_cell_0/C cla_i_0/pg_slice_2/gb 0.72fF
+C376 cla_i_0/pg_slice_0/g cla_i_0/pg_slice_2/gb 0.72fF
+C377 cla_i_0/pg_slice_2/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_2/B 1.68fF
+C378 cla_i_0/pg_slice_1/g cla_i_0/pg_slice_2/p 2.64fF
+C379 cla_i_0/carry_block_0/inv_12_0/Y cla_i_0/carry_block_0/inv_10_0/Y 0.38fF
+C380 cla_i_0/carry_block_0/inv_10_2/Y Vdd 6.07fF
+C381 cla_i_1/pg_slice_0/gb cla_i_1/carry_block_0/nand2_20_1/B 1.77fF
+C382 cla_i_0/pg_slice_2/gb cla_i_0/carry_block_0/nand3_24_1/B 0.24fF
+C383 cla_i_0/carry_block_0/inv_10_2/A cla_i_0/sum_cell_3/P 0.24fF
+C384 cla_i_0/sum_cell_3/C cla_i_0/sum_cell_3/xor_cell_0/tg_10_0/S 0.96fF
+C385 cla_i_0/pg_slice_2/xnor_cell_0/tg_8_0/S Vdd 6.40fF
+C386 cla_i_0/pg_slice_1/xnor_cell_0/tg_8_0/S Vdd 6.40fF
+C387 cla_i_0/carry_block_0/inv_10_0/Y Gnd 0.06fF
+C388 cla_i_1/pg_slice_3/A cla_i_1/pg_slice_3/xnor_cell_0/tg_8_0/IN 2.12fF
+C389 cla_i_1/pg_slice_1/B Vdd 16.19fF
+C390 cla_i_0/s2 Gnd 1.44fF
+C391 cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/inv_10_0/A 0.24fF
+C392 cla_i_0/sum_cell_1/xor_cell_0/tg_10_1/IN cla_i_0/s1 0.90fF
+C393 cla_i_1/pg_slice_3/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_3/xnor_cell_0/tg_8_0/IN 0.96fF
+C394 cla_i_1/pg_slice_0/g cla_i_1/pg_slice_1/g 1.44fF
+C395 Vdd cla_i_1/pg_slice_3/xnor_cell_0/tg_8_0/IN 2.54fF
+C396 cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/nand4_32_0/C 5.58fF
+C397 cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/inv_10_1/A 0.24fF
+C398 cla_i_0/pg_slice_2/gb cla_i_0/sum_cell_0/P 0.72fF
+C399 cla_i_1/pg_slice_0/gb cla_i_1/pg_slice_0/g 0.72fF
+C400 cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/nand3_24_1/C 0.24fF
+C401 cla_i_0/sum_cell_0/C cla_i_0/pg_slice_2/p 1.44fF
+C402 cla_i_0/carry_block_0/nand2_20_6/B cla_i_0/carry_block_0/inv_10_0/Y 0.24fF
+C403 cla_i_0/sum_cell_3/C Gnd 1.62fF
+C404 cla_i_0/sum_cell_1/P cla_i_0/pg_slice_1/g 1.44fF
+C405 cla_i_0/pg_slice_0/g cla_i_0/pg_slice_2/p 2.72fF
+C406 cla_i_0/sum_cell_1/P cla_i_0/sum_cell_1/C 1.86fF
+C407 cla_i_1/pg_slice_2/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_2/A 1.70fF
+C408 cla_i_1/pg_slice_2/p cla_i_1/carry_block_0/nand4_32_0/C 1.11fF
+C409 cla_i_1/carry_block_0/inv_10_1/A cla_i_1/pg_slice_2/p 0.24fF
+C410 cla_i_1/carry_block_0/inv_12_1/A cla_i_1/pg_slice_2/p 0.54fF
+C411 cla_i_1/carry_block_0/nand3_24_1/C cla_i_1/pg_slice_2/p 0.86fF
+C412 cla_i_1/sum_cell_1/P Vdd 31.65fF
+C413 cla_i_0/pg_slice_2/gb cla_i_0/pg_slice_2/B 0.90fF
+C414 cla_i_0/sum_cell_2/xor_cell_0/tg_10_1/IN cla_i_0/sum_cell_2/C 0.90fF
+C415 cla_i_0/sum_cell_1/C cla_i_0/sum_cell_1/xor_cell_0/tg_10_0/S 0.96fF
+C416 Gnd cla_i_0/pg_slice_1/gb 1.68fF
+C417 cla_i_1/carry_block_0/nand2_20_12/B cla_i_1/carry_block_0/inv_10_2/Y 0.24fF
+C418 cla_i_1/sum_cell_3/C cla_i_1/sum_cell_3/P 4.38fF
+C419 inv_20_0/Y cla_i_1/pg_slice_2/g 0.72fF
+C420 cla_i_1/carry_block_0/inv_12_1/Y Vdd 4.51fF
+C421 cla_i_0/carry_block_0/nand3_24_1/B cla_i_0/pg_slice_2/p 1.36fF
+C422 cla_i_1/carry_block_0/nand4_32_0/B cla_i_1/pg_slice_0/g 0.08fF
+C423 cla_i_1/pg_slice_1/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_1/xnor_cell_0/tg_8_0/IN 0.96fF
+C424 cla_i_1/pg_slice_0/gb cla_i_1/pg_slice_0/A 2.58fF
+C425 cla_i_1/sum_cell_0/P cla_i_1/pg_slice_2/g 0.72fF
+C426 cla_i_1/pg_slice_2/p Vdd 22.69fF
+C427 cla_i_0/s2 cla_i_0/sum_cell_3/P 0.90fF
+C428 tg_10_1/S tg_10_1/IN 0.24fF
+C429 cla_i_1/pg_slice_2/B cla_i_1/pg_slice_2/g 0.98fF
+C430 cla_i_1/sum_cell_3/C Gnd 1.62fF
+C431 cla_i_0/pg_slice_3/inv_20_0/A Gnd 0.18fF
+C432 cla_i_0/pg_slice_2/gb Vdd 10.13fF
+C433 cla_i_1/pg_slice_0/B cla_i_1/pg_slice_0/gb 0.90fF
+C434 cla_i_0/s0 cla_i_0/sum_cell_0/xor_cell_0/tg_10_0/S 0.72fF
+C435 cla_i_0/sum_cell_1/P cla_i_0/sum_cell_0/C 28.98fF
+C436 cla_i_1/carry_block_0/nand4_32_0/B cla_i_1/carry_block_0/inv_12_2/A 0.24fF
+C437 cla_i_1/carry_block_0/nand2_20_1/B cla_i_1/sum_cell_0/P 0.24fF
+C438 cla_i_0/pg_slice_0/g cla_i_0/sum_cell_1/P 5.04fF
+C439 cla_i_0/sum_cell_3/C cla_i_0/sum_cell_3/P 4.38fF
+C440 cla_i_0/pg_slice_1/B Vdd 16.19fF
+C441 cla_i_0/pg_slice_2/p cla_i_0/sum_cell_0/P 1.92fF
+C442 cla_i_1/carry_block_0/nand2_20_3/B Vdd 5.13fF
+C443 cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/nand3_24_1/B 5.58fF
+C444 cla_i_1/pg_slice_1/g cla_i_1/sum_cell_3/P 2.40fF
+C445 inv_20_0/Y cla_i_1/carry_block_0/inv_10_1/Y 0.24fF
+C446 cla_i_0/pg_slice_3/xnor_cell_0/tg_8_0/IN Vdd 2.54fF
+C447 cla_i_0/pg_slice_1/g cla_i_0/pg_slice_2/g 0.72fF
+C448 Gnd cla_i_1/pg_slice_3/g 0.72fF
+C449 cla_i_0/pg_slice_2/g cla_i_0/pg_slice_2/A 0.98fF
+C450 cla_i_1/pg_slice_0/g inv_20_0/Y 2.88fF
+C451 cla_i_0/carry_block_0/inv_12_2/Y cla_i_0/pg_slice_2/p 0.72fF
+C452 cla_i_1/sum_cell_1/xor_cell_0/tg_10_0/S Vdd 6.31fF
+C453 cla_i_0/pg_slice_1/A Gnd 0.30fF
+C454 cla_i_1/pg_slice_0/g cla_i_1/sum_cell_0/P 2.88fF
+C455 Gnd cla_i_1/pg_slice_1/g 1.56fF
+C456 Gnd cla_i_1/sum_cell_1/C 1.62fF
+C457 Gnd cla_i_1/pg_slice_2/A 0.30fF
+C458 cla_i_0/pg_slice_2/p Vdd 22.69fF
+C459 cla_i_1/carry_block_0/nand4_32_0/B cla_i_1/sum_cell_3/P 1.60fF
+C460 cla_i_0/pg_slice_2/gb cla_i_0/carry_block_0/inv_12_1/A 0.24fF
+C461 cla_i_0/sum_cell_1/P cla_i_0/sum_cell_0/P 6.66fF
+C462 cla_i_1/pg_slice_0/gb Gnd 0.96fF
+C463 cla_i_0/pg_slice_2/gb cla_i_0/carry_block_0/nand3_24_1/C 0.24fF
+C464 cla_i_0/pg_slice_0/gb cla_i_0/sum_cell_1/C 0.24fF
+C465 cla_i_0/carry_block_0/nand2_20_12/B Gnd 0.06fF
+C466 cla_i_1/pg_slice_2/inv_20_0/A cla_i_1/pg_slice_2/A 0.90fF
+C467 cla_i_1/sum_cell_1/P cla_i_1/sum_cell_1/xor_cell_0/tg_10_1/IN 1.94fF
+C468 cla_i_0/sum_cell_0/C cla_i_0/pg_slice_2/g 0.72fF
+C469 cla_i_0/pg_slice_0/g cla_i_0/pg_slice_2/g 0.72fF
+C470 cla_i_1/pg_slice_2/xnor_cell_0/tg_8_0/S cla_i_1/pg_slice_2/B 1.68fF
+C471 cla_i_0/carry_block_0/inv_12_0/Y cla_i_0/carry_block_0/inv_10_0/A 1.53fF
+C472 cla_i_1/carry_block_0/nand4_32_0/B Gnd 0.06fF
+C473 tg_10_1/IN cla_i_0/carry_block_0/inv_12_2/Y 0.24fF
+C474 cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/inv_12_2/Y 0.72fF
+C475 cla_i_0/pg_slice_0/g cla_i_0/pg_slice_0/B 0.98fF
+C476 cla_i_0/pg_slice_3/A cla_i_0/pg_slice_3/xnor_cell_0/tg_8_0/IN 2.12fF
+C477 cla_i_0/pg_slice_3/xnor_cell_0/tg_8_0/S cla_i_0/pg_slice_3/xnor_cell_0/tg_8_0/IN 0.96fF
+C478 cla_i_1/pg_slice_2/gb cla_i_1/sum_cell_1/P 0.72fF
+C479 cla_i_1/sum_cell_3/xor_cell_0/tg_10_1/IN cla_i_1/sum_cell_3/xor_cell_0/tg_10_0/S 0.24fF
+C480 cla_i_1/pg_slice_2/g Vdd 4.47fF
+C481 tg_10_1/IN Vdd 4.04fF
+C482 cla_i_0/carry_block_0/inv_10_0/A Gnd 0.18fF
+C483 inv_10_1/A Vdd 8.79fF
+C484 cla_i_0/sum_cell_0/C cla_i_0/pg_slice_0/gb 0.15fF
+C485 cla_i_0/sum_cell_1/P Vdd 31.65fF
+C486 cla_i_0/pg_slice_0/g cla_i_0/pg_slice_0/gb 0.72fF
+C487 cla_i_1/pg_slice_2/gb cla_i_1/pg_slice_2/p 4.76fF
+C488 Gnd cla_i_1/carry_block_0/nand3_24_1/B 0.06fF
+C489 cla_i_1/sum_cell_1/P cla_i_1/s1 0.90fF
+C490 cla_i_1/sum_cell_1/P cla_i_1/sum_cell_2/C 1.35fF
+C491 cla_i_0/sum_cell_1/xor_cell_0/tg_10_0/S Vdd 6.31fF
+C492 cla_i_1/pg_slice_1/A cla_i_1/pg_slice_1/xnor_cell_0/tg_8_0/S 1.70fF
+C493 cla_i_1/sum_cell_1/P cla_i_1/carry_block_0/inv_12_2/Y 0.72fF
+C494 cla_i_0/pg_slice_2/p cla_i_0/carry_block_0/nand4_32_0/C 1.11fF
+C495 cla_i_0/carry_block_0/inv_10_1/A cla_i_0/pg_slice_2/p 0.24fF
+C496 inv_20_0/Y cla_i_1/sum_cell_3/P 2.16fF
+C497 cla_i_1/carry_block_0/inv_12_0/A Vdd 6.72fF
+C498 cla_i_0/carry_block_0/inv_12_1/A cla_i_0/pg_slice_2/p 0.54fF
+C499 cla_i_0/carry_block_0/nand3_24_1/C cla_i_0/pg_slice_2/p 0.86fF
+C500 cla_i_1/carry_block_0/nand2_20_1/B Vdd 5.13fF
+C501 Gnd cla_i_0/pg_slice_1/g 1.56fF
+C502 Gnd cla_i_0/sum_cell_1/C 1.62fF
+C503 cla_i_0/sum_cell_0/C cla_i_0/carry_block_0/inv_10_1/Y 0.24fF
+C504 cla_i_1/sum_cell_0/P cla_i_1/sum_cell_3/P 2.40fF
+C505 Gnd cla_i_0/pg_slice_2/A 0.30fF
+C506 cla_i_1/pg_slice_1/inv_20_0/A cla_i_1/pg_slice_1/B 0.90fF
+C507 cla_i_1/carry_block_0/inv_12_2/Y cla_i_1/pg_slice_2/p 0.72fF
+C508 cla_i_0/sum_cell_0/P cla_i_0/pg_slice_2/g 0.72fF
+C509 Gnd cla_i_1/pg_slice_3/inv_20_0/A 0.18fF
+C510 cla_i_0/pg_slice_3/g Vdd 1.79fF
+C511 cla_i_1/s2 Vdd 2.26fF
+C512 cla_i_1/pg_slice_0/A cla_i_1/pg_slice_0/xnor_cell_0/tg_8_0/S 1.70fF
+C513 cla_i_1/carry_block_0/inv_12_0/Y inv_20_0/Y 0.15fF
+C514 cla_i_1/sum_cell_1/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_1/xor_cell_0/tg_10_1/IN 0.24fF
+C515 Gnd inv_20_0/Y 3.48fF
+C516 cla_i_0/sum_cell_0/C cla_i_0/carry_block_0/inv_12_0/Y 0.15fF
+C517 cla_i_1/carry_block_0/inv_12_0/Y cla_i_1/sum_cell_0/P 0.15fF
+C518 Gnd cla_i_1/sum_cell_0/P 2.64fF
+C519 cla_i_0/pg_slice_2/B cla_i_0/pg_slice_2/g 0.98fF
+C520 cla_i_1/carry_block_0/inv_10_1/Y Vdd 5.50fF
+C521 cla_i_1/carry_block_0/nand4_32_0/B cla_i_1/carry_block_0/nand4_32_0/D 0.78fF
+C522 Vdd cla_i_1/sum_cell_3/xor_cell_0/tg_10_0/S 6.31fF
+C523 tg_10_1/S Gnd 0.84fF
+C524 cla_i_1/pg_slice_1/xnor_cell_0/tg_8_0/S Vdd 6.40fF
+C525 cla_i_1/pg_slice_0/B cla_i_1/pg_slice_0/xnor_cell_0/tg_8_0/S 1.68fF
+C526 cla_i_1/sum_cell_2/xor_cell_0/tg_10_1/IN Vdd 8.11fF
+C527 cla_i_1/sum_cell_2/xor_cell_0/tg_10_0/S Vdd 6.31fF
+C528 cla_i_0/pg_slice_0/gb cla_i_0/sum_cell_0/P 0.80fF
+C529 cla_i_1/pg_slice_0/g Vdd 9.83fF
+C530 cla_i_0/pg_slice_0/g cla_i_0/pg_slice_0/A 0.98fF
+C531 cla_i_0/carry_block_0/nand4_32_0/B cla_i_0/pg_slice_1/g 0.11fF
+C532 inv_20_0/A Vdd 6.07fF
+C533 Gnd cla_i_1/pg_slice_2/B 1.68fF
+C534 cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/nand4_32_0/C 5.58fF
+C535 cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/inv_10_1/A 0.24fF
+C536 cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/nand3_24_1/C 0.24fF
+C537 cla_i_0/sum_cell_0/C Gnd 3.48fF
+C538 cla_i_0/pg_slice_0/g Gnd 2.34fF
+C539 cla_i_1/pg_slice_1/g cla_i_1/pg_slice_1/gb 0.72fF
+C540 cla_i_1/carry_block_0/nand4_32_0/C cla_i_1/carry_block_0/inv_12_2/A 0.24fF
+C541 cla_i_1/pg_slice_0/xnor_cell_0/tg_8_0/IN cla_i_1/pg_slice_0/xnor_cell_0/tg_8_0/S 0.96fF
+C542 cla_i_0/pg_slice_1/g cla_i_0/sum_cell_3/P 2.40fF
+C543 cla_i_1/pg_slice_0/inv_20_0/A cla_i_1/pg_slice_0/A 0.90fF
+C544 cla_i_0/pg_slice_2/g Vdd 4.47fF
+C545 Gnd cla_i_1/s0 1.44fF
+C546 cla_i_1/pg_slice_2/xnor_cell_0/tg_8_0/S Vdd 6.40fF
+C547 cla_i_1/pg_slice_2/xnor_cell_0/tg_8_0/IN cla_i_1/pg_slice_2/xnor_cell_0/tg_8_0/S 0.96fF
+C548 cla_i_0/pg_slice_0/B Vdd 16.19fF
+C549 cla_i_1/pg_slice_2/B cla_i_1/pg_slice_2/inv_20_0/A 0.90fF
+C550 cla_i_1/sum_cell_3/xor_cell_0/tg_10_1/IN cla_i_1/sum_cell_3/P 1.94fF
+C551 cla_i_1/sum_cell_1/xor_cell_0/tg_10_0/S cla_i_1/s1 0.72fF
+C552 cla_i_0/carry_block_0/nand3_24_1/B Gnd 0.06fF
+C553 cla_i_1/pg_slice_0/A Vdd 20.77fF
+C554 cla_i_1/carry_block_0/inv_12_2/A Vdd 9.36fF
+C555 cla_i_1/pg_slice_0/B cla_i_1/pg_slice_0/inv_20_0/A 0.90fF
+C556 cla_i_1/carry_block_0/inv_10_0/A cla_i_1/sum_cell_1/P 0.24fF
+C557 mode Vdd 8.89fF
+C558 cla_i_0/pg_slice_3/g cla_i_0/pg_slice_3/A 0.98fF
+C559 cla_i_0/carry_block_0/inv_12_0/Y cla_i_0/sum_cell_0/P 0.15fF
+C560 cla_i_1/pg_slice_0/B Vdd 16.19fF
+C561 cla_i_0/pg_slice_0/gb Vdd 11.42fF
+C562 cla_i_0/carry_block_0/inv_12_0/A Gnd 0.18fF
+C563 cla_i_0/pg_slice_0/g cla_i_0/carry_block_0/nand4_32_0/B 0.08fF
+C564 cla_i_0/pg_slice_0/B cla_i_0/pg_slice_0/xnor_cell_0/tg_8_0/S 1.68fF
+C565 cla_i_1/pg_slice_0/xnor_cell_0/tg_8_0/IN Vdd 2.54fF
+C566 cla_i_0/sum_cell_0/C cla_i_0/sum_cell_3/P 2.16fF
+C567 cla_i_0/pg_slice_0/g cla_i_0/sum_cell_3/P 2.55fF
+C568 Gnd cla_i_1/pg_slice_0/xnor_cell_0/tg_8_0/S 2.22fF
+C569 cla_i_0/pg_slice_2/inv_20_0/A cla_i_0/pg_slice_2/A 0.90fF
+C570 Gnd cla_i_0/sum_cell_0/P 2.64fF
+C571 cla_i_1/pg_slice_2/gb cla_i_1/pg_slice_2/g 0.72fF
+C572 cla_i_0/carry_block_0/inv_10_1/Y Vdd 5.50fF
+C573 Gnd cla_i_1/pg_slice_1/A 0.30fF
+C574 cla_i_1/carry_block_0/nand2_20_6/B cla_i_1/carry_block_0/inv_12_0/Y 1.77fF
+C575 cla_i_1/carry_block_0/nand2_20_6/B Gnd 0.06fF
+C576 cla_i_1/pg_slice_3/A cla_i_1/sum_cell_3/P 2.58fF
+C577 cla_i_1/carry_block_0/nand4_32_0/C cla_i_1/sum_cell_3/P 2.37fF
+C578 inv_20_0/Y cla_i_1/carry_block_0/inv_10_0/Y 0.24fF
+C579 cla_i_0/sum_cell_3/xor_cell_0/tg_10_0/S Vdd 6.31fF
+C580 Gnd cla_i_0/pg_slice_2/B 1.68fF
+C581 cla_i_0/pg_slice_1/A cla_i_0/pg_slice_1/gb 2.58fF
+C582 Vdd cla_i_1/sum_cell_3/P 66.60fF
+C583 cla_i_0/carry_block_0/inv_12_0/Y Vdd 12.48fF
+C584 cla_i_0/carry_block_0/inv_12_2/Y Gnd 1.50fF
+C585 cla_i_0/pg_slice_0/B cla_i_0/pg_slice_0/inv_20_0/A 0.90fF
+C586 cla_i_0/sum_cell_3/xor_cell_0/tg_10_1/IN cla_i_0/sum_cell_3/xor_cell_0/tg_10_0/S 0.24fF
+C587 Gnd cla_i_1/pg_slice_3/A 0.30fF
+C588 Gnd cla_i_1/carry_block_0/nand4_32_0/C 0.06fF
+C589 Gnd cla_i_1/carry_block_0/inv_10_1/A 0.18fF
+C590 Gnd cla_i_1/carry_block_0/nand3_24_1/C 0.06fF
+C591 Gnd cla_i_1/carry_block_0/inv_12_1/A 0.18fF
+C592 Gnd cla_i_1/pg_slice_3/xnor_cell_0/tg_8_0/S 2.22fF
+C593 Gnd cla_i_1/pg_slice_0/inv_20_0/A 0.18fF
+C594 cla_i_0/pg_slice_0/A Vdd 20.77fF
+C595 cla_i_0/carry_block_0/inv_12_2/A Vdd 9.36fF
+C596 cla_i_1/carry_block_0/inv_12_0/Y Vdd 12.48fF
+C597 Gnd Vdd 1.88fF
+C598 inv_20_0/Y cla_i_1/pg_slice_1/gb 0.72fF
+C599 cla_i_0/sum_cell_2/xor_cell_0/tg_10_0/S Gnd 2.22fF
+C600 cla_i_1/sum_cell_0/P cla_i_1/pg_slice_1/gb 0.72fF
+C601 cla_i_0/sum_cell_0/P cla_i_0/sum_cell_3/P 2.40fF
+C602 cla_i_0/sum_cell_1/P cla_i_0/sum_cell_1/xor_cell_0/tg_10_1/IN 1.94fF
+C603 cla_i_0/pg_slice_1/inv_20_0/A cla_i_0/pg_slice_1/B 0.90fF
+C604 cla_i_1/sum_cell_3/xor_cell_0/tg_10_0/S cla_i_1/s3 0.72fF
+C605 cla_i_0/carry_block_0/nand2_20_6/B Vdd 5.13fF
+C606 cla_i_1/pg_slice_2/gb cla_i_1/pg_slice_0/g 0.72fF
+C607 Vdd cla_i_1/pg_slice_2/inv_20_0/A 10.81fF
+C608 cla_i_1/carry_block_0/inv_10_2/A Vdd 9.36fF
+C609 cla_i_1/carry_block_0/nand2_20_9/B Vdd 5.13fF
+C610 cla_i_0/pg_slice_0/A cla_i_0/pg_slice_0/xnor_cell_0/tg_8_0/S 1.70fF
+C611 cla_i_0/sum_cell_1/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_1/xor_cell_0/tg_10_1/IN 0.24fF
+C612 Gnd cla_i_0/pg_slice_0/xnor_cell_0/tg_8_0/S 2.22fF
+C613 cla_i_1/sum_cell_2/xor_cell_0/tg_10_1/IN cla_i_1/sum_cell_2/C 0.90fF
+C614 cla_i_1/sum_cell_2/xor_cell_0/tg_10_0/S cla_i_1/sum_cell_2/C 0.96fF
+C615 cla_i_0/carry_block_0/nand4_32_0/B Vdd 8.39fF
+C616 cla_i_0/carry_block_0/nand4_32_0/D Vdd 7.76fF
+C617 cla_i_1/carry_block_0/nand2_20_6/B cla_i_1/carry_block_0/inv_10_0/Y 0.24fF
+C618 cla_i_0/sum_cell_3/P Vdd 66.60fF
+C619 cla_i_1/carry_block_0/nand4_32_0/D cla_i_1/carry_block_0/nand4_32_0/C 0.78fF
+C620 cla_i_0/pg_slice_1/g cla_i_0/pg_slice_1/gb 0.72fF
+C621 cla_i_0/sum_cell_2/xor_cell_0/tg_10_0/S cla_i_0/sum_cell_3/P 1.70fF
+C622 cla_i_0/sum_cell_1/P cla_i_0/s1 0.90fF
+C623 cla_i_0/sum_cell_1/P cla_i_0/sum_cell_2/C 1.35fF
+C624 cla_i_0/carry_block_0/nand4_32_0/C cla_i_0/carry_block_0/inv_12_2/A 0.24fF
+C625 Gnd cla_i_0/pg_slice_3/A 0.30fF
+C626 cla_i_0/pg_slice_0/inv_20_0/A cla_i_0/pg_slice_0/A 0.90fF
+C627 Gnd cla_i_0/carry_block_0/nand4_32_0/C 0.06fF
+C628 Gnd cla_i_0/carry_block_0/inv_10_1/A 0.18fF
+C629 Gnd cla_i_0/carry_block_0/inv_12_1/A 0.18fF
+C630 cla_i_0/pg_slice_0/inv_20_0/A Gnd 0.18fF
+C631 Gnd cla_i_0/carry_block_0/nand3_24_1/C 0.06fF
+C632 cla_i_0/pg_slice_3/xnor_cell_0/tg_8_0/S Gnd 2.22fF
+C633 cla_i_0/sum_cell_0/C cla_i_0/carry_block_0/inv_10_0/Y 0.24fF
+C634 cla_i_0/sum_cell_3/xor_cell_0/tg_10_1/IN cla_i_0/sum_cell_3/P 1.94fF
+C635 cla_i_0/sum_cell_1/xor_cell_0/tg_10_0/S cla_i_0/s1 0.72fF
+C636 cla_i_1/pg_slice_0/gb cla_i_1/sum_cell_1/C 0.24fF
+C637 cla_i_1/carry_block_0/nand4_32_0/D Vdd 7.76fF
+C638 cla_i_0/pg_slice_2/B cla_i_0/pg_slice_2/inv_20_0/A 0.90fF
+C639 cla_i_0/carry_block_0/inv_12_1/Y cla_i_0/pg_slice_2/p 0.62fF
+C640 cla_i_1/pg_slice_1/A cla_i_1/pg_slice_1/gb 2.58fF
+C641 cla_i_0/sum_cell_1/P cla_i_0/carry_block_0/nand2_20_3/B 0.24fF
+C642 cla_i_1/carry_block_0/inv_10_0/Y Vdd 6.87fF
+C643 cla_i_1/carry_block_0/nand4_32_0/B cla_i_1/pg_slice_1/g 0.11fF
+C644 cla_i_0/pg_slice_2/inv_20_0/A Vdd 10.81fF
+C645 cla_i_0/sum_cell_0/C cla_i_0/pg_slice_1/gb 0.72fF
+C646 cla_i_0/carry_block_0/inv_10_2/A Vdd 9.36fF
+C647 cla_i_0/pg_slice_0/g cla_i_0/pg_slice_1/gb 0.72fF
+C648 cla_i_0/carry_block_0/nand4_32_0/B cla_i_0/carry_block_0/nand4_32_0/C 2.33fF
+C649 cla_i_0/carry_block_0/nand4_32_0/D cla_i_0/carry_block_0/nand4_32_0/C 0.78fF
+C650 cla_i_0/carry_block_0/nand2_20_9/B Vdd 5.13fF
+C651 cla_i_1/sum_cell_3/P cla_i_1/s3 0.90fF
+C652 inv_20_0/A 0 6.83fF
+C653 inv_10_1/A 0 30.00fF
+C654 cla_i_1/pg_slice_3/xnor_cell_0/tg_8_0/IN 0 13.02fF
+C655 cla_i_1/pg_slice_3/B 0 51.92fF
+C656 cla_i_1/pg_slice_3/inv_20_0/A 0 17.70fF
+C657 Gnd 0 1184.87fF
+C658 Vdd 0 343.66fF
+C659 cla_i_1/pg_slice_3/xnor_cell_0/tg_8_0/S 0 14.93fF
+C660 cla_i_1/pg_slice_3/A 0 42.35fF
+C661 cla_i_1/sum_cell_3/P 0 258.24fF
+C662 cla_i_1/pg_slice_3/g 0 6.82fF
+C663 cla_i_1/pg_slice_2/xnor_cell_0/tg_8_0/IN 0 13.02fF
+C664 cla_i_1/pg_slice_2/B 0 51.92fF
+C665 cla_i_1/pg_slice_2/inv_20_0/A 0 17.70fF
+C666 cla_i_1/pg_slice_2/xnor_cell_0/tg_8_0/S 0 14.93fF
+C667 cla_i_1/pg_slice_2/A 0 42.35fF
+C668 cla_i_1/pg_slice_2/gb 0 61.42fF
+C669 cla_i_1/pg_slice_2/g 0 41.41fF
+C670 cla_i_1/sum_cell_3/xor_cell_0/tg_10_1/IN 0 8.39fF
+C671 cla_i_1/sum_cell_3/C 0 29.09fF
+C672 cla_i_1/s3 0 8.21fF
+C673 cla_i_1/sum_cell_3/xor_cell_0/tg_10_0/S 0 15.31fF
+C674 cla_i_1/pg_slice_1/xnor_cell_0/tg_8_0/IN 0 13.02fF
+C675 cla_i_1/pg_slice_1/B 0 51.92fF
+C676 cla_i_1/pg_slice_1/inv_20_0/A 0 17.70fF
+C677 cla_i_1/pg_slice_1/xnor_cell_0/tg_8_0/S 0 14.93fF
+C678 cla_i_1/pg_slice_1/A 0 42.35fF
+C679 cla_i_1/pg_slice_1/gb 0 36.82fF
+C680 cla_i_1/sum_cell_2/xor_cell_0/tg_10_1/IN 0 8.39fF
+C681 cla_i_1/sum_cell_2/C 0 47.35fF
+C682 cla_i_1/s2 0 8.40fF
+C683 cla_i_1/sum_cell_2/xor_cell_0/tg_10_0/S 0 15.31fF
+C684 cla_i_1/pg_slice_0/xnor_cell_0/tg_8_0/IN 0 13.02fF
+C685 cla_i_1/pg_slice_0/B 0 51.92fF
+C686 cla_i_1/pg_slice_0/inv_20_0/A 0 17.70fF
+C687 cla_i_1/pg_slice_0/xnor_cell_0/tg_8_0/S 0 14.93fF
+C688 cla_i_1/pg_slice_0/A 0 42.35fF
+C689 cla_i_1/pg_slice_0/gb 0 70.52fF
+C690 cla_i_1/sum_cell_0/xor_cell_0/tg_10_1/IN 0 8.39fF
+C691 cla_i_1/s0 0 8.40fF
+C692 cla_i_1/sum_cell_0/xor_cell_0/tg_10_0/S 0 15.31fF
+C693 cla_i_1/sum_cell_1/xor_cell_0/tg_10_1/IN 0 8.39fF
+C694 cla_i_1/sum_cell_1/C 0 38.11fF
+C695 cla_i_1/s1 0 8.40fF
+C696 cla_i_1/sum_cell_1/xor_cell_0/tg_10_0/S 0 15.31fF
+C697 cla_i_1/carry_block_0/inv_10_2/A 0 11.90fF
+C698 cla_i_1/sum_cell_0/P 0 247.84fF
+C699 cla_i_1/carry_block_0/inv_12_2/A 0 11.90fF
+C700 cla_i_1/carry_block_0/nand4_32_0/C 0 8.91fF
+C701 cla_i_1/pg_slice_2/p 0 202.05fF
+C702 cla_i_1/pg_slice_1/g 0 108.55fF
+C703 cla_i_1/carry_block_0/inv_10_1/A 0 12.56fF
+C704 cla_i_1/carry_block_0/inv_12_1/A 0 12.56fF
+C705 cla_i_1/carry_block_0/nand3_24_1/C 0 17.36fF
+C706 cla_i_1/carry_block_0/nand2_20_9/B 0 16.68fF
+C707 cla_i_1/carry_block_0/inv_10_2/Y 0 11.37fF
+C708 cla_i_1/carry_block_0/nand3_24_1/B 0 18.26fF
+C709 cla_i_1/carry_block_0/inv_10_1/Y 0 16.16fF
+C710 cla_i_1/carry_block_0/inv_10_0/Y 0 17.48fF
+C711 cla_i_1/carry_block_0/inv_12_2/Y 0 51.74fF
+C712 cla_i_1/carry_block_0/nand2_20_6/B 0 15.55fF
+C713 cla_i_1/carry_block_0/inv_12_1/Y 0 28.18fF
+C714 cla_i_1/carry_block_0/inv_10_0/A 0 12.61fF
+C715 cla_i_1/carry_block_0/inv_12_0/A 0 11.43fF
+C716 cla_i_1/carry_block_0/inv_12_0/Y 0 15.18fF
+C717 cla_i_1/carry_block_0/nand2_20_3/B 0 15.74fF
+C718 cla_i_1/carry_block_0/nand2_20_1/B 0 14.80fF
+C719 cla_i_1/carry_block_0/c4 0 6.96fF
+C720 cla_i_1/carry_block_0/nand2_20_12/B 0 14.80fF
+C721 inv_20_0/Y 0 267.45fF
+C722 cla_i_1/carry_block_0/nand4_32_0/B 0 20.54fF
+C723 cla_i_1/carry_block_0/nand4_32_0/D 0 17.52fF
+C724 cla_i_1/sum_cell_1/P 0 307.43fF
+C725 cla_i_1/pg_slice_0/g 0 141.92fF
+C726 cla_i_0/pg_slice_3/xnor_cell_0/tg_8_0/IN 0 13.02fF
+C727 cla_i_0/pg_slice_3/B 0 51.92fF
+C728 cla_i_0/pg_slice_3/inv_20_0/A 0 17.70fF
+C729 cla_i_0/pg_slice_3/xnor_cell_0/tg_8_0/S 0 14.93fF
+C730 cla_i_0/pg_slice_3/A 0 42.35fF
+C731 cla_i_0/sum_cell_3/P 0 258.24fF
+C732 cla_i_0/pg_slice_3/g 0 6.82fF
+C733 cla_i_0/pg_slice_2/xnor_cell_0/tg_8_0/IN 0 13.02fF
+C734 cla_i_0/pg_slice_2/B 0 51.92fF
+C735 cla_i_0/pg_slice_2/inv_20_0/A 0 17.70fF
+C736 cla_i_0/pg_slice_2/xnor_cell_0/tg_8_0/S 0 14.93fF
+C737 cla_i_0/pg_slice_2/A 0 42.35fF
+C738 cla_i_0/pg_slice_2/gb 0 61.42fF
+C739 cla_i_0/pg_slice_2/g 0 41.41fF
+C740 cla_i_0/sum_cell_3/xor_cell_0/tg_10_1/IN 0 8.39fF
+C741 cla_i_0/sum_cell_3/C 0 29.09fF
+C742 cla_i_0/s3 0 8.21fF
+C743 cla_i_0/sum_cell_3/xor_cell_0/tg_10_0/S 0 15.31fF
+C744 cla_i_0/pg_slice_1/xnor_cell_0/tg_8_0/IN 0 13.02fF
+C745 cla_i_0/pg_slice_1/B 0 51.92fF
+C746 cla_i_0/pg_slice_1/inv_20_0/A 0 17.70fF
+C747 cla_i_0/pg_slice_1/xnor_cell_0/tg_8_0/S 0 14.93fF
+C748 cla_i_0/pg_slice_1/A 0 42.35fF
+C749 cla_i_0/pg_slice_1/gb 0 36.82fF
+C750 cla_i_0/sum_cell_2/xor_cell_0/tg_10_1/IN 0 8.39fF
+C751 cla_i_0/sum_cell_2/C 0 47.35fF
+C752 cla_i_0/s2 0 8.40fF
+C753 cla_i_0/sum_cell_2/xor_cell_0/tg_10_0/S 0 15.31fF
+C754 cla_i_0/pg_slice_0/xnor_cell_0/tg_8_0/IN 0 13.02fF
+C755 cla_i_0/pg_slice_0/B 0 51.92fF
+C756 cla_i_0/pg_slice_0/inv_20_0/A 0 17.70fF
+C757 cla_i_0/pg_slice_0/xnor_cell_0/tg_8_0/S 0 14.93fF
+C758 cla_i_0/pg_slice_0/A 0 42.35fF
+C759 cla_i_0/pg_slice_0/gb 0 70.52fF
+C760 cla_i_0/sum_cell_0/xor_cell_0/tg_10_1/IN 0 8.39fF
+C761 cla_i_0/s0 0 8.40fF
+C762 cla_i_0/sum_cell_0/xor_cell_0/tg_10_0/S 0 15.31fF
+C763 cla_i_0/sum_cell_1/xor_cell_0/tg_10_1/IN 0 8.39fF
+C764 cla_i_0/sum_cell_1/C 0 38.11fF
+C765 cla_i_0/s1 0 8.40fF
+C766 cla_i_0/sum_cell_1/xor_cell_0/tg_10_0/S 0 15.31fF
+C767 cla_i_0/carry_block_0/inv_10_2/A 0 11.90fF
+C768 cla_i_0/sum_cell_0/P 0 247.84fF
+C769 cla_i_0/carry_block_0/inv_12_2/A 0 11.90fF
+C770 cla_i_0/carry_block_0/nand4_32_0/C 0 8.91fF
+C771 cla_i_0/pg_slice_2/p 0 202.05fF
+C772 cla_i_0/pg_slice_1/g 0 108.55fF
+C773 cla_i_0/carry_block_0/inv_10_1/A 0 12.56fF
+C774 cla_i_0/carry_block_0/inv_12_1/A 0 12.56fF
+C775 cla_i_0/carry_block_0/nand3_24_1/C 0 17.36fF
+C776 cla_i_0/carry_block_0/nand2_20_9/B 0 16.68fF
+C777 cla_i_0/carry_block_0/inv_10_2/Y 0 11.37fF
+C778 cla_i_0/carry_block_0/nand3_24_1/B 0 18.26fF
+C779 cla_i_0/carry_block_0/inv_10_1/Y 0 16.16fF
+C780 cla_i_0/carry_block_0/inv_10_0/Y 0 17.48fF
+C781 cla_i_0/carry_block_0/inv_12_2/Y 0 51.74fF
+C782 cla_i_0/carry_block_0/nand2_20_6/B 0 15.55fF
+C783 cla_i_0/carry_block_0/inv_12_1/Y 0 28.18fF
+C784 cla_i_0/carry_block_0/inv_10_0/A 0 12.61fF
+C785 cla_i_0/carry_block_0/inv_12_0/A 0 11.43fF
+C786 cla_i_0/carry_block_0/inv_12_0/Y 0 15.18fF
+C787 cla_i_0/carry_block_0/nand2_20_3/B 0 15.74fF
+C788 cla_i_0/carry_block_0/nand2_20_1/B 0 14.80fF
+C789 cla_i_0/carry_block_0/nand2_20_12/B 0 14.80fF
+C790 cla_i_0/sum_cell_0/C 0 264.44fF
+C791 cla_i_0/carry_block_0/nand4_32_0/B 0 20.54fF
+C792 cla_i_0/carry_block_0/nand4_32_0/D 0 17.52fF
+C793 cla_i_0/sum_cell_1/P 0 307.43fF
+C794 cla_i_0/pg_slice_0/g 0 141.92fF
+C795 mode 0 27.23fF
+C796 tg_10_1/S 0 13.40fF

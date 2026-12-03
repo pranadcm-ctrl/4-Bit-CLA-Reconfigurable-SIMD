@@ -1,0 +1,125 @@
+magic
+tech scmos
+timestamp 1794741959
+<< nwell >>
+rect 0 30 28 92
+<< ntransistor >>
+rect 13 -1 15 24
+<< ptransistor >>
+rect 13 36 15 86
+<< ndiffusion >>
+rect 6 20 13 24
+rect 6 16 7 20
+rect 11 16 13 20
+rect 6 13 13 16
+rect 6 9 7 13
+rect 11 9 13 13
+rect 6 6 13 9
+rect 6 2 7 6
+rect 11 2 13 6
+rect 6 -1 13 2
+rect 15 20 22 24
+rect 15 16 17 20
+rect 21 16 22 20
+rect 15 13 22 16
+rect 15 9 17 13
+rect 21 9 22 13
+rect 15 6 22 9
+rect 15 2 17 6
+rect 21 2 22 6
+rect 15 -1 22 2
+<< pdiffusion >>
+rect 6 83 13 86
+rect 6 79 7 83
+rect 11 79 13 83
+rect 6 76 13 79
+rect 6 72 7 76
+rect 11 72 13 76
+rect 6 69 13 72
+rect 6 65 7 69
+rect 11 65 13 69
+rect 6 62 13 65
+rect 6 58 7 62
+rect 11 58 13 62
+rect 6 55 13 58
+rect 6 51 7 55
+rect 11 51 13 55
+rect 6 48 13 51
+rect 6 44 7 48
+rect 11 44 13 48
+rect 6 36 13 44
+rect 15 83 22 86
+rect 15 79 17 83
+rect 21 79 22 83
+rect 15 76 22 79
+rect 15 72 17 76
+rect 21 72 22 76
+rect 15 69 22 72
+rect 15 65 17 69
+rect 21 65 22 69
+rect 15 62 22 65
+rect 15 58 17 62
+rect 21 58 22 62
+rect 15 55 22 58
+rect 15 51 17 55
+rect 21 51 22 55
+rect 15 48 22 51
+rect 15 44 17 48
+rect 21 44 22 48
+rect 15 36 22 44
+<< ndcontact >>
+rect 7 16 11 20
+rect 7 9 11 13
+rect 7 2 11 6
+rect 17 16 21 20
+rect 17 9 21 13
+rect 17 2 21 6
+<< pdcontact >>
+rect 7 79 11 83
+rect 7 72 11 76
+rect 7 65 11 69
+rect 7 58 11 62
+rect 7 51 11 55
+rect 7 44 11 48
+rect 17 79 21 83
+rect 17 72 21 76
+rect 17 65 21 69
+rect 17 58 21 62
+rect 17 51 21 55
+rect 17 44 21 48
+<< polysilicon >>
+rect 13 86 15 89
+rect 13 24 15 36
+rect 13 -4 15 -1
+<< polycontact >>
+rect 9 28 13 32
+<< metal1 >>
+rect 0 86 28 90
+rect 7 83 11 86
+rect 7 76 11 79
+rect 7 69 11 72
+rect 7 62 11 65
+rect 7 55 11 58
+rect 7 48 11 51
+rect 17 76 21 79
+rect 17 69 21 72
+rect 17 62 21 65
+rect 17 55 21 58
+rect 17 48 21 51
+rect 17 32 21 44
+rect 1 28 9 32
+rect 17 28 27 32
+rect 17 20 21 28
+rect 7 13 11 16
+rect 7 6 11 9
+rect 17 13 21 16
+rect 17 6 21 9
+rect 7 -1 11 2
+rect 0 -5 28 -1
+<< labels >>
+rlabel metal1 1 28 3 30 0 A
+rlabel metal1 25 28 27 30 0 Y
+rlabel metal1 5 88 7 90 0 Vdd!
+rlabel nwell 2 82 4 84 0 Vdd!
+rlabel metal1 5 -4 7 -2 0 Gnd!
+<< end >>

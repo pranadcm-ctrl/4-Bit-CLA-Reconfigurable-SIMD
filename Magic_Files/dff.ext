@@ -1,0 +1,150 @@
+timestamp 1796054634
+version 8.3
+tech scmos
+style lambda=1.0(scna20_orb)
+scale 1000 1 100
+resistclasses 26670 59550 23860 19690 27260 2000000 49 26 2505830
+use inv_10 inv_10_0 1 0 -22 0 1 -1
+use inv_12 inv_12_0 1 0 18 0 1 -1
+use tg_10 tg_10_0 1 0 71 0 1 -1
+use inv_10 inv_10_1 1 0 103 0 1 -1
+use inv_5 inv_5_0 1 0 143 0 1 -4
+use tg_10 tg_10_1 1 0 196 0 1 -1
+use tg_10 tg_10_2 1 0 241 0 1 -1
+use inv_12 inv_12_1 1 0 273 0 1 -1
+use inv_5 inv_5_1 1 0 313 0 1 -4
+use tg_10 tg_10_3 1 0 366 0 1 -1
+node "Gnd!" 5 77080 -21 -1 m1 0 0 0 0 0 0 0 0 0 0 0 0 1640 828 0 0 0 0
+node "m1_378_15#" 0 470 378 15 m1 0 0 0 0 0 0 0 0 0 0 0 0 10 14 0 0 0 0
+node "m1_337_9#" 0 6392 337 9 m1 0 0 0 0 0 0 0 0 0 0 0 0 136 76 0 0 0 0
+node "Q" 1 7604 298 14 m1 0 0 0 0 0 0 0 0 0 0 0 0 144 86 110 62 0 0
+node "m1_226_16#" 2 15954 226 16 v 0 0 0 0 0 0 0 0 0 0 0 0 50 40 830 422 0 0
+node "m1_168_14#" 0 7520 168 14 m1 0 0 0 0 0 0 0 0 0 0 0 0 160 88 0 0 0 0
+node "m1_181_13#" 0 2163 181 13 v 0 0 0 0 0 0 0 0 0 0 0 0 44 28 30 22 0 0
+node "m1_254_19#" 1 16690 254 19 m1 0 0 0 0 0 0 0 0 0 0 0 0 174 100 542 278 0 0
+node "m1_84_17#" 1 14282 84 17 m1 0 0 0 0 0 0 0 0 0 0 0 0 126 78 526 268 0 0
+node "m1_43_19#" 0 5333 43 19 m1 0 0 0 0 0 0 0 0 0 0 0 0 107 62 41 28 0 0
+node "m1_128_14#" 1 16066 128 14 m1 0 0 0 0 0 0 0 0 0 0 0 0 206 118 429 220 0 0
+node "Vdd!" 6 86104 -22 53 m1 0 0 0 0 0 0 0 0 0 0 0 0 1832 924 0 0 0 0
+node "D" 1 6393 48 40 v 0 0 0 0 0 0 0 0 0 0 0 0 115 82 118 66 0 0
+node "m1_2_20#" 5 55330 2 20 m1 0 0 0 0 0 0 0 0 0 0 0 0 490 292 1938 974 0 0
+cap "m1_2_20#" "m1_226_16#" 720
+cap "m1_2_20#" "Vdd!" 2880
+cap "m1_2_20#" "m1_128_14#" 1440
+cap "m1_2_20#" "m1_84_17#" 360
+cap "Gnd!" "Q" 720
+cap "m1_128_14#" "m1_84_17#" 720
+cap "m1_226_16#" "m1_337_9#" 720
+cap "m1_2_20#" "m1_43_19#" 540
+cap "m1_2_20#" "D" 540
+cap "m1_254_19#" "m1_2_20#" 720
+cap "Vdd!" "D" 720
+cap "m1_226_16#" "Gnd!" 1440
+cap "m1_254_19#" "Vdd!" 540
+subcap "Gnd!" -58891
+subcap "Vdd!" -74636
+subcap "D" -1338
+subcap "m1_2_20#" -44691
+cap "inv_12_0/Vdd!" "inv_10_0/Vdd!" 2632
+cap "inv_10_0/Y" "inv_10_0/Vdd!" 470
+cap "inv_12_0/Vdd!" "inv_10_0/Y" 94
+cap "inv_12_0/Vdd!" "inv_12_0/Y" 799
+cap "tg_10_0/Vdd!" "tg_10_0/IN" 846
+cap "inv_10_0/Vdd!" "inv_10_0/Vdd!" 376
+cap "tg_10_0/S" "inv_12_0/Y" 180
+subcap "m1_168_14#" -4794
+subcap "m1_84_17#" -3315
+subcap "m1_128_14#" -3290
+cap "tg_10_0/OUT" "inv_5_0/Vdd!" 1064
+cap "inv_10_1/Vdd!" "inv_10_1/Y" 94
+cap "inv_10_1/Y" "tg_10_0/Vdd!" 4026
+cap "tg_10_0/OUT" "inv_5_0/Y" 984
+cap "inv_5_0/Vdd!" "inv_5_0/Y" 94
+cap "inv_10_1/Vdd!" "tg_10_0/Vdd!" 376
+cap "inv_10_1/Y" "tg_10_0/OUT" 786
+cap "inv_10_1/Y" "inv_5_0/Vdd!" 360
+cap "inv_10_1/Y" "inv_5_0/Y" 154
+cap "inv_10_1/Vdd!" "tg_10_0/OUT" 1614
+cap "inv_5_0/Vdd!" "tg_10_0/Vdd!" 376
+cap "tg_10_0/OUT" "tg_10_0/Vdd!" 862
+subcap "m1_226_16#" -6643
+subcap "m1_254_19#" -8793
+cap "tg_10_2/Vdd!" "tg_10_1/S_bar" 1064
+cap "tg_10_1/IN" "tg_10_2/IN" 896
+cap "tg_10_1/S_bar" "tg_10_1/OUT" 1749
+cap "tg_10_2/OUT" "inv_12_1/Vdd!" 474
+cap "tg_10_1/S_bar" "inv_12_1/Vdd!" 380
+cap "tg_10_1/Vdd!" "tg_10_2/IN" 1064
+cap "tg_10_1/IN" "tg_10_1/S_bar" 896
+cap "tg_10_1/IN" "tg_10_1/OUT" 720
+cap "tg_10_1/S_bar" "tg_10_2/IN" 896
+cap "tg_10_1/S_bar" "tg_10_1/Vdd!" 1064
+cap "tg_10_2/Vdd!" "tg_10_2/IN" 1410
+cap "tg_10_1/OUT" "tg_10_2/IN" 896
+cap "tg_10_1/Vdd!" "inv_12_1/Vdd!" 470
+cap "tg_10_1/OUT" "tg_10_1/Vdd!" 461
+cap "tg_10_1/S_bar" "tg_10_2/OUT" 896
+cap "inv_12_1/Y" "tg_10_3/S" 800
+cap "inv_12_1/Vdd!" "tg_10_3/S" 684
+cap "inv_12_1/Vdd!" "tg_10_3/S" 984
+cap "m1_254_19#" "tg_10_3/Vdd!" 608
+cap "m1_254_19#" "tg_10_3/OUT" 536
+cap "m1_254_19#" "inv_5_1/Vdd!" 456
+cap "inv_12_1/Y" "inv_5_1/Vdd!" 94
+cap "inv_5_1/Y" "inv_5_1/Vdd!" 94
+cap "inv_12_1/Vdd!" "inv_5_1/Vdd!" 376
+cap "m1_254_19#" "inv_12_1/Vdd!" 684
+cap "inv_12_1/Y" "inv_12_1/Vdd!" 94
+cap "inv_12_1/Y" "m1_254_19#" 984
+cap "inv_12_1/Vdd!" "inv_12_1/Vdd!" 2162
+cap "inv_5_1/Y" "m1_254_19#" 896
+cap "inv_12_1/Vdd!" "m1_254_19#" 4036
+cap "tg_10_3/Vdd!" "tg_10_3/OUT" 1269
+merge "tg_10_3/OUT" "m1_378_15#" -11049 0 0 0 0 0 0 0 0 0 0 0 0 -46 -56 -400 -200 0 0
+merge "m1_378_15#" "inv_12_1/A"
+merge "inv_12_1/A" "tg_10_2/OUT"
+merge "tg_10_2/OUT" "m1_254_19#"
+merge "tg_10_3/Vdd!" "inv_5_1/Vdd!" -37788 0 0 0 0 0 0 0 0 0 0 0 0 -660 -458 0 0 0 0
+merge "inv_5_1/Vdd!" "inv_12_1/Vdd!"
+merge "inv_12_1/Vdd!" "tg_10_2/Vdd!"
+merge "tg_10_2/Vdd!" "tg_10_1/Vdd!"
+merge "tg_10_1/Vdd!" "inv_5_0/Vdd!"
+merge "inv_5_0/Vdd!" "inv_10_1/Vdd!"
+merge "inv_10_1/Vdd!" "tg_10_0/Vdd!"
+merge "tg_10_0/Vdd!" "inv_12_0/Vdd!"
+merge "inv_12_0/Vdd!" "inv_10_0/Vdd!"
+merge "inv_10_0/Vdd!" "Vdd!"
+merge "tg_10_2/IN" "inv_5_0/A" -6642 0 0 0 0 0 0 0 0 0 0 0 0 -20 -34 0 0 0 0
+merge "inv_5_0/A" "inv_10_1/Y"
+merge "inv_10_1/Y" "m1_128_14#"
+merge "tg_10_3/Gnd!" "inv_5_1/Gnd!" -56212 0 0 0 0 0 0 0 0 0 0 0 0 -1196 -678 0 0 0 0
+merge "inv_5_1/Gnd!" "inv_12_1/Gnd!"
+merge "inv_12_1/Gnd!" "tg_10_2/Gnd!"
+merge "tg_10_2/Gnd!" "tg_10_1/Gnd!"
+merge "tg_10_1/Gnd!" "inv_5_0/Gnd!"
+merge "inv_5_0/Gnd!" "inv_10_1/Gnd!"
+merge "inv_10_1/Gnd!" "tg_10_0/Gnd!"
+merge "tg_10_0/Gnd!" "inv_12_0/Gnd!"
+merge "inv_12_0/Gnd!" "inv_10_0/Gnd!"
+merge "inv_10_0/Gnd!" "Gnd!"
+merge "tg_10_1/S" "m1_181_13#" -376 0 0 0 0 0 0 0 0 0 0 0 0 -8 -12 0 0 0 0
+merge "tg_10_0/IN" "D" -987 0 0 0 0 0 0 0 0 0 0 0 0 -3 -8 0 0 0 0
+merge "tg_10_3/IN" "inv_5_1/Y" -658 0 0 0 0 0 0 0 0 0 0 0 0 -12 -22 0 0 0 0
+merge "inv_5_1/Y" "m1_337_9#"
+merge "inv_5_1/A" "inv_12_1/Y" -940 0 0 0 0 0 0 0 0 0 0 0 0 -16 -24 0 0 0 0
+merge "inv_12_1/Y" "Q"
+merge "tg_10_3/S_bar" "tg_10_2/S" -376 0 0 0 0 0 0 0 0 0 0 0 0 -8 -20 0 0 0 0
+merge "tg_10_2/S" "m1_226_16#"
+merge "tg_10_1/OUT" "inv_10_1/A" -6232 0 0 0 0 0 0 0 0 0 0 0 0 -8 -28 0 0 0 0
+merge "inv_10_1/A" "tg_10_0/OUT"
+merge "tg_10_0/OUT" "m1_84_17#"
+merge "tg_10_1/IN" "inv_5_0/Y" -1222 0 0 0 0 0 0 0 0 0 0 0 0 -12 -22 0 0 0 0
+merge "inv_5_0/Y" "m1_168_14#"
+merge "tg_10_3/S" "tg_10_2/S_bar" -8694 0 0 0 0 0 0 0 0 0 0 0 0 -42 -70 0 0 0 0
+merge "tg_10_2/S_bar" "tg_10_1/S_bar"
+merge "tg_10_1/S_bar" "tg_10_0/S"
+merge "tg_10_0/S" "inv_12_0/A"
+merge "inv_12_0/A" "inv_10_0/Y"
+merge "inv_10_0/Y" "m1_2_20#"
+merge "tg_10_0/S_bar" "inv_12_0/Y" -1175 0 0 0 0 0 0 0 0 0 0 0 0 -8 -20 0 0 0 0
+merge "inv_12_0/Y" "m1_43_19#"

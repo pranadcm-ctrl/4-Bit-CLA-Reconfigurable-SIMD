@@ -1,0 +1,811 @@
+* SPICE3 file created from cla_i.ext - technology: scmos
+
+
+M1000 carry_block_0/nand4_32_2/a_15_n37# pg_slice_2/p carry_block_0/nand4_32_2/a_7_n37# Gnd CMOSN w=32 l=2
++  ad=192 pd=76 as=192 ps=76
+M1001 carry_block_0/nand4_32_2/a_7_n37# sum_cell_1/P carry_block_0/nand4_32_2/a_n1_n37# Gnd CMOSN w=32 l=2
++  ad=0 pd=0 as=192 ps=76
+M1002 carry_block_0/nand4_32_0/D sum_cell_3/P carry_block_0/nand4_32_2/a_15_n37# Gnd CMOSN w=32 l=2
++  ad=160 pd=74 as=0 ps=0
+M1003 carry_block_0/nand4_32_0/D pg_slice_0/g Vdd Vdd CMOSP w=16 l=2
++  ad=192 pd=88 as=10780 ps=4536
+M1004 Vdd sum_cell_1/P carry_block_0/nand4_32_0/D Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1005 carry_block_0/nand4_32_0/D pg_slice_2/p Vdd Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1006 carry_block_0/nand4_32_2/a_n1_n37# pg_slice_0/g Gnd Gnd CMOSN w=32 l=2
++  ad=0 pd=0 as=5614 ps=2568
+M1007 Vdd sum_cell_3/P carry_block_0/nand4_32_0/D Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1008 carry_block_0/nand4_32_0/B pg_slice_2/g Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1009 Vdd sum_cell_3/P carry_block_0/nand4_32_0/B Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1010 carry_block_0/nand4_32_0/B sum_cell_3/P carry_block_0/nand2_20_10/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1011 carry_block_0/nand2_20_10/a_n1_n11# pg_slice_2/g Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1012 carry_block_0/nand2_20_12/B sum_cell_0/C Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1013 Vdd carry_block_0/inv_10_2/Y carry_block_0/nand2_20_12/B Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1014 carry_block_0/nand2_20_12/B carry_block_0/inv_10_2/Y carry_block_0/nand2_20_11/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1015 carry_block_0/nand2_20_11/a_n1_n11# sum_cell_0/C Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1016 carry_block_0/c4 carry_block_0/nand2_20_12/B Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1017 Vdd carry_block_0/inv_12_2/Y carry_block_0/c4 Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1018 carry_block_0/c4 carry_block_0/inv_12_2/Y carry_block_0/nand2_20_12/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1019 carry_block_0/nand2_20_12/a_n1_n11# carry_block_0/nand2_20_12/B Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1020 sum_cell_1/C carry_block_0/nand2_20_1/B Vdd Vdd CMOSP w=20 l=2
++  ad=240 pd=104 as=0 ps=0
+M1021 Vdd pg_slice_0/gb sum_cell_1/C Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1022 sum_cell_1/C pg_slice_0/gb carry_block_0/nand2_20_1/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=160 pd=82 as=120 ps=52
+M1023 carry_block_0/nand2_20_1/a_n1_n11# carry_block_0/nand2_20_1/B Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1024 carry_block_0/nand2_20_1/B sum_cell_0/C Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1025 Vdd sum_cell_0/P carry_block_0/nand2_20_1/B Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1026 carry_block_0/nand2_20_1/B sum_cell_0/P carry_block_0/nand2_20_0/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1027 carry_block_0/nand2_20_0/a_n1_n11# sum_cell_0/C Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1028 carry_block_0/nand2_20_3/B pg_slice_0/g Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1029 Vdd sum_cell_1/P carry_block_0/nand2_20_3/B Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1030 carry_block_0/nand2_20_3/B sum_cell_1/P carry_block_0/nand2_20_2/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1031 carry_block_0/nand2_20_2/a_n1_n11# pg_slice_0/g Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1032 carry_block_0/inv_12_0/Y carry_block_0/inv_12_0/A Gnd Gnd CMOSN w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1033 carry_block_0/inv_12_0/Y carry_block_0/inv_12_0/A Vdd Vdd CMOSP w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1034 carry_block_0/inv_12_0/A carry_block_0/nand2_20_3/B Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1035 Vdd pg_slice_1/gb carry_block_0/inv_12_0/A Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1036 carry_block_0/inv_12_0/A pg_slice_1/gb carry_block_0/nand2_20_3/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1037 carry_block_0/nand2_20_3/a_n1_n11# carry_block_0/nand2_20_3/B Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1038 carry_block_0/inv_12_1/Y carry_block_0/inv_12_1/A Gnd Gnd CMOSN w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1039 carry_block_0/inv_12_1/Y carry_block_0/inv_12_1/A Vdd Vdd CMOSP w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1040 carry_block_0/inv_10_0/A sum_cell_0/P Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1041 Vdd sum_cell_1/P carry_block_0/inv_10_0/A Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1042 carry_block_0/inv_10_0/A sum_cell_1/P carry_block_0/nand2_20_4/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1043 carry_block_0/nand2_20_4/a_n1_n11# sum_cell_0/P Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1044 carry_block_0/nand2_20_6/B sum_cell_0/C Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1045 Vdd carry_block_0/inv_10_0/Y carry_block_0/nand2_20_6/B Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1046 carry_block_0/nand2_20_6/B carry_block_0/inv_10_0/Y carry_block_0/nand2_20_5/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1047 carry_block_0/nand2_20_5/a_n1_n11# sum_cell_0/C Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1048 carry_block_0/inv_12_2/Y carry_block_0/inv_12_2/A Gnd Gnd CMOSN w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1049 carry_block_0/inv_12_2/Y carry_block_0/inv_12_2/A Vdd Vdd CMOSP w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1050 sum_cell_2/C carry_block_0/nand2_20_6/B Vdd Vdd CMOSP w=20 l=2
++  ad=240 pd=104 as=0 ps=0
+M1051 Vdd carry_block_0/inv_12_0/Y sum_cell_2/C Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1052 sum_cell_2/C carry_block_0/inv_12_0/Y carry_block_0/nand2_20_6/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=160 pd=82 as=120 ps=52
+M1053 carry_block_0/nand2_20_6/a_n1_n11# carry_block_0/nand2_20_6/B Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1054 carry_block_0/inv_10_0/Y carry_block_0/inv_10_0/A Gnd Gnd CMOSN w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1055 carry_block_0/inv_10_0/Y carry_block_0/inv_10_0/A Vdd Vdd CMOSP w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1056 carry_block_0/inv_10_1/Y carry_block_0/inv_10_1/A Gnd Gnd CMOSN w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1057 carry_block_0/inv_10_1/Y carry_block_0/inv_10_1/A Vdd Vdd CMOSP w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1058 carry_block_0/nand3_24_1/B pg_slice_1/g Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1059 Vdd pg_slice_2/p carry_block_0/nand3_24_1/B Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1060 carry_block_0/nand3_24_1/B pg_slice_2/p carry_block_0/nand2_20_7/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1061 carry_block_0/nand2_20_7/a_n1_n11# pg_slice_1/g Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1062 carry_block_0/inv_10_2/Y carry_block_0/inv_10_2/A Gnd Gnd CMOSN w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1063 carry_block_0/inv_10_2/Y carry_block_0/inv_10_2/A Vdd Vdd CMOSP w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1064 carry_block_0/nand2_20_9/B sum_cell_0/C Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1065 Vdd carry_block_0/inv_10_1/Y carry_block_0/nand2_20_9/B Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1066 carry_block_0/nand2_20_9/B carry_block_0/inv_10_1/Y carry_block_0/nand2_20_8/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1067 carry_block_0/nand2_20_8/a_n1_n11# sum_cell_0/C Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1068 sum_cell_3/C carry_block_0/nand2_20_9/B Vdd Vdd CMOSP w=20 l=2
++  ad=240 pd=104 as=0 ps=0
+M1069 Vdd carry_block_0/inv_12_1/Y sum_cell_3/C Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1070 sum_cell_3/C carry_block_0/inv_12_1/Y carry_block_0/nand2_20_9/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=160 pd=82 as=120 ps=52
+M1071 carry_block_0/nand2_20_9/a_n1_n11# carry_block_0/nand2_20_9/B Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1072 carry_block_0/nand3_24_0/a_7_n22# sum_cell_1/P carry_block_0/nand3_24_0/a_n1_n22# Gnd CMOSN w=24 l=2
++  ad=144 pd=60 as=144 ps=60
+M1073 carry_block_0/nand3_24_1/C pg_slice_0/g Vdd Vdd CMOSP w=16 l=2
++  ad=176 pd=86 as=0 ps=0
+M1074 Vdd sum_cell_1/P carry_block_0/nand3_24_1/C Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1075 carry_block_0/nand3_24_0/a_n1_n22# pg_slice_0/g Gnd Gnd CMOSN w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1076 carry_block_0/nand3_24_1/C pg_slice_2/p Vdd Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1077 carry_block_0/nand3_24_1/C pg_slice_2/p carry_block_0/nand3_24_0/a_7_n22# Gnd CMOSN w=24 l=2
++  ad=120 pd=58 as=0 ps=0
+M1078 carry_block_0/nand3_24_1/a_7_n22# carry_block_0/nand3_24_1/B carry_block_0/nand3_24_1/a_n1_n22# Gnd CMOSN w=24 l=2
++  ad=144 pd=60 as=144 ps=60
+M1079 carry_block_0/inv_12_1/A carry_block_0/nand3_24_1/C Vdd Vdd CMOSP w=16 l=2
++  ad=176 pd=86 as=0 ps=0
+M1080 Vdd carry_block_0/nand3_24_1/B carry_block_0/inv_12_1/A Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1081 carry_block_0/nand3_24_1/a_n1_n22# carry_block_0/nand3_24_1/C Gnd Gnd CMOSN w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1082 carry_block_0/inv_12_1/A pg_slice_2/gb Vdd Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1083 carry_block_0/inv_12_1/A pg_slice_2/gb carry_block_0/nand3_24_1/a_7_n22# Gnd CMOSN w=24 l=2
++  ad=120 pd=58 as=0 ps=0
+M1084 carry_block_0/nand3_24_2/a_7_n22# sum_cell_1/P carry_block_0/nand3_24_2/a_n1_n22# Gnd CMOSN w=24 l=2
++  ad=144 pd=60 as=144 ps=60
+M1085 carry_block_0/inv_10_1/A sum_cell_0/P Vdd Vdd CMOSP w=16 l=2
++  ad=176 pd=86 as=0 ps=0
+M1086 Vdd sum_cell_1/P carry_block_0/inv_10_1/A Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1087 carry_block_0/nand3_24_2/a_n1_n22# sum_cell_0/P Gnd Gnd CMOSN w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1088 carry_block_0/inv_10_1/A pg_slice_2/p Vdd Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1089 carry_block_0/inv_10_1/A pg_slice_2/p carry_block_0/nand3_24_2/a_7_n22# Gnd CMOSN w=24 l=2
++  ad=120 pd=58 as=0 ps=0
+M1090 carry_block_0/nand3_24_3/a_7_n22# pg_slice_2/p carry_block_0/nand3_24_3/a_n1_n22# Gnd CMOSN w=24 l=2
++  ad=144 pd=60 as=144 ps=60
+M1091 carry_block_0/nand4_32_0/C pg_slice_1/g Vdd Vdd CMOSP w=16 l=2
++  ad=176 pd=86 as=0 ps=0
+M1092 Vdd pg_slice_2/p carry_block_0/nand4_32_0/C Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1093 carry_block_0/nand3_24_3/a_n1_n22# pg_slice_1/g Gnd Gnd CMOSN w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1094 carry_block_0/nand4_32_0/C sum_cell_3/P Vdd Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1095 carry_block_0/nand4_32_0/C sum_cell_3/P carry_block_0/nand3_24_3/a_7_n22# Gnd CMOSN w=24 l=2
++  ad=120 pd=58 as=0 ps=0
+M1096 carry_block_0/nand4_32_0/a_15_n37# carry_block_0/nand4_32_0/B carry_block_0/nand4_32_0/a_7_n37# Gnd CMOSN w=32 l=2
++  ad=192 pd=76 as=192 ps=76
+M1097 carry_block_0/nand4_32_0/a_7_n37# carry_block_0/nand4_32_0/C carry_block_0/nand4_32_0/a_n1_n37# Gnd CMOSN w=32 l=2
++  ad=0 pd=0 as=192 ps=76
+M1098 carry_block_0/inv_12_2/A sum_cell_3/P carry_block_0/nand4_32_0/a_15_n37# Gnd CMOSN w=32 l=2
++  ad=160 pd=74 as=0 ps=0
+M1099 carry_block_0/inv_12_2/A carry_block_0/nand4_32_0/D Vdd Vdd CMOSP w=16 l=2
++  ad=192 pd=88 as=0 ps=0
+M1100 Vdd carry_block_0/nand4_32_0/C carry_block_0/inv_12_2/A Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1101 carry_block_0/inv_12_2/A carry_block_0/nand4_32_0/B Vdd Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1102 carry_block_0/nand4_32_0/a_n1_n37# carry_block_0/nand4_32_0/D Gnd Gnd CMOSN w=32 l=2
++  ad=0 pd=0 as=0 ps=0
+M1103 Vdd sum_cell_3/P carry_block_0/inv_12_2/A Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1104 carry_block_0/nand4_32_1/a_15_n37# pg_slice_2/p carry_block_0/nand4_32_1/a_7_n37# Gnd CMOSN w=32 l=2
++  ad=192 pd=76 as=192 ps=76
+M1105 carry_block_0/nand4_32_1/a_7_n37# sum_cell_1/P carry_block_0/nand4_32_1/a_n1_n37# Gnd CMOSN w=32 l=2
++  ad=0 pd=0 as=192 ps=76
+M1106 carry_block_0/inv_10_2/A sum_cell_3/P carry_block_0/nand4_32_1/a_15_n37# Gnd CMOSN w=32 l=2
++  ad=160 pd=74 as=0 ps=0
+M1107 carry_block_0/inv_10_2/A sum_cell_0/P Vdd Vdd CMOSP w=16 l=2
++  ad=192 pd=88 as=0 ps=0
+M1108 Vdd sum_cell_1/P carry_block_0/inv_10_2/A Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1109 carry_block_0/inv_10_2/A pg_slice_2/p Vdd Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1110 carry_block_0/nand4_32_1/a_n1_n37# sum_cell_0/P Gnd Gnd CMOSN w=32 l=2
++  ad=0 pd=0 as=0 ps=0
+M1111 Vdd sum_cell_3/P carry_block_0/inv_10_2/A Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1112 pg_slice_0/g pg_slice_0/gb Gnd Gnd CMOSN w=25 l=2
++  ad=175 pd=64 as=0 ps=0
+M1113 pg_slice_0/g pg_slice_0/gb Vdd Vdd CMOSP w=50 l=2
++  ad=350 pd=114 as=0 ps=0
+M1114 pg_slice_0/gb pg_slice_0/B Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1115 Vdd pg_slice_0/A pg_slice_0/gb Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1116 pg_slice_0/gb pg_slice_0/A pg_slice_0/nand2_20_0/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1117 pg_slice_0/nand2_20_0/a_n1_n11# pg_slice_0/B Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1118 pg_slice_0/inv_20_0/A pg_slice_0/xnor_cell_0/tg_8_0/S pg_slice_0/xnor_cell_0/tg_8_0/IN Gnd CMOSN w=8 l=2
++  ad=96 pd=56 as=118 ps=62
+M1119 pg_slice_0/inv_20_0/A pg_slice_0/A pg_slice_0/xnor_cell_0/tg_8_0/IN Vdd CMOSP w=16 l=2
++  ad=192 pd=88 as=236 ps=98
+M1120 pg_slice_0/inv_20_0/A pg_slice_0/A pg_slice_0/B Gnd CMOSN w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1121 pg_slice_0/inv_20_0/A pg_slice_0/xnor_cell_0/tg_8_0/S pg_slice_0/B Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=96 ps=44
+M1122 pg_slice_0/xnor_cell_0/tg_8_0/S pg_slice_0/A Gnd Gnd CMOSN w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1123 pg_slice_0/xnor_cell_0/tg_8_0/S pg_slice_0/A Vdd Vdd CMOSP w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1124 pg_slice_0/xnor_cell_0/tg_8_0/IN pg_slice_0/B Gnd Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1125 pg_slice_0/xnor_cell_0/tg_8_0/IN pg_slice_0/B Vdd Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1126 sum_cell_0/P pg_slice_0/inv_20_0/A Gnd Gnd CMOSN w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1127 sum_cell_0/P pg_slice_0/inv_20_0/A Vdd Vdd CMOSP w=40 l=2
++  ad=280 pd=94 as=0 ps=0
+M1128 s0 sum_cell_0/P sum_cell_0/C Vdd CMOSP w=20 l=2
++  ad=240 pd=104 as=120 ps=52
+M1129 s0 sum_cell_0/xor_cell_0/tg_10_0/S sum_cell_0/C Gnd CMOSN w=10 l=2
++  ad=120 pd=64 as=60 ps=32
+M1130 s0 sum_cell_0/xor_cell_0/tg_10_0/S sum_cell_0/xor_cell_0/tg_10_1/IN Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=288 ps=114
+M1131 s0 sum_cell_0/P sum_cell_0/xor_cell_0/tg_10_1/IN Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=144 ps=70
+M1132 sum_cell_0/xor_cell_0/tg_10_0/S sum_cell_0/P Gnd Gnd CMOSN w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1133 sum_cell_0/xor_cell_0/tg_10_0/S sum_cell_0/P Vdd Vdd CMOSP w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1134 sum_cell_0/xor_cell_0/tg_10_1/IN sum_cell_0/C Gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1135 sum_cell_0/xor_cell_0/tg_10_1/IN sum_cell_0/C Vdd Vdd CMOSP w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1136 s1 sum_cell_1/P sum_cell_1/C Vdd CMOSP w=20 l=2
++  ad=240 pd=104 as=0 ps=0
+M1137 s1 sum_cell_1/xor_cell_0/tg_10_0/S sum_cell_1/C Gnd CMOSN w=10 l=2
++  ad=120 pd=64 as=0 ps=0
+M1138 s1 sum_cell_1/xor_cell_0/tg_10_0/S sum_cell_1/xor_cell_0/tg_10_1/IN Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=288 ps=114
+M1139 s1 sum_cell_1/P sum_cell_1/xor_cell_0/tg_10_1/IN Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=144 ps=70
+M1140 sum_cell_1/xor_cell_0/tg_10_0/S sum_cell_1/P Gnd Gnd CMOSN w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1141 sum_cell_1/xor_cell_0/tg_10_0/S sum_cell_1/P Vdd Vdd CMOSP w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1142 sum_cell_1/xor_cell_0/tg_10_1/IN sum_cell_1/C Gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1143 sum_cell_1/xor_cell_0/tg_10_1/IN sum_cell_1/C Vdd Vdd CMOSP w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1144 pg_slice_1/g pg_slice_1/gb Gnd Gnd CMOSN w=25 l=2
++  ad=175 pd=64 as=0 ps=0
+M1145 pg_slice_1/g pg_slice_1/gb Vdd Vdd CMOSP w=50 l=2
++  ad=350 pd=114 as=0 ps=0
+M1146 pg_slice_1/gb pg_slice_1/B Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1147 Vdd pg_slice_1/A pg_slice_1/gb Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1148 pg_slice_1/gb pg_slice_1/A pg_slice_1/nand2_20_0/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1149 pg_slice_1/nand2_20_0/a_n1_n11# pg_slice_1/B Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1150 pg_slice_1/inv_20_0/A pg_slice_1/xnor_cell_0/tg_8_0/S pg_slice_1/xnor_cell_0/tg_8_0/IN Gnd CMOSN w=8 l=2
++  ad=96 pd=56 as=118 ps=62
+M1151 pg_slice_1/inv_20_0/A pg_slice_1/A pg_slice_1/xnor_cell_0/tg_8_0/IN Vdd CMOSP w=16 l=2
++  ad=192 pd=88 as=236 ps=98
+M1152 pg_slice_1/inv_20_0/A pg_slice_1/A pg_slice_1/B Gnd CMOSN w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1153 pg_slice_1/inv_20_0/A pg_slice_1/xnor_cell_0/tg_8_0/S pg_slice_1/B Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=96 ps=44
+M1154 pg_slice_1/xnor_cell_0/tg_8_0/S pg_slice_1/A Gnd Gnd CMOSN w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1155 pg_slice_1/xnor_cell_0/tg_8_0/S pg_slice_1/A Vdd Vdd CMOSP w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1156 pg_slice_1/xnor_cell_0/tg_8_0/IN pg_slice_1/B Gnd Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1157 pg_slice_1/xnor_cell_0/tg_8_0/IN pg_slice_1/B Vdd Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1158 sum_cell_1/P pg_slice_1/inv_20_0/A Gnd Gnd CMOSN w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1159 sum_cell_1/P pg_slice_1/inv_20_0/A Vdd Vdd CMOSP w=40 l=2
++  ad=280 pd=94 as=0 ps=0
+M1160 s2 sum_cell_3/P sum_cell_2/C Vdd CMOSP w=20 l=2
++  ad=240 pd=104 as=0 ps=0
+M1161 s2 sum_cell_2/xor_cell_0/tg_10_0/S sum_cell_2/C Gnd CMOSN w=10 l=2
++  ad=120 pd=64 as=0 ps=0
+M1162 s2 sum_cell_2/xor_cell_0/tg_10_0/S sum_cell_2/xor_cell_0/tg_10_1/IN Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=288 ps=114
+M1163 s2 sum_cell_3/P sum_cell_2/xor_cell_0/tg_10_1/IN Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=144 ps=70
+M1164 sum_cell_2/xor_cell_0/tg_10_0/S sum_cell_3/P Gnd Gnd CMOSN w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1165 sum_cell_2/xor_cell_0/tg_10_0/S sum_cell_3/P Vdd Vdd CMOSP w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1166 sum_cell_2/xor_cell_0/tg_10_1/IN sum_cell_2/C Gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1167 sum_cell_2/xor_cell_0/tg_10_1/IN sum_cell_2/C Vdd Vdd CMOSP w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1168 pg_slice_2/g pg_slice_2/gb Gnd Gnd CMOSN w=25 l=2
++  ad=175 pd=64 as=0 ps=0
+M1169 pg_slice_2/g pg_slice_2/gb Vdd Vdd CMOSP w=50 l=2
++  ad=350 pd=114 as=0 ps=0
+M1170 pg_slice_2/gb pg_slice_2/B Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1171 Vdd pg_slice_2/A pg_slice_2/gb Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1172 pg_slice_2/gb pg_slice_2/A pg_slice_2/nand2_20_0/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1173 pg_slice_2/nand2_20_0/a_n1_n11# pg_slice_2/B Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1174 pg_slice_2/inv_20_0/A pg_slice_2/xnor_cell_0/tg_8_0/S pg_slice_2/xnor_cell_0/tg_8_0/IN Gnd CMOSN w=8 l=2
++  ad=96 pd=56 as=118 ps=62
+M1175 pg_slice_2/inv_20_0/A pg_slice_2/A pg_slice_2/xnor_cell_0/tg_8_0/IN Vdd CMOSP w=16 l=2
++  ad=192 pd=88 as=236 ps=98
+M1176 pg_slice_2/inv_20_0/A pg_slice_2/A pg_slice_2/B Gnd CMOSN w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1177 pg_slice_2/inv_20_0/A pg_slice_2/xnor_cell_0/tg_8_0/S pg_slice_2/B Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=96 ps=44
+M1178 pg_slice_2/xnor_cell_0/tg_8_0/S pg_slice_2/A Gnd Gnd CMOSN w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1179 pg_slice_2/xnor_cell_0/tg_8_0/S pg_slice_2/A Vdd Vdd CMOSP w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1180 pg_slice_2/xnor_cell_0/tg_8_0/IN pg_slice_2/B Gnd Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1181 pg_slice_2/xnor_cell_0/tg_8_0/IN pg_slice_2/B Vdd Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1182 pg_slice_2/p pg_slice_2/inv_20_0/A Gnd Gnd CMOSN w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1183 pg_slice_2/p pg_slice_2/inv_20_0/A Vdd Vdd CMOSP w=40 l=2
++  ad=280 pd=94 as=0 ps=0
+M1184 s3 sum_cell_3/P sum_cell_3/C Vdd CMOSP w=20 l=2
++  ad=240 pd=104 as=0 ps=0
+M1185 s3 sum_cell_3/xor_cell_0/tg_10_0/S sum_cell_3/C Gnd CMOSN w=10 l=2
++  ad=120 pd=64 as=0 ps=0
+M1186 s3 sum_cell_3/xor_cell_0/tg_10_0/S sum_cell_3/xor_cell_0/tg_10_1/IN Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=288 ps=114
+M1187 s3 sum_cell_3/P sum_cell_3/xor_cell_0/tg_10_1/IN Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=144 ps=70
+M1188 sum_cell_3/xor_cell_0/tg_10_0/S sum_cell_3/P Gnd Gnd CMOSN w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1189 sum_cell_3/xor_cell_0/tg_10_0/S sum_cell_3/P Vdd Vdd CMOSP w=24 l=2
++  ad=168 pd=62 as=0 ps=0
+M1190 sum_cell_3/xor_cell_0/tg_10_1/IN sum_cell_3/C Gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1191 sum_cell_3/xor_cell_0/tg_10_1/IN sum_cell_3/C Vdd Vdd CMOSP w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1192 pg_slice_3/g sum_cell_3/P Gnd Gnd CMOSN w=25 l=2
++  ad=175 pd=64 as=0 ps=0
+M1193 pg_slice_3/g sum_cell_3/P Vdd Vdd CMOSP w=50 l=2
++  ad=350 pd=114 as=0 ps=0
+M1194 sum_cell_3/P pg_slice_3/B Vdd Vdd CMOSP w=20 l=2
++  ad=400 pd=146 as=0 ps=0
+M1195 Vdd pg_slice_3/A sum_cell_3/P Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1196 sum_cell_3/P pg_slice_3/A pg_slice_3/nand2_20_0/a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=240 pd=104 as=120 ps=52
+M1197 pg_slice_3/nand2_20_0/a_n1_n11# pg_slice_3/B Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1198 pg_slice_3/inv_20_0/A pg_slice_3/xnor_cell_0/tg_8_0/S pg_slice_3/xnor_cell_0/tg_8_0/IN Gnd CMOSN w=8 l=2
++  ad=96 pd=56 as=118 ps=62
+M1199 pg_slice_3/inv_20_0/A pg_slice_3/A pg_slice_3/xnor_cell_0/tg_8_0/IN Vdd CMOSP w=16 l=2
++  ad=192 pd=88 as=236 ps=98
+M1200 pg_slice_3/inv_20_0/A pg_slice_3/A pg_slice_3/B Gnd CMOSN w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1201 pg_slice_3/inv_20_0/A pg_slice_3/xnor_cell_0/tg_8_0/S pg_slice_3/B Vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=96 ps=44
+M1202 pg_slice_3/xnor_cell_0/tg_8_0/S pg_slice_3/A Gnd Gnd CMOSN w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1203 pg_slice_3/xnor_cell_0/tg_8_0/S pg_slice_3/A Vdd Vdd CMOSP w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1204 pg_slice_3/xnor_cell_0/tg_8_0/IN pg_slice_3/B Gnd Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1205 pg_slice_3/xnor_cell_0/tg_8_0/IN pg_slice_3/B Vdd Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1206 sum_cell_3/P pg_slice_3/inv_20_0/A Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1207 sum_cell_3/P pg_slice_3/inv_20_0/A Vdd Vdd CMOSP w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 sum_cell_0/xor_cell_0/tg_10_0/S sum_cell_0/C 0.96fF
+C1 carry_block_0/inv_12_2/Y sum_cell_0/C 0.72fF
+C2 carry_block_0/inv_12_2/A Gnd 0.18fF
+C3 pg_slice_0/g pg_slice_1/gb 0.72fF
+C4 pg_slice_3/g pg_slice_3/B 0.98fF
+C5 sum_cell_1/P Gnd 4.56fF
+C6 pg_slice_1/A Gnd 0.30fF
+C7 sum_cell_0/P Gnd 2.64fF
+C8 sum_cell_0/xor_cell_0/tg_10_0/S Gnd 2.22fF
+C9 pg_slice_0/inv_20_0/A Gnd 0.18fF
+C10 carry_block_0/inv_12_2/Y Gnd 1.50fF
+C11 sum_cell_2/C sum_cell_2/xor_cell_0/tg_10_1/IN 0.90fF
+C12 pg_slice_1/g pg_slice_2/g 0.72fF
+C13 pg_slice_0/g sum_cell_0/C 2.16fF
+C14 sum_cell_2/C Vdd 8.20fF
+C15 pg_slice_3/xnor_cell_0/tg_8_0/S pg_slice_3/xnor_cell_0/tg_8_0/IN 0.96fF
+C16 pg_slice_1/xnor_cell_0/tg_8_0/S pg_slice_1/B 1.68fF
+C17 carry_block_0/inv_10_2/A pg_slice_2/p 0.24fF
+C18 sum_cell_1/xor_cell_0/tg_10_0/S Gnd 2.22fF
+C19 pg_slice_0/inv_20_0/A pg_slice_0/A 0.90fF
+C20 pg_slice_0/g Gnd 2.34fF
+C21 pg_slice_0/xnor_cell_0/tg_8_0/S Vdd 6.40fF
+C22 pg_slice_2/B Vdd 16.19fF
+C23 sum_cell_1/P pg_slice_2/gb 0.72fF
+C24 carry_block_0/inv_10_2/A Vdd 9.36fF
+C25 pg_slice_3/inv_20_0/A pg_slice_3/B 0.90fF
+C26 sum_cell_3/P pg_slice_3/A 2.58fF
+C27 carry_block_0/nand4_32_0/B pg_slice_1/g 0.11fF
+C28 carry_block_0/nand4_32_0/D carry_block_0/nand4_32_0/C 0.78fF
+C29 sum_cell_0/P pg_slice_2/gb 0.72fF
+C30 sum_cell_2/xor_cell_0/tg_10_0/S sum_cell_3/P 1.70fF
+C31 pg_slice_0/gb sum_cell_1/C 0.24fF
+C32 pg_slice_2/p Vdd 22.69fF
+C33 pg_slice_0/g pg_slice_0/A 0.98fF
+C34 carry_block_0/inv_12_1/Y sum_cell_3/C 0.24fF
+C35 pg_slice_1/inv_20_0/A Vdd 10.81fF
+C36 sum_cell_2/C Gnd 1.62fF
+C37 sum_cell_2/xor_cell_0/tg_10_1/IN Vdd 8.11fF
+C38 carry_block_0/nand4_32_0/D sum_cell_1/P 0.24fF
+C39 pg_slice_3/A pg_slice_3/xnor_cell_0/tg_8_0/S 1.70fF
+C40 pg_slice_1/B pg_slice_1/g 0.98fF
+C41 pg_slice_1/gb Vdd 9.41fF
+C42 pg_slice_1/xnor_cell_0/tg_8_0/S pg_slice_1/xnor_cell_0/tg_8_0/IN 0.96fF
+C43 pg_slice_2/p carry_block_0/nand3_24_1/C 0.86fF
+C44 pg_slice_0/g pg_slice_2/gb 0.72fF
+C45 sum_cell_1/xor_cell_0/tg_10_1/IN s1 0.90fF
+C46 sum_cell_0/C pg_slice_2/p 1.44fF
+C47 pg_slice_2/xnor_cell_0/tg_8_0/IN Vdd 2.54fF
+C48 pg_slice_2/B Gnd 1.68fF
+C49 pg_slice_0/xnor_cell_0/tg_8_0/S Gnd 2.22fF
+C50 carry_block_0/nand3_24_1/C Vdd 6.63fF
+C51 sum_cell_1/P pg_slice_2/g 0.72fF
+C52 carry_block_0/inv_10_0/Y carry_block_0/inv_12_0/Y 0.38fF
+C53 carry_block_0/inv_10_2/A Gnd 0.18fF
+C54 pg_slice_3/g pg_slice_3/A 0.98fF
+C55 carry_block_0/inv_10_1/A pg_slice_2/p 0.24fF
+C56 sum_cell_0/C Vdd 16.48fF
+C57 pg_slice_1/gb sum_cell_0/C 0.72fF
+C58 carry_block_0/nand2_20_1/B pg_slice_0/gb 1.77fF
+C59 sum_cell_0/P pg_slice_2/g 0.72fF
+C60 carry_block_0/nand4_32_0/B carry_block_0/nand4_32_0/C 2.33fF
+C61 sum_cell_1/P sum_cell_1/C 1.86fF
+C62 pg_slice_2/p Gnd 2.52fF
+C63 carry_block_0/inv_10_1/A Vdd 8.23fF
+C64 carry_block_0/nand2_20_12/B carry_block_0/inv_10_2/Y 0.24fF
+C65 s2 sum_cell_2/xor_cell_0/tg_10_0/S 0.72fF
+C66 carry_block_0/inv_12_1/Y carry_block_0/nand2_20_9/B 0.96fF
+C67 pg_slice_2/A pg_slice_2/B 1.35fF
+C68 pg_slice_0/xnor_cell_0/tg_8_0/S pg_slice_0/A 1.70fF
+C69 carry_block_0/nand3_24_1/B carry_block_0/inv_12_1/A 0.24fF
+C70 sum_cell_1/P carry_block_0/inv_12_0/Y 0.08fF
+C71 pg_slice_1/inv_20_0/A Gnd 0.18fF
+C72 sum_cell_1/C sum_cell_0/P 0.72fF
+C73 carry_block_0/nand4_32_0/B carry_block_0/inv_12_2/A 0.24fF
+C74 pg_slice_1/gb Gnd 1.68fF
+C75 carry_block_0/nand4_32_0/B sum_cell_1/P 0.08fF
+C76 s2 sum_cell_3/P 0.90fF
+C77 carry_block_0/inv_12_0/Y sum_cell_0/P 0.15fF
+C78 carry_block_0/inv_10_0/Y carry_block_0/nand2_20_6/B 0.24fF
+C79 pg_slice_0/g pg_slice_2/g 0.72fF
+C80 pg_slice_2/gb pg_slice_2/B 0.90fF
+C81 pg_slice_2/A Vdd 20.77fF
+C82 pg_slice_0/A Vdd 20.77fF
+C83 carry_block_0/nand3_24_1/C Gnd 0.06fF
+C84 carry_block_0/inv_10_1/Y Vdd 5.50fF
+C85 pg_slice_3/inv_20_0/A pg_slice_3/A 0.90fF
+C86 sum_cell_1/P sum_cell_1/xor_cell_0/tg_10_1/IN 1.94fF
+C87 sum_cell_1/C sum_cell_1/xor_cell_0/tg_10_0/S 0.96fF
+C88 sum_cell_0/C Gnd 3.48fF
+C89 pg_slice_1/A pg_slice_1/B 1.35fF
+C90 carry_block_0/inv_12_2/Y carry_block_0/nand2_20_12/B 0.96fF
+C91 pg_slice_2/p pg_slice_2/gb 4.76fF
+C92 carry_block_0/inv_10_1/A Gnd 0.18fF
+C93 pg_slice_2/xnor_cell_0/tg_8_0/S pg_slice_2/B 1.68fF
+C94 pg_slice_2/A pg_slice_2/xnor_cell_0/tg_8_0/IN 2.12fF
+C95 pg_slice_1/g sum_cell_3/P 2.40fF
+C96 carry_block_0/nand4_32_0/B pg_slice_0/g 0.08fF
+C97 sum_cell_1/P carry_block_0/nand2_20_3/B 0.24fF
+C98 pg_slice_2/gb Vdd 10.13fF
+C99 carry_block_0/nand2_20_1/B sum_cell_0/P 0.24fF
+C100 carry_block_0/inv_10_1/Y sum_cell_0/C 0.24fF
+C101 carry_block_0/nand4_32_0/D pg_slice_2/p 0.24fF
+C102 sum_cell_1/xor_cell_0/tg_10_1/IN sum_cell_1/xor_cell_0/tg_10_0/S 0.24fF
+C103 carry_block_0/inv_12_0/Y sum_cell_2/C 0.24fF
+C104 pg_slice_2/g pg_slice_2/B 0.98fF
+C105 carry_block_0/inv_12_2/Y carry_block_0/c4 0.24fF
+C106 carry_block_0/nand3_24_1/C pg_slice_2/gb 0.24fF
+C107 s3 Vdd 2.26fF
+C108 pg_slice_2/xnor_cell_0/tg_8_0/S Vdd 6.40fF
+C109 pg_slice_2/A Gnd 0.30fF
+C110 pg_slice_0/A Gnd 0.30fF
+C111 carry_block_0/nand4_32_0/D Vdd 7.76fF
+C112 sum_cell_3/xor_cell_0/tg_10_0/S Vdd 6.31fF
+C113 carry_block_0/inv_10_1/Y Gnd 0.06fF
+C114 sum_cell_0/C pg_slice_2/gb 0.72fF
+C115 pg_slice_1/A pg_slice_1/xnor_cell_0/tg_8_0/IN 2.12fF
+C116 pg_slice_2/p pg_slice_2/g 0.72fF
+C117 pg_slice_2/xnor_cell_0/tg_8_0/S pg_slice_2/xnor_cell_0/tg_8_0/IN 0.96fF
+C118 sum_cell_3/C Vdd 8.20fF
+C119 pg_slice_2/gb Gnd 0.96fF
+C120 pg_slice_2/g Vdd 4.47fF
+C121 carry_block_0/nand4_32_0/C sum_cell_3/P 2.37fF
+C122 sum_cell_1/P carry_block_0/inv_10_0/A 0.24fF
+C123 sum_cell_1/C Vdd 8.20fF
+C124 s0 sum_cell_0/xor_cell_0/tg_10_1/IN 0.90fF
+C125 carry_block_0/nand4_32_0/B pg_slice_2/p 4.47fF
+C126 carry_block_0/inv_12_2/A sum_cell_3/P 4.29fF
+C127 Vdd pg_slice_3/B 16.19fF
+C128 pg_slice_2/inv_20_0/A pg_slice_2/B 0.90fF
+C129 pg_slice_2/gb pg_slice_2/A 2.58fF
+C130 carry_block_0/inv_12_0/Y Vdd 12.48fF
+C131 s3 Gnd 1.44fF
+C132 sum_cell_3/xor_cell_0/tg_10_0/S Gnd 2.22fF
+C133 pg_slice_2/xnor_cell_0/tg_8_0/S Gnd 2.22fF
+C134 carry_block_0/nand4_32_0/D Gnd 0.06fF
+C135 sum_cell_1/P sum_cell_3/P 2.68fF
+C136 sum_cell_0/C pg_slice_2/g 0.72fF
+C137 carry_block_0/nand4_32_0/B Vdd 8.39fF
+C138 sum_cell_0/P sum_cell_3/P 2.40fF
+C139 carry_block_0/nand2_20_9/B Vdd 5.13fF
+C140 sum_cell_1/C sum_cell_0/C 0.72fF
+C141 pg_slice_2/A pg_slice_2/xnor_cell_0/tg_8_0/S 1.70fF
+C142 carry_block_0/nand2_20_12/B Vdd 5.13fF
+C143 sum_cell_3/C Gnd 1.62fF
+C144 sum_cell_3/xor_cell_0/tg_10_1/IN Vdd 8.11fF
+C145 pg_slice_2/inv_20_0/A Vdd 10.81fF
+C146 pg_slice_2/g Gnd 0.78fF
+C147 sum_cell_1/xor_cell_0/tg_10_1/IN Vdd 8.11fF
+C148 pg_slice_1/B pg_slice_1/inv_20_0/A 0.90fF
+C149 carry_block_0/inv_12_0/Y sum_cell_0/C 0.15fF
+C150 pg_slice_1/B Vdd 16.19fF
+C151 pg_slice_1/B pg_slice_1/gb 0.90fF
+C152 carry_block_0/nand2_20_6/B Vdd 5.13fF
+C153 carry_block_0/nand2_20_1/B Vdd 5.13fF
+C154 sum_cell_1/C Gnd 1.62fF
+C155 pg_slice_0/g sum_cell_3/P 2.55fF
+C156 Vdd pg_slice_3/xnor_cell_0/tg_8_0/IN 2.54fF
+C157 Gnd pg_slice_3/B 1.68fF
+C158 pg_slice_2/g pg_slice_2/A 0.98fF
+C159 carry_block_0/inv_12_0/Y Gnd 0.06fF
+C160 carry_block_0/nand2_20_3/B Vdd 5.13fF
+C161 pg_slice_1/gb carry_block_0/nand2_20_3/B 0.96fF
+C162 carry_block_0/c4 Vdd 2.44fF
+C163 carry_block_0/nand4_32_0/B Gnd 0.06fF
+C164 sum_cell_2/xor_cell_0/tg_10_0/S sum_cell_2/C 0.96fF
+C165 carry_block_0/inv_12_1/A pg_slice_2/p 0.54fF
+C166 s0 sum_cell_0/P 0.90fF
+C167 sum_cell_0/xor_cell_0/tg_10_0/S s0 0.72fF
+C168 pg_slice_1/A pg_slice_1/xnor_cell_0/tg_8_0/S 1.70fF
+C169 carry_block_0/inv_12_1/A Vdd 8.23fF
+C170 carry_block_0/nand2_20_9/B Gnd 0.06fF
+C171 sum_cell_3/xor_cell_0/tg_10_0/S s3 0.72fF
+C172 sum_cell_2/C sum_cell_3/P 1.86fF
+C173 carry_block_0/nand2_20_12/B Gnd 0.06fF
+C174 pg_slice_2/gb pg_slice_2/g 0.72fF
+C175 pg_slice_2/inv_20_0/A Gnd 0.18fF
+C176 pg_slice_1/xnor_cell_0/tg_8_0/IN Vdd 2.54fF
+C177 pg_slice_1/B Gnd 1.68fF
+C178 pg_slice_0/B pg_slice_0/gb 0.90fF
+C179 carry_block_0/nand2_20_6/B Gnd 0.06fF
+C180 carry_block_0/nand2_20_1/B Gnd 0.06fF
+C181 carry_block_0/inv_12_0/A Vdd 6.72fF
+C182 pg_slice_1/gb carry_block_0/inv_12_0/A 0.24fF
+C183 sum_cell_1/P pg_slice_1/g 1.44fF
+C184 carry_block_0/inv_10_1/Y carry_block_0/nand2_20_9/B 0.24fF
+C185 sum_cell_3/xor_cell_0/tg_10_0/S sum_cell_3/C 0.96fF
+C186 pg_slice_3/A Vdd 20.77fF
+C187 pg_slice_2/inv_20_0/A pg_slice_2/A 0.90fF
+C188 carry_block_0/nand2_20_3/B Gnd 0.06fF
+C189 sum_cell_1/P carry_block_0/nand3_24_1/B 5.58fF
+C190 carry_block_0/inv_10_2/A sum_cell_3/P 0.24fF
+C191 pg_slice_1/A pg_slice_1/g 0.98fF
+C192 pg_slice_1/g sum_cell_0/P 1.44fF
+C193 sum_cell_2/xor_cell_0/tg_10_0/S sum_cell_2/xor_cell_0/tg_10_1/IN 0.24fF
+C194 sum_cell_2/xor_cell_0/tg_10_0/S Vdd 6.31fF
+C195 sum_cell_1/P s1 0.90fF
+C196 carry_block_0/inv_10_0/A Vdd 6.72fF
+C197 pg_slice_2/p sum_cell_3/P 2.92fF
+C198 carry_block_0/inv_12_1/A Gnd 0.18fF
+C199 sum_cell_2/xor_cell_0/tg_10_1/IN sum_cell_3/P 1.94fF
+C200 sum_cell_3/P Vdd 66.60fF
+C201 carry_block_0/nand4_32_0/D carry_block_0/nand4_32_0/B 0.78fF
+C202 sum_cell_0/xor_cell_0/tg_10_1/IN sum_cell_0/P 1.94fF
+C203 sum_cell_0/xor_cell_0/tg_10_0/S sum_cell_0/xor_cell_0/tg_10_1/IN 0.24fF
+C204 pg_slice_0/gb sum_cell_0/P 0.80fF
+C205 pg_slice_0/g pg_slice_1/g 1.44fF
+C206 carry_block_0/inv_12_0/A Gnd 0.18fF
+C207 sum_cell_1/P carry_block_0/inv_12_1/Y 0.72fF
+C208 s3 sum_cell_3/xor_cell_0/tg_10_1/IN 0.90fF
+C209 sum_cell_3/xor_cell_0/tg_10_0/S sum_cell_3/xor_cell_0/tg_10_1/IN 0.24fF
+C210 pg_slice_0/B pg_slice_0/inv_20_0/A 0.90fF
+C211 Vdd pg_slice_3/xnor_cell_0/tg_8_0/S 6.40fF
+C212 pg_slice_3/A Gnd 0.30fF
+C213 carry_block_0/nand4_32_0/C carry_block_0/inv_12_2/A 0.24fF
+C214 s1 sum_cell_1/xor_cell_0/tg_10_0/S 0.72fF
+C215 sum_cell_0/C sum_cell_3/P 2.16fF
+C216 sum_cell_1/P carry_block_0/nand4_32_0/C 5.58fF
+C217 sum_cell_0/P carry_block_0/inv_12_1/Y 0.72fF
+C218 sum_cell_2/xor_cell_0/tg_10_0/S Gnd 2.22fF
+C219 pg_slice_0/xnor_cell_0/tg_8_0/S pg_slice_0/xnor_cell_0/tg_8_0/IN 0.96fF
+C220 carry_block_0/inv_10_0/A Gnd 0.18fF
+C221 pg_slice_0/g pg_slice_0/gb 0.72fF
+C222 carry_block_0/inv_12_1/A pg_slice_2/gb 0.24fF
+C223 sum_cell_3/C sum_cell_3/xor_cell_0/tg_10_1/IN 0.90fF
+C224 pg_slice_0/B pg_slice_0/g 0.98fF
+C225 s0 Vdd 2.26fF
+C226 pg_slice_3/g Vdd 1.79fF
+C227 sum_cell_3/P Gnd 1.68fF
+C228 s2 sum_cell_2/xor_cell_0/tg_10_1/IN 0.90fF
+C229 s2 Vdd 2.26fF
+C230 pg_slice_1/xnor_cell_0/tg_8_0/S Vdd 6.40fF
+C231 sum_cell_1/P sum_cell_0/P 6.66fF
+C232 sum_cell_1/P carry_block_0/inv_12_2/Y 0.72fF
+C233 pg_slice_0/xnor_cell_0/tg_8_0/IN Vdd 2.54fF
+C234 sum_cell_1/C sum_cell_1/xor_cell_0/tg_10_1/IN 0.90fF
+C235 sum_cell_0/xor_cell_0/tg_10_0/S sum_cell_0/P 1.70fF
+C236 pg_slice_3/xnor_cell_0/tg_8_0/S Gnd 2.22fF
+C237 carry_block_0/inv_12_2/Y sum_cell_0/P 0.72fF
+C238 pg_slice_1/g pg_slice_2/p 2.64fF
+C239 carry_block_0/inv_12_0/Y carry_block_0/nand2_20_6/B 1.77fF
+C240 sum_cell_1/P sum_cell_1/xor_cell_0/tg_10_0/S 1.70fF
+C241 carry_block_0/nand3_24_1/B pg_slice_2/p 1.36fF
+C242 sum_cell_1/P pg_slice_0/g 5.04fF
+C243 pg_slice_1/g Vdd 7.15fF
+C244 s0 Gnd 1.44fF
+C245 carry_block_0/nand3_24_1/B Vdd 5.52fF
+C246 pg_slice_1/gb pg_slice_1/g 0.72fF
+C247 pg_slice_3/g Gnd 0.72fF
+C248 pg_slice_3/inv_20_0/A Vdd 10.81fF
+C249 pg_slice_0/g sum_cell_0/P 2.88fF
+C250 pg_slice_0/xnor_cell_0/tg_8_0/S pg_slice_0/B 1.68fF
+C251 s2 Gnd 1.44fF
+C252 pg_slice_1/xnor_cell_0/tg_8_0/S Gnd 2.22fF
+C253 s1 Vdd 2.26fF
+C254 sum_cell_0/xor_cell_0/tg_10_1/IN Vdd 8.11fF
+C255 sum_cell_1/P sum_cell_2/C 1.35fF
+C256 pg_slice_0/gb Vdd 11.42fF
+C257 s3 sum_cell_3/P 0.90fF
+C258 carry_block_0/nand3_24_1/B carry_block_0/nand3_24_1/C 0.78fF
+C259 sum_cell_3/xor_cell_0/tg_10_0/S sum_cell_3/P 1.70fF
+C260 carry_block_0/nand4_32_0/D sum_cell_3/P 6.47fF
+C261 pg_slice_1/g sum_cell_0/C 1.44fF
+C262 pg_slice_0/B Vdd 16.19fF
+C263 carry_block_0/inv_12_1/Y pg_slice_2/p 0.62fF
+C264 pg_slice_0/xnor_cell_0/tg_8_0/IN pg_slice_0/A 2.12fF
+C265 carry_block_0/inv_10_2/Y Vdd 6.07fF
+C266 carry_block_0/nand4_32_0/C pg_slice_2/p 1.11fF
+C267 pg_slice_1/g Gnd 1.56fF
+C268 pg_slice_3/A pg_slice_3/B 1.35fF
+C269 carry_block_0/inv_12_1/Y Vdd 4.51fF
+C270 sum_cell_1/P carry_block_0/inv_10_2/A 0.24fF
+C271 sum_cell_3/C sum_cell_3/P 4.38fF
+C272 sum_cell_0/xor_cell_0/tg_10_1/IN sum_cell_0/C 0.90fF
+C273 pg_slice_2/g sum_cell_3/P 2.48fF
+C274 carry_block_0/inv_10_0/Y Vdd 6.87fF
+C275 carry_block_0/nand3_24_1/B Gnd 0.06fF
+C276 pg_slice_3/inv_20_0/A Gnd 0.18fF
+C277 pg_slice_0/gb sum_cell_0/C 0.15fF
+C278 carry_block_0/nand4_32_0/C Vdd 6.63fF
+C279 carry_block_0/inv_12_0/Y carry_block_0/inv_10_0/A 1.53fF
+C280 sum_cell_1/P pg_slice_2/p 3.20fF
+C281 s1 Gnd 1.44fF
+C282 carry_block_0/inv_12_2/A Vdd 9.36fF
+C283 sum_cell_3/P pg_slice_3/B 0.90fF
+C284 pg_slice_0/gb Gnd 0.96fF
+C285 sum_cell_1/P Vdd 31.65fF
+C286 carry_block_0/inv_10_2/Y sum_cell_0/C 0.24fF
+C287 sum_cell_0/P pg_slice_2/p 1.92fF
+C288 carry_block_0/inv_12_1/Y sum_cell_0/C 0.72fF
+C289 sum_cell_1/P pg_slice_1/gb 1.44fF
+C290 carry_block_0/inv_12_2/Y pg_slice_2/p 0.72fF
+C291 pg_slice_1/A pg_slice_1/inv_20_0/A 0.90fF
+C292 carry_block_0/inv_10_0/Y sum_cell_0/C 0.24fF
+C293 carry_block_0/nand4_32_0/B sum_cell_3/P 1.60fF
+C294 pg_slice_1/A Vdd 20.77fF
+C295 pg_slice_0/B Gnd 1.68fF
+C296 sum_cell_0/P Vdd 26.66fF
+C297 pg_slice_1/A pg_slice_1/gb 2.58fF
+C298 sum_cell_0/xor_cell_0/tg_10_0/S Vdd 6.31fF
+C299 carry_block_0/inv_12_2/Y Vdd 4.47fF
+C300 pg_slice_0/inv_20_0/A Vdd 10.81fF
+C301 pg_slice_1/gb sum_cell_0/P 0.72fF
+C302 pg_slice_1/g pg_slice_2/gb 0.72fF
+C303 carry_block_0/inv_10_2/Y Gnd 0.06fF
+C304 pg_slice_0/gb pg_slice_0/A 2.58fF
+C305 sum_cell_1/P carry_block_0/nand3_24_1/C 0.24fF
+C306 pg_slice_3/xnor_cell_0/tg_8_0/S pg_slice_3/B 1.68fF
+C307 pg_slice_3/A pg_slice_3/xnor_cell_0/tg_8_0/IN 2.12fF
+C308 carry_block_0/inv_12_1/Y Gnd 1.50fF
+C309 sum_cell_3/xor_cell_0/tg_10_1/IN sum_cell_3/P 1.94fF
+C310 carry_block_0/nand3_24_1/B pg_slice_2/gb 0.24fF
+C311 carry_block_0/inv_10_0/Y Gnd 0.06fF
+C312 sum_cell_1/P sum_cell_0/C 28.98fF
+C313 pg_slice_0/B pg_slice_0/A 1.35fF
+C314 pg_slice_0/g pg_slice_2/p 2.72fF
+C315 carry_block_0/nand4_32_0/C Gnd 0.06fF
+C316 sum_cell_1/xor_cell_0/tg_10_0/S Vdd 6.31fF
+C317 sum_cell_1/P carry_block_0/inv_10_1/A 0.24fF
+C318 sum_cell_0/P sum_cell_0/C 5.70fF
+C319 pg_slice_0/g Vdd 9.83fF
+C320 pg_slice_3/xnor_cell_0/tg_8_0/IN 0 13.02fF
+C321 pg_slice_3/B 0 51.92fF
+C322 Gnd 0 579.75fF
+C323 pg_slice_3/xnor_cell_0/tg_8_0/S 0 14.93fF
+C324 Vdd 0 170.52fF
+C325 pg_slice_3/A 0 42.35fF
+C326 pg_slice_3/inv_20_0/A 0 17.70fF
+C327 pg_slice_3/g 0 6.82fF
+C328 sum_cell_3/P 0 258.24fF
+C329 sum_cell_3/xor_cell_0/tg_10_1/IN 0 8.39fF
+C330 sum_cell_3/C 0 29.09fF
+C331 s3 0 8.21fF
+C332 sum_cell_3/xor_cell_0/tg_10_0/S 0 15.31fF
+C333 pg_slice_2/xnor_cell_0/tg_8_0/IN 0 13.02fF
+C334 pg_slice_2/B 0 51.92fF
+C335 pg_slice_2/xnor_cell_0/tg_8_0/S 0 14.93fF
+C336 pg_slice_2/A 0 42.35fF
+C337 pg_slice_2/inv_20_0/A 0 17.70fF
+C338 pg_slice_2/g 0 41.41fF
+C339 pg_slice_2/gb 0 61.42fF
+C340 sum_cell_2/xor_cell_0/tg_10_1/IN 0 8.39fF
+C341 sum_cell_2/C 0 47.35fF
+C342 s2 0 8.40fF
+C343 sum_cell_2/xor_cell_0/tg_10_0/S 0 15.31fF
+C344 pg_slice_1/xnor_cell_0/tg_8_0/IN 0 13.02fF
+C345 pg_slice_1/B 0 51.92fF
+C346 pg_slice_1/xnor_cell_0/tg_8_0/S 0 14.93fF
+C347 pg_slice_1/A 0 42.35fF
+C348 pg_slice_1/inv_20_0/A 0 17.70fF
+C349 pg_slice_1/gb 0 36.82fF
+C350 sum_cell_1/xor_cell_0/tg_10_1/IN 0 8.39fF
+C351 sum_cell_1/C 0 38.11fF
+C352 s1 0 8.40fF
+C353 sum_cell_1/xor_cell_0/tg_10_0/S 0 15.31fF
+C354 sum_cell_0/xor_cell_0/tg_10_1/IN 0 8.39fF
+C355 s0 0 8.40fF
+C356 sum_cell_0/xor_cell_0/tg_10_0/S 0 15.31fF
+C357 pg_slice_0/xnor_cell_0/tg_8_0/IN 0 13.02fF
+C358 pg_slice_0/B 0 51.92fF
+C359 pg_slice_0/xnor_cell_0/tg_8_0/S 0 14.93fF
+C360 pg_slice_0/A 0 42.35fF
+C361 pg_slice_0/inv_20_0/A 0 17.70fF
+C362 pg_slice_0/gb 0 70.52fF
+C363 carry_block_0/inv_10_2/A 0 11.90fF
+C364 sum_cell_0/P 0 247.84fF
+C365 carry_block_0/nand4_32_0/C 0 8.91fF
+C366 pg_slice_2/p 0 202.05fF
+C367 pg_slice_1/g 0 108.55fF
+C368 carry_block_0/inv_12_1/A 0 12.56fF
+C369 carry_block_0/nand3_24_1/C 0 17.36fF
+C370 carry_block_0/nand2_20_9/B 0 16.68fF
+C371 carry_block_0/inv_10_2/Y 0 11.37fF
+C372 carry_block_0/nand3_24_1/B 0 18.26fF
+C373 carry_block_0/inv_10_1/Y 0 16.16fF
+C374 carry_block_0/inv_10_1/A 0 12.56fF
+C375 carry_block_0/inv_10_0/Y 0 17.48fF
+C376 carry_block_0/inv_12_2/Y 0 51.74fF
+C377 carry_block_0/inv_12_2/A 0 11.90fF
+C378 carry_block_0/nand2_20_6/B 0 15.55fF
+C379 carry_block_0/inv_10_0/A 0 12.61fF
+C380 carry_block_0/inv_12_1/Y 0 28.18fF
+C381 carry_block_0/inv_12_0/A 0 11.43fF
+C382 carry_block_0/inv_12_0/Y 0 15.18fF
+C383 carry_block_0/nand2_20_3/B 0 15.74fF
+C384 carry_block_0/nand2_20_1/B 0 14.80fF
+C385 carry_block_0/c4 0 6.96fF
+C386 carry_block_0/nand2_20_12/B 0 14.80fF
+C387 sum_cell_0/C 0 263.27fF
+C388 carry_block_0/nand4_32_0/B 0 20.54fF
+C389 carry_block_0/nand4_32_0/D 0 17.52fF
+C390 sum_cell_1/P 0 307.43fF
+C391 pg_slice_0/g 0 141.92fF

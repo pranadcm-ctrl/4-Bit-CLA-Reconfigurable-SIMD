@@ -1,0 +1,23 @@
+magic
+tech scmos
+timestamp 1796071374
+<< metal1 >>
+rect 1153 405 1765 409
+rect 1153 126 1156 405
+rect 995 123 1156 126
+rect 995 92 999 123
+<< metal2 >>
+rect 1766 476 1812 480
+rect 1766 410 1770 476
+<< m2contact >>
+rect 1765 405 1770 410
+rect 899 10 904 15
+use cla_i  cla_i_1
+timestamp 1796069982
+transform 1 0 1662 0 1 11
+box -328 -26 876 534
+use cla_i  cla_i_0
+timestamp 1796069982
+transform 1 0 324 0 1 11
+box -328 -26 876 534
+<< end >>

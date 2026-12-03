@@ -1,0 +1,87 @@
+.include "TSMC_180nm.txt"
+.option scale=0.09u
+.include "cla_ii.spice"
+
+Vdd Vdd 0 1.8
+
+* Required 20lambda/10lambda Inverter Loads on All 9 Outputs
+Mp_l0 y0 cla_i_0/s0 Vdd Vdd CMOSP W=20 L=2
+Mn_l0 y0 cla_i_0/s0 Gnd Gnd CMOSN W=10 L=2
+Mp_l1 y1 cla_i_0/s1 Vdd Vdd CMOSP W=20 L=2
+Mn_l1 y1 cla_i_0/s1 Gnd Gnd CMOSN W=10 L=2
+Mp_l2 y2 cla_i_0/s2 Vdd Vdd CMOSP W=20 L=2
+Mn_l2 y2 cla_i_0/s2 Gnd Gnd CMOSN W=10 L=2
+Mp_l3 y3 cla_i_0/s3 Vdd Vdd CMOSP W=20 L=2
+Mn_l3 y3 cla_i_0/s3 Gnd Gnd CMOSN W=10 L=2
+Mp_l4 y4 cla_i_1/s0 Vdd Vdd CMOSP W=20 L=2
+Mn_l4 y4 cla_i_1/s0 Gnd Gnd CMOSN W=10 L=2
+Mp_l5 y5 cla_i_1/s1 Vdd Vdd CMOSP W=20 L=2
+Mn_l5 y5 cla_i_1/s1 Gnd Gnd CMOSN W=10 L=2
+Mp_l6 y6 cla_i_1/s2 Vdd Vdd CMOSP W=20 L=2
+Mn_l6 y6 cla_i_1/s2 Gnd Gnd CMOSN W=10 L=2
+Mp_l7 y7 cla_i_1/s3 Vdd Vdd CMOSP W=20 L=2
+Mn_l7 y7 cla_i_1/s3 Gnd Gnd CMOSN W=10 L=2
+Mp_l8 y8 cla_i_1/carry_block_0/c4 Vdd Vdd CMOSP W=20 L=2
+Mn_l8 y8 cla_i_1/carry_block_0/c4 Gnd Gnd CMOSN W=10 L=2
+
+* Worst-Case Propagate Vector: A = 1111_1111, B = 0000_0000
+Va0 cla_i_0/pg_slice_0/A 0 1.8
+Va1 cla_i_0/pg_slice_1/A 0 1.8
+Va2 cla_i_0/pg_slice_2/A 0 1.8
+Va3 cla_i_0/pg_slice_3/A 0 1.8
+Va4 cla_i_1/pg_slice_0/A 0 1.8
+Va5 cla_i_1/pg_slice_1/A 0 1.8
+Va6 cla_i_1/pg_slice_2/A 0 1.8
+Va7 cla_i_1/pg_slice_3/A 0 1.8
+
+Vb0 cla_i_0/pg_slice_0/B 0 0
+Vb1 cla_i_0/pg_slice_1/B 0 0
+Vb2 cla_i_0/pg_slice_2/B 0 0
+Vb3 cla_i_0/pg_slice_3/B 0 0
+Vb4 cla_i_1/pg_slice_0/B 0 0
+Vb5 cla_i_1/pg_slice_1/B 0 0
+Vb6 cla_i_1/pg_slice_2/B 0 0
+Vb7 cla_i_1/pg_slice_3/B 0 0
+
+* mode = 0 (0..12ns: 8-bit mode), mode = 1 (12..24ns: Dual 4-bit SIMD mode)
+Vmode mode 0 PWL(0 0 12n 0 12.1n 1.8)
+
+* C0 toggles 0->1->0 in 8-bit mode (2ns, 7ns) & Dual 4-bit mode (14ns, 19ns)
+Vc0 cla_i_0/sum_cell_0/C 0 PWL(0 0 2n 0 2.1n 1.8 7n 1.8 7.1n 0 14n 0 14.1n 1.8 19n 1.8 19.1n 0)
+
+.save v(mode) v(cla_i_0/sum_cell_0/C) v(cla_i_0/s2)  v(cla_i_1/s2) v(cla_i_1/s3) v(cla_i_1/carry_block_0/c4) i(Vdd)
+.tran 10p 24n
+
+.control
+run
+
+* 8-Bit Mode Post-Layout Delays (mode = 0)
+meas tran tphl_s6_8b TRIG v(cla_i_0/sum_cell_0/C) VAL=0.9 RISE=1 TARG v(cla_i_1/s2) VAL=0.9 FALL=1 FROM=1.8n TO=6n
+meas tran tplh_s6_8b TRIG v(cla_i_0/sum_cell_0/C) VAL=0.9 FALL=1 TARG v(cla_i_1/s2) VAL=0.9 RISE=1 FROM=6.8n TO=11n
+meas tran tphl_s7_8b TRIG v(cla_i_0/sum_cell_0/C) VAL=0.9 RISE=1 TARG v(cla_i_1/s3) VAL=0.9 FALL=1 FROM=1.8n TO=6n
+meas tran tplh_s7_8b TRIG v(cla_i_0/sum_cell_0/C) VAL=0.9 FALL=1 TARG v(cla_i_1/s3) VAL=0.9 RISE=1 FROM=6.8n TO=11n
+meas tran tplh_c8_8b TRIG v(cla_i_0/sum_cell_0/C) VAL=0.9 RISE=1 TARG v(cla_i_1/carry_block_0/c4) VAL=0.9 RISE=1 FROM=1.8n TO=6n
+meas tran tphl_c8_8b TRIG v(cla_i_0/sum_cell_0/C) VAL=0.9 FALL=1 TARG v(cla_i_1/carry_block_0/c4) VAL=0.9 FALL=1 FROM=6.8n TO=11n
+
+* Dual 4-Bit SIMD Mode Post-Layout Delays (mode = 1)
+meas tran tphl_s2_simd TRIG v(cla_i_0/sum_cell_0/C) VAL=0.9 RISE=1 TARG v(cla_i_0/s2) VAL=0.9 FALL=1 FROM=13.8n TO=18n
+meas tran tplh_s2_simd TRIG v(cla_i_0/sum_cell_0/C) VAL=0.9 FALL=1 TARG v(cla_i_0/s2) VAL=0.9 RISE=1 FROM=18.8n TO=23n
+
+* Power, PDP & EDP
+meas tran iavg_8b   AVG i(Vdd) FROM=1.5n TO=11.5n
+meas tran iavg_simd AVG i(Vdd) FROM=13.5n TO=23.5n
+let pavg_8b   = -iavg_8b * 1.8
+let pavg_simd = -iavg_simd * 1.8
+let tpd_8b    = max(max(tphl_s6_8b, tplh_s6_8b), max(tphl_s7_8b, tplh_s7_8b))
+let tpd_simd  = max(tphl_s2_simd, tplh_s2_simd)
+let pdp_8b    = pavg_8b * tpd_8b
+let pdp_simd  = pavg_simd * tpd_simd
+let edp_8b    = pdp_8b * tpd_8b
+let edp_simd  = pdp_simd * tpd_simd
+
+print tphl_s6_8b tplh_s6_8b tphl_s7_8b tplh_s7_8b tplh_c8_8b tphl_c8_8b tpd_8b pavg_8b pdp_8b edp_8b
+print tphl_s2_simd tplh_s2_simd tpd_simd pavg_simd pdp_simd edp_simd
+
+plot v(mode)+10 v(cla_i_0/sum_cell_0/C)+8 v(cla_i_0/s2)+6 v(cla_i_1/s2)+2 v(cla_i_1/carry_block_0/c4) title "PranadCM-2025102093-Part2-PostLayout"
+.endc
+.end

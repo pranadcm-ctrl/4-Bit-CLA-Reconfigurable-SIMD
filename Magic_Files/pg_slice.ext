@@ -1,0 +1,64 @@
+timestamp 1796069982
+version 8.3
+tech scmos
+style lambda=1.0(scna20_orb)
+scale 1000 1 100
+resistclasses 26670 59550 23860 19690 27260 2000000 49 26 2505830
+use nand2_20 nand2_20_0 1 0 14 0 1 -1
+use inv_25 inv_25_0 1 0 48 0 1 -13
+use inv_20 inv_20_0 1 0 284 0 1 -18
+use xnor_cell xnor_cell_0 1 0 80 0 1 -15
+node "Gnd!" 4 61664 -10 -18 m1 0 0 0 0 0 0 0 0 0 0 0 0 1312 664 0 0 0 0
+node "p" 0 752 311 10 m1 0 0 0 0 0 0 0 0 0 0 0 0 16 16 0 0 0 0
+node "m1_263_10#" 0 4512 263 10 m1 0 0 0 0 0 0 0 0 0 0 0 0 96 56 0 0 0 0
+node "g" 0 5127 73 14 v 0 0 0 0 0 0 0 0 0 0 0 0 25 20 249 132 0 0
+node "gb" 1 8623 26 15 m1 0 0 0 0 0 0 0 0 0 0 0 0 101 58 245 130 0 0
+node "B" 2 21318 -9 10 v 0 0 0 0 0 0 0 0 0 0 0 0 190 110 702 358 0 0
+node "A" 1 9630 0 18 v 0 0 0 0 0 0 0 0 0 0 0 0 25 20 470 240 0 0
+node "Vdd!" 5 76939 -10 73 m1 0 0 0 0 0 0 0 0 0 0 0 0 1637 816 0 0 0 0
+cap "Gnd!" "gb" 720
+cap "Gnd!" "g" 720
+subcap "Gnd!" -45214
+subcap "B" -8533
+cap "nand2_20_0/B" "inv_25_0/Vdd!" 984
+cap "nand2_20_0/out" "nand2_20_0/A" 2340
+cap "nand2_20_0/A" "nand2_20_0/Vdd!" 1292
+cap "nand2_20_0/out" "nand2_20_0/B" 896
+cap "inv_25_0/Vdd!" "nand2_20_0/out" 94
+cap "nand2_20_0/B" "nand2_20_0/Vdd!" 1216
+cap "nand2_20_0/Vdd!" "nand2_20_0/B" 1616
+cap "inv_25_0/Vdd!" "nand2_20_0/A" 1064
+cap "nand2_20_0/B" "nand2_20_0/A" 152
+cap "inv_25_0/Y" "nand2_20_0/A" 984
+cap "nand2_20_0/A" "inv_25_0/Vdd!" 616
+cap "inv_25_0/Vdd!" "nand2_20_0/B" 1064
+cap "nand2_20_0/B" "inv_25_0/Y" 984
+cap "inv_25_0/Vdd!" "inv_25_0/Y" 94
+cap "xnor_cell_0/inv_10_0/Vdd!" "xnor_cell_0/A" 836
+cap "xnor_cell_0/Vdd!" "xnor_cell_0/B" 3600
+cap "xnor_cell_0/inv_10_1/Vdd!" "xnor_cell_0/B" 94
+cap "xnor_cell_0/A" "xnor_cell_0/B" 720
+cap "xnor_cell_0/tg_8_1/Vdd!" "inv_20_0/A" 1128
+cap "inv_20_0/A" "inv_20_0/Vdd!" 94
+cap "inv_20_0/Y" "inv_20_0/Vdd!" 94
+subcap "Vdd!" -65612
+cap "inv_20_0/Vdd!" "inv_20_0/Vdd!" 376
+merge "xnor_cell_0/tg_8_1/Gnd!" "inv_20_0/Gnd!" -49256 0 0 0 0 0 0 0 0 0 0 0 0 -1048 -556 0 0 0 0
+merge "inv_20_0/Gnd!" "xnor_cell_0/Gnd!"
+merge "xnor_cell_0/Gnd!" "inv_25_0/Gnd!"
+merge "inv_25_0/Gnd!" "nand2_20_0/Gnd!"
+merge "nand2_20_0/Gnd!" "Gnd!"
+merge "inv_25_0/A" "nand2_20_0/out" -470 0 0 0 0 0 0 0 0 0 0 0 0 -8 -20 0 0 0 0
+merge "nand2_20_0/out" "gb"
+merge "inv_20_0/Vdd!" "inv_25_0/Vdd!" -7520 0 0 0 0 0 0 0 0 0 0 0 0 -152 -108 0 0 0 0
+merge "inv_25_0/Vdd!" "xnor_cell_0/Vdd!"
+merge "xnor_cell_0/Vdd!" "nand2_20_0/Vdd!"
+merge "nand2_20_0/Vdd!" "Vdd!"
+merge "inv_20_0/Y" "p" -94 0 0 0 0 0 0 0 0 0 0 0 0 0 -8 0 0 0 0
+merge "xnor_cell_0/A" "nand2_20_0/A" -6351 0 0 0 0 0 0 0 0 0 0 0 0 -9 -12 -12 -14 0 0
+merge "nand2_20_0/A" "A"
+merge "xnor_cell_0/B" "nand2_20_0/B" -6738 0 0 0 0 0 0 0 0 0 0 0 0 -12 -22 0 0 0 0
+merge "nand2_20_0/B" "B"
+merge "xnor_cell_0/tg_8_1/OUT" "inv_20_0/A" -1786 0 0 0 0 0 0 0 0 0 0 0 0 -12 -22 0 0 0 0
+merge "inv_20_0/A" "m1_263_10#"
+merge "inv_25_0/Y" "g" -470 0 0 0 0 0 0 0 0 0 0 0 0 -8 -12 0 0 0 0

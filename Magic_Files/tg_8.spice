@@ -1,0 +1,20 @@
+* SPICE3 file created from tg_8.ext - technology: scmos
+
+.option scale=1u
+
+M1000 OUT S IN Gnd CMOSN w=8 l=2
++  ad=48 pd=28 as=48 ps=28
+M1001 OUT S_bar IN Vdd CMOSP w=16 l=2
++  ad=96 pd=44 as=96 ps=44
+C0 Gnd S 0.06fF
+C1 Vdd OUT 1.13fF
+C2 IN Vdd 0.75fF
+C3 IN S 0.24fF
+C4 S_bar Vdd 4.62fF
+C5 S_bar IN 0.24fF
+C6 Gnd 0 6.11fF
+C7 Vdd 0 1.32fF 
+C8 S 0 7.26fF
+C9 OUT 0 1.41fF
+C10 IN 0 1.50fF
+C11 S_bar 0 2.71fF

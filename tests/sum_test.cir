@@ -1,0 +1,25 @@
+.include "TSMC_180nm.txt"
+.option scale=0.09u
+.include "sum_cell.spice"
+
+VDD Vdd 0 1.8
+Vp P 0 PULSE(0 1.8 5n  0.05n 0.05n 4.95n 10n)
+Vc C 0 PULSE(0 1.8 10n 0.05n 0.05n 9.95n 20n)
+
+Mp_ld s_b S Vdd Vdd CMOSP W=20 L=2
+Mn_ld s_b S 0   0   CMOSN W=10 L=2
+
+.tran 10p 22n
+
+.control
+run
+meas tran sum_tplh TRIG v(P) VAL=0.9 RISE=1 TARG v(S) VAL=0.9 RISE=1
+meas tran sum_tphl TRIG v(P) VAL=0.9 RISE=2 TARG v(S) VAL=0.9 FALL=1
+meas tran iavg AVG i(VDD) FROM=0n TO=22n
+let sum_tpd  = (sum_tplh + sum_tphl) / 2
+let sum_pavg = -iavg * 1.8
+let sum_pdp  = sum_pavg * sum_tpd
+print sum_tpd sum_pavg sum_pdp
+plot v(P)+4 v(C)+2 v(S) title "PranadCM-2025102093-Part1-Q5-SUM"
+.endc
+.end

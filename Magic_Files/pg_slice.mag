@@ -1,0 +1,56 @@
+magic
+tech scmos
+timestamp 1795985103
+<< metal1 >>
+rect -10 73 318 77
+rect 0 52 5 73
+rect 172 31 176 73
+rect 308 60 312 73
+rect 26 15 31 19
+rect 36 15 50 19
+rect -4 10 4 14
+rect 129 4 133 22
+rect 263 10 287 14
+rect 311 10 315 14
+rect 129 0 138 4
+rect -10 -18 318 -14
+<< metal2 >>
+rect -9 32 132 36
+rect -9 15 -5 32
+rect 0 24 101 28
+rect 0 23 5 24
+rect 97 15 101 24
+rect 128 27 132 32
+rect 32 -41 36 14
+rect 74 -42 78 14
+<< m2contact >>
+rect 0 18 5 23
+rect 128 22 133 27
+rect -9 10 -4 15
+rect 31 14 36 19
+rect 73 14 78 19
+use xnor_cell  xnor_cell_0
+timestamp 1795980797
+transform 1 0 80 0 1 -15
+box 16 -19 192 49
+use inv_20  inv_20_0
+timestamp 1794742187
+transform 1 0 284 0 1 -18
+box 0 0 28 82
+use inv_25  inv_25_0
+timestamp 1794741959
+transform 1 0 48 0 1 -13
+box 0 -5 28 92
+use nand2_20  nand2_20_0
+timestamp 1795955965
+transform 1 0 14 0 1 -1
+box -14 -17 18 57
+<< labels >>
+rlabel metal2 32 -41 36 -37 1 gb
+rlabel metal2 74 -42 78 -38 1 g
+rlabel metal1 311 10 315 14 7 p
+rlabel metal2 0 23 4 27 1 A
+rlabel metal2 -9 15 -5 19 3 B
+rlabel metal1 -10 -18 -6 -14 3 Gnd!
+rlabel metal1 -10 73 -6 77 4 Vdd!
+<< end >>

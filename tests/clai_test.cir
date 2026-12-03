@@ -1,0 +1,71 @@
+* ============================================================================
+* Part-I (Q6, Q8-Q11): Full Registered 4-Bit CLA Post-Layout Testbench
+* ============================================================================
+.include "TSMC_180nm.txt"
+.option scale=0.09u
+.include "clai_reg.spice"
+
+VDD Vdd 0 1.8
+VCLK CLK 0 PULSE(0 1.8 2n 0.05n 0.05n 2.45n 5n)
+
+* Connect clk2 (inv_12_0/Y) to Slave pass NMOS gate (tg_10_2/S) for all 14 DFFs
+Rclk2_0  dff_0/inv_12_0/Y  dff_0/tg_10_2/S  1m
+Rclk2_1  dff_1/inv_12_0/Y  dff_1/tg_10_2/S  1m
+Rclk2_2  dff_2/inv_12_0/Y  dff_2/tg_10_2/S  1m
+Rclk2_3  dff_3/inv_12_0/Y  dff_3/tg_10_2/S  1m
+Rclk2_4  dff_4/inv_12_0/Y  dff_4/tg_10_2/S  1m
+Rclk2_5  dff_5/inv_12_0/Y  dff_5/tg_10_2/S  1m
+Rclk2_6  dff_6/inv_12_0/Y  dff_6/tg_10_2/S  1m
+Rclk2_7  dff_7/inv_12_0/Y  dff_7/tg_10_2/S  1m
+Rclk2_8  dff_8/inv_12_0/Y  dff_8/tg_10_2/S  1m
+Rclk2_9  dff_9/inv_12_0/Y  dff_9/tg_10_2/S  1m
+Rclk2_10 dff_10/inv_12_0/Y dff_10/tg_10_2/S 1m
+Rclk2_11 dff_11/inv_12_0/Y dff_11/tg_10_2/S 1m
+Rclk2_12 dff_12/inv_12_0/Y dff_12/tg_10_2/S 1m
+Rclk2_13 dff_13/inv_12_0/Y dff_13/tg_10_2/S 1m
+
+* Exact DFF Input Pins (A = 1111, B = 0000, C0_in: 0 -> 1 -> 0)
+Va0 dff_1/D 0 1.8
+Va1 dff_3/D 0 1.8
+Va2 dff_5/D 0 1.8
+Va3 dff_7/D 0 1.8
+
+Vb0 dff_2/D 0 0
+Vb1 dff_4/D 0 0
+Vb2 dff_6/D 0 0
+Vb3 dff_8/D 0 0
+
+Vc0 dff_0/D 0 PWL(0 0 6n 0 6.1n 1.8 16n 1.8 16.1n 0)
+
+.ic v(dff_0/Q)=0
+.save v(CLK) v(dff_0/D) v(dff_0/Q) v(dff_9/D) v(cla_i_0/s1) v(cla_i_0/s2) v(dff_12/D) v(dff_13/D) v(s0_reg) v(s1_reg) v(s2_reg) v(A) i(VDD)
+.tran 25p 24n
+
+.control
+run
+
+* Combinational CLA Core Worst-Case Delays inside clai_reg (c0 -> s0..s3, c4)
+meas tran tphl_s0 TRIG v(dff_0/Q) VAL=0.9 RISE=1 TARG v(dff_9/D)    VAL=0.9 FALL=1 FROM=6n TO=13n
+meas tran tphl_s1 TRIG v(dff_0/Q) VAL=0.9 RISE=1 TARG v(cla_i_0/s1) VAL=0.9 FALL=1 FROM=6n TO=13n
+meas tran tphl_s2 TRIG v(dff_0/Q) VAL=0.9 RISE=1 TARG v(cla_i_0/s2) VAL=0.9 FALL=1 FROM=6n TO=13n
+meas tran tphl_s3 TRIG v(dff_0/Q) VAL=0.9 RISE=1 TARG v(dff_12/D)   VAL=0.9 FALL=1 FROM=6n TO=13n
+meas tran tplh_c4 TRIG v(dff_0/Q) VAL=0.9 RISE=1 TARG v(dff_13/D)   VAL=0.9 RISE=1 FROM=6n TO=13n
+
+meas tran tplh_s0 TRIG v(dff_0/Q) VAL=0.9 FALL=1 TARG v(dff_9/D)    VAL=0.9 RISE=1 FROM=15n TO=23n
+meas tran tplh_s1 TRIG v(dff_0/Q) VAL=0.9 FALL=1 TARG v(cla_i_0/s1) VAL=0.9 RISE=1 FROM=15n TO=23n
+meas tran tplh_s2 TRIG v(dff_0/Q) VAL=0.9 FALL=1 TARG v(cla_i_0/s2) VAL=0.9 RISE=1 FROM=15n TO=23n
+meas tran tplh_s3 TRIG v(dff_0/Q) VAL=0.9 FALL=1 TARG v(dff_12/D)   VAL=0.9 RISE=1 FROM=15n TO=23n
+meas tran tphl_c4 TRIG v(dff_0/Q) VAL=0.9 FALL=1 TARG v(dff_13/D)   VAL=0.9 FALL=1 FROM=15n TO=23n
+
+let tpd_max = max(max(tphl_s2, tplh_s2), max(tphl_s3, tplh_s3))
+
+meas tran imax_reg MAX i(VDD) FROM=5n TO=24n
+meas tran iavg_reg AVG i(VDD) FROM=5n TO=24n
+let pavg_reg = -iavg_reg * 1.8
+let pdp_reg  = pavg_reg * tpd_max
+print tpd_max pavg_reg pdp_reg
+
+plot v(CLK)+12 v(dff_0/Q)+10 v(dff_9/D)+8 v(cla_i_0/s1)+6 v(cla_i_0/s2)+4 v(dff_12/D)+2 v(dff_13/D) title "PranadCM-2025102093-Part1-Q6"
+plot v(CLK)+10 v(dff_0/D)+8 v(dff_0/Q)+6 v(s0_reg)+4 v(s1_reg)+2 v(s2_reg) title "PranadCM-2025102093-Part1-Q6"
+.endc
+.end

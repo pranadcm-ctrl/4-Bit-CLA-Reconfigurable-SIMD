@@ -1,0 +1,133 @@
+magic
+tech scmos
+timestamp 1796040882
+<< metal1 >>
+rect 49 67 53 69
+rect -22 53 389 57
+rect -10 48 -6 53
+rect 115 48 119 53
+rect 53 42 72 45
+rect 155 35 159 53
+rect 43 24 60 28
+rect 2 20 8 23
+rect 3 19 8 20
+rect 13 22 19 23
+rect 13 21 20 22
+rect 43 21 47 24
+rect 13 19 21 21
+rect 43 19 44 21
+rect 84 17 94 21
+rect 99 17 105 21
+rect 128 18 131 21
+rect 135 18 139 30
+rect 181 24 185 40
+rect 224 28 228 40
+rect 238 33 241 37
+rect 325 34 329 53
+rect 210 22 213 26
+rect 224 24 234 28
+rect 181 18 187 21
+rect 128 14 147 18
+rect 168 14 174 18
+rect 170 10 174 14
+rect 186 17 187 18
+rect 254 19 281 23
+rect 298 18 302 23
+rect 344 21 348 41
+rect 379 33 383 37
+rect 298 16 316 18
+rect 298 14 302 16
+rect 307 14 316 16
+rect 337 13 341 18
+rect 344 17 358 21
+rect 378 15 380 20
+rect 170 6 200 10
+rect 337 9 366 13
+rect -21 -1 389 3
+rect 302 -12 306 -9
+<< metal2 >>
+rect 14 71 185 75
+rect 9 23 13 70
+rect 49 45 53 62
+rect 57 21 61 71
+rect 181 45 185 71
+rect 185 41 223 45
+rect 228 41 343 45
+rect 140 31 232 35
+rect 265 33 383 37
+rect 265 28 269 33
+rect 94 22 213 26
+rect 45 12 49 16
+rect 181 12 186 13
+rect 226 -13 230 16
+rect 302 -4 306 11
+rect 351 -13 355 24
+rect 226 -17 355 -13
+<< m2contact >>
+rect 9 70 14 75
+rect 48 62 53 67
+rect 48 40 53 45
+rect 180 40 185 45
+rect 223 40 228 45
+rect 135 30 140 35
+rect 8 18 13 23
+rect 44 16 49 21
+rect 56 16 61 21
+rect 94 17 99 22
+rect 232 31 238 37
+rect 343 41 348 46
+rect 213 22 218 27
+rect 265 23 270 28
+rect 181 13 186 18
+rect 226 16 231 21
+rect 383 33 388 38
+rect 351 24 356 29
+rect 302 11 307 16
+rect 302 -9 307 -4
+use inv_10  inv_10_0
+timestamp 1794737577
+transform 1 0 -22 0 1 -1
+box 0 0 28 52
+use inv_12  inv_12_0
+timestamp 1794738069
+transform 1 0 18 0 1 -1
+box 0 0 28 58
+use tg_10  tg_10_0
+timestamp 1795975471
+transform 1 0 71 0 1 -1
+box -13 0 20 58
+use inv_10  inv_10_1
+timestamp 1794737577
+transform 1 0 103 0 1 -1
+box 0 0 28 52
+use inv_5  inv_5_0
+timestamp 1795872343
+transform 1 0 143 0 1 -4
+box 0 3 28 42
+use tg_10  tg_10_1
+timestamp 1795975471
+transform 1 0 196 0 1 -1
+box -13 0 20 58
+use tg_10  tg_10_2
+timestamp 1795975471
+transform 1 0 241 0 1 -1
+box -13 0 20 58
+use inv_12  inv_12_1
+timestamp 1794738069
+transform 1 0 273 0 1 -1
+box 0 0 28 58
+use inv_5  inv_5_1
+timestamp 1795872343
+transform 1 0 313 0 1 -4
+box 0 3 28 42
+use tg_10  tg_10_3
+timestamp 1795975471
+transform 1 0 366 0 1 -1
+box -13 0 20 58
+<< labels >>
+rlabel metal1 -21 -1 -19 1 2 Gnd!
+rlabel metal1 -21 54 -19 56 4 Vdd!
+rlabel space -19 17 -17 19 3 clk
+rlabel metal1 53 43 55 45 1 D
+rlabel metal1 304 -12 306 -10 1 Q
+<< end >>

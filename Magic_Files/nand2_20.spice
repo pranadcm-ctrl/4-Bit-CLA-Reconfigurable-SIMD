@@ -1,0 +1,21 @@
+* SPICE3 file created from nand2_20.ext - technology: scmos
+
+.option scale=1u
+
+M1000 out B Vdd Vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=200 ps=100
+M1001 Vdd A out Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1002 out A a_n1_n11# Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=120 ps=52
+M1003 a_n1_n11# B Gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=100 ps=50
+C0 out A 0.24fF
+C1 Vdd B 2.68fF
+C2 A Gnd 0.06fF
+C3 B A 0.24fF
+C4 Vdd A 2.68fF
+C5 B Gnd 0.06fF
+C6 Vdd out 2.44fF
+C7 Gnd 0 3.85fF
+C8 out 0 3.15fF

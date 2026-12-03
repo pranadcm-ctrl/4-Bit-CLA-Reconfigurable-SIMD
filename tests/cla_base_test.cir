@@ -1,0 +1,73 @@
+.include "TSMC_180nm.txt"
+.option scale=0.09u
+.include "cla_base.spice"
+
+Vdd Vdd 0 1.8
+
+* Required 20lambda/10lambda Inverter Loads on All 9 Outputs
+Mp_l0 y0 cla_i_0/s0 Vdd Vdd CMOSP W=20 L=2
+Mn_l0 y0 cla_i_0/s0 Gnd Gnd CMOSN W=10 L=2
+Mp_l1 y1 cla_i_0/s1 Vdd Vdd CMOSP W=20 L=2
+Mn_l1 y1 cla_i_0/s1 Gnd Gnd CMOSN W=10 L=2
+Mp_l2 y2 cla_i_0/s2 Vdd Vdd CMOSP W=20 L=2
+Mn_l2 y2 cla_i_0/s2 Gnd Gnd CMOSN W=10 L=2
+Mp_l3 y3 cla_i_0/s3 Vdd Vdd CMOSP W=20 L=2
+Mn_l3 y3 cla_i_0/s3 Gnd Gnd CMOSN W=10 L=2
+Mp_l4 y4 cla_i_1/s0 Vdd Vdd CMOSP W=20 L=2
+Mn_l4 y4 cla_i_1/s0 Gnd Gnd CMOSN W=10 L=2
+Mp_l5 y5 cla_i_1/s1 Vdd Vdd CMOSP W=20 L=2
+Mn_l5 y5 cla_i_1/s1 Gnd Gnd CMOSN W=10 L=2
+Mp_l6 y6 cla_i_1/s2 Vdd Vdd CMOSP W=20 L=2
+Mn_l6 y6 cla_i_1/s2 Gnd Gnd CMOSN W=10 L=2
+Mp_l7 y7 cla_i_1/s3 Vdd Vdd CMOSP W=20 L=2
+Mn_l7 y7 cla_i_1/s3 Gnd Gnd CMOSN W=10 L=2
+Mp_l8 y8 cla_i_1/carry_block_0/c4 Vdd Vdd CMOSP W=20 L=2
+Mn_l8 y8 cla_i_1/carry_block_0/c4 Gnd Gnd CMOSN W=10 L=2
+
+* Worst-Case Propagate Vector: A = 1111_1111, B = 0000_0000, C0 0 -> 1 -> 0
+Va0 cla_i_0/pg_slice_0/A 0 1.8
+Va1 cla_i_0/pg_slice_1/A 0 1.8
+Va2 cla_i_0/pg_slice_2/A 0 1.8
+Va3 cla_i_0/pg_slice_3/A 0 1.8
+Va4 cla_i_1/pg_slice_0/A 0 1.8
+Va5 cla_i_1/pg_slice_1/A 0 1.8
+Va6 cla_i_1/pg_slice_2/A 0 1.8
+Va7 cla_i_1/pg_slice_3/A 0 1.8
+
+Vb0 cla_i_0/pg_slice_0/B 0 0
+Vb1 cla_i_0/pg_slice_1/B 0 0
+Vb2 cla_i_0/pg_slice_2/B 0 0
+Vb3 cla_i_0/pg_slice_3/B 0 0
+Vb4 cla_i_1/pg_slice_0/B 0 0
+Vb5 cla_i_1/pg_slice_1/B 0 0
+Vb6 cla_i_1/pg_slice_2/B 0 0
+Vb7 cla_i_1/pg_slice_3/B 0 0
+
+Vc0 cla_i_0/sum_cell_0/C 0 PWL(0 0 2n 0 2.1n 1.8 7n 1.8 7.1n 0)
+
+.save v(cla_i_0/sum_cell_0/C) v(cla_i_0/s2) v(cla_i_1/sum_cell_0/C) v(cla_i_1/s2) v(cla_i_1/s3) v(cla_i_1/carry_block_0/c4) i(Vdd)
+.tran 10p 12n
+
+.control
+run
+
+* Worst-Case Post-Layout Delays (C0 -> S6, S7, C8)
+meas tran tphl_s6_base TRIG v(cla_i_0/sum_cell_0/C) VAL=0.9 RISE=1 TARG v(cla_i_1/s2) VAL=0.9 FALL=1 FROM=1.8n TO=6n
+meas tran tplh_s6_base TRIG v(cla_i_0/sum_cell_0/C) VAL=0.9 FALL=1 TARG v(cla_i_1/s2) VAL=0.9 RISE=1 FROM=6.8n TO=11n
+meas tran tphl_s7_base TRIG v(cla_i_0/sum_cell_0/C) VAL=0.9 RISE=1 TARG v(cla_i_1/s3) VAL=0.9 FALL=1 FROM=1.8n TO=6n
+meas tran tplh_s7_base TRIG v(cla_i_0/sum_cell_0/C) VAL=0.9 FALL=1 TARG v(cla_i_1/s3) VAL=0.9 RISE=1 FROM=6.8n TO=11n
+meas tran tplh_c8_base TRIG v(cla_i_0/sum_cell_0/C) VAL=0.9 RISE=1 TARG v(cla_i_1/carry_block_0/c4) VAL=0.9 RISE=1 FROM=1.8n TO=6n
+meas tran tphl_c8_base TRIG v(cla_i_0/sum_cell_0/C) VAL=0.9 FALL=1 TARG v(cla_i_1/carry_block_0/c4) VAL=0.9 FALL=1 FROM=6.8n TO=11n
+
+* Power, PDP & EDP (Matched 10ns Window to 8-Bit SIMD Run)
+meas tran iavg_base AVG i(Vdd) FROM=1.5n TO=11.5n
+let pavg_base = -iavg_base * 1.8
+let tpd_base  = max(max(tphl_s6_base, tplh_s6_base), max(tphl_s7_base, tplh_s7_base))
+let pdp_base  = pavg_base * tpd_base
+let edp_base  = pdp_base * tpd_base
+
+print tphl_s6_base tplh_s6_base tphl_s7_base tplh_s7_base tplh_c8_base tphl_c8_base tpd_base pavg_base pdp_base edp_base
+plot v(cla_i_0/sum_cell_0/C)+8 v(cla_i_0/s2)+6 v(cla_i_1/s2)+2 v(cla_i_1/carry_block_0/c4) title "PranadCM-2025102093-Part2-Baseline"
+
+.endc
+.end

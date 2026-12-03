@@ -1,0 +1,43 @@
+* SPICE3 file created from xor_cell.ext - technology: scmos
+
+.option scale=1u
+
+M1000 tg_10_1/OUT A B Vdd CMOSP w=20 l=2
++  ad=240 pd=104 as=120 ps=52
+M1001 tg_10_1/OUT tg_10_0/S B Gnd CMOSN w=10 l=2
++  ad=120 pd=64 as=60 ps=32
+M1002 tg_10_1/OUT tg_10_0/S tg_10_1/IN Vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=288 ps=114
+M1003 tg_10_1/OUT A tg_10_1/IN Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=144 ps=70
+M1004 tg_10_0/S A Gnd Gnd CMOSN w=12 l=2
++  ad=84 pd=38 as=168 ps=76
+M1005 tg_10_0/S A Vdd Vdd CMOSP w=24 l=2
++  ad=168 pd=62 as=336 ps=124
+M1006 tg_10_1/IN B Gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1007 tg_10_1/IN B Vdd Vdd CMOSP w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 tg_10_0/S A 1.70fF
+C1 Vdd B 4.94fF
+C2 tg_10_0/S tg_10_1/OUT 0.72fF
+C3 A Gnd 0.24fF
+C4 A B 1.14fF
+C5 Vdd tg_10_1/IN 8.11fF
+C6 tg_10_1/OUT Gnd 1.44fF
+C7 A tg_10_1/IN 1.94fF
+C8 tg_10_1/OUT tg_10_1/IN 0.90fF
+C9 A Vdd 13.68fF
+C10 tg_10_1/OUT Vdd 2.26fF
+C11 tg_10_0/S Gnd 2.22fF
+C12 tg_10_0/S B 0.96fF
+C13 A tg_10_1/OUT 0.90fF
+C14 tg_10_0/S tg_10_1/IN 0.24fF
+C15 Gnd B 1.62fF
+C16 B tg_10_1/IN 0.90fF
+C17 tg_10_0/S Vdd 6.31fF
+C18 tg_10_1/IN 0 8.39fF
+C19 tg_10_1/OUT 0 6.89fF
+C20 Gnd 0 37.22fF
+C21 Vdd 0 9.96fF
+C22 tg_10_0/S 0 15.31fF

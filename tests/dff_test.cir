@@ -1,0 +1,27 @@
+.include "TSMC_180nm.txt"
+.option scale=0.09u
+.include "dff.spice"
+
+VDD Vdd 0 1.8
+VCLK inv_10_0/A 0 PULSE(0 1.8 5n 0.05n 0.05n 2.45n 5n)
+
+VD D 0 PWL(0 0 4.75n 0 4.80n 1.8 10.06n 1.8 10.11n 0)
+
+Mp_q q_b Q Vdd Vdd CMOSP W=20 L=2
+Mn_q q_b Q 0   0   CMOSN W=10 L=2
+
+.ic v(Q)=0 v(inv_5_0/A)=1.8
+.tran 5p 17n
+
+.control
+run
+meas tran tsetup_post  TRIG v(D)          VAL=0.9 RISE=1 TARG v(inv_10_0/A) VAL=0.9 RISE=1
+meas tran tpcq_lh_post TRIG v(inv_10_0/A) VAL=0.9 RISE=1 TARG v(Q)          VAL=0.9 RISE=1
+meas tran thold_post   TRIG v(inv_10_0/A) VAL=0.9 RISE=2 TARG v(D)          VAL=0.9 FALL=1
+meas tran tpcq_hl_post TRIG v(inv_10_0/A) VAL=0.9 RISE=3 TARG v(Q)          VAL=0.9 FALL=1
+meas tran iavg_dff AVG i(VDD) FROM=0n TO=17n
+let pavg_dff_post = -iavg_dff * 1.8
+print tsetup_post tpcq_lh_post thold_post tpcq_hl_post pavg_dff_post
+plot v(inv_10_0/A)+4 v(D)+2 v(Q) title "PranadCM-2025102093-Part1-Q5-DFF"
+.endc
+.end
